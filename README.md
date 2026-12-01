@@ -21,7 +21,7 @@ The system retrieves relevant information from official Utoledo sources and uses
 
 ## How It Works
 
-RocketRAG uses Retrieval-Augmented Generation (RAG).
+RocketBot uses Retrieval-Augmented Generation (RAG).
 
 ```text
 University of Toledo Data
@@ -60,12 +60,9 @@ University of Toledo Data
 
 When a user asks a question:
 
-1. The question is converted into an embedding.
-2. The vector database is searched for semantically similar UToledo information.
-3. The most relevant document chunks are retrieved.
-4. The retrieved information and the user's question are provided to an LLM.
-5. The LLM generates an answer grounded in the retrieved UToledo information.
-6. The original sources are displayed with the response.
+1. FastAPI looks up explicit EECS course codes directly. For other questions, it embeds the question and searches Vectorize for matching catalog records.
+2. Groq uses the question and the retrieved text to write an answer.
+3. The frontend displays the answer and the original catalog links.
 
 ## Tech Stack
 
@@ -83,28 +80,26 @@ When a user asks a question:
 
 ### RAG / AI
 
-- (embedding model - not established yet)
-- (LLM API - not established yet)
-- (cross-encoder for reranking? - not established yet)
+- Cloudflare Workers AI with `@cf/baai/bge-small-en-v1.5` for embeddings
+- Groq with `openai/gpt-oss-20b` as the default answer model
 
 ### Database
 
-- (not established yet)
+- Cloudflare Vectorize for storing and searching catalog embeddings
 
 ### Data Collection
 
-- (Toledo website info ingestion)
-- PyMuPDF for PDF text parsing
-- (Chunking pipeline)
+- UToledo catalog CSV and Excel workbooks
+- Python with pandas and openpyxl for ingestion and JSONL export
 
-### Deployment
+### Planned Deployment
 
 - Cloudflare - frontend
 - Render - FastAPI backend
 
 ## Data Sources
 
-RocketRAG will use publicly available information from official University of Toledo sources.
+The current index covers 55 selected EECS courses, CSE degree requirements, and the CSE sample plan from the 2026–2027 UToledo catalog.
 
 Planned data sources include:
 
@@ -157,7 +152,7 @@ The project structure may change as development progresses.
 
 ### Frontend
 
-The frontend is a React + Vite app in `frontend/`. It is currently a minimal template that renders a placeholder page.
+The React + Vite frontend in `frontend/` sends questions to the FastAPI backend.
 
 Requires Node.js 20.19+ or 22.12+.
 
@@ -174,6 +169,26 @@ Available scripts:
 - `npm run preview` - serve the production build locally
 - `npm run lint` - lint the code with Oxlint
 
+### Backend
+
+Copy `backend/.env.example` to `backend/.env` and fill in your Cloudflare account ID, Cloudflare API token, and Groq API key. Start the backend from the repo root with `uv`. [Example settings](backend/.env.example)
+
+```bash
+uv run --with-requirements backend/requirements.txt python -m uvicorn backend.main:app --reload
+```
+
+### Catalog Index
+
+Run these commands in PowerShell from the repo root to set up a new index or update the catalog.
+
+```powershell
+Push-Location ingestion
+uv run --with-requirements requirements.txt python ingest.py
+Pop-Location
+uv run python ingestion/normalize_catalog.py
+uv run --with-requirements backend/requirements.txt python -m ingestion.index_catalog --create-index
+```
+
 ## Retrieval
 
 Documents are divided into smaller chunks before being converted into vector embeddings.
@@ -184,16 +199,17 @@ Example:
 
 ```json
 {
+    "id": "2026-2027:course:eecs-3540",
     "content": "Course information...",
     "title": "EECS 3540",
     "category": "course",
-    "source": "University of Toledo Course Catalog",
+    "course_code": "EECS 3540",
     "url": "https://...",
-    "academic_year": "2026-2027"
+    "catalog_year": "2026-2027"
 }
 ```
 
-When a question is submitted, its embedding is compared against stored document embeddings to identify the most relevant information.
+Vector search uses cosine similarity to find relevant catalog records.
 
 Future experiments may compare:
 
