@@ -1,9 +1,12 @@
 # Data ingestion script for RAG project
 import pandas as pd
+import json
 from pathlib import Path
 
-CHUNK_SIZE = 1000
-CHUNK_OVERLAP = 200
+# Maximum content length before we split into multiple chunks
+CHUNK_SIZE = 1200
+# Overlap between chunks that get split apart
+CHUNK_OVERLAP = 0
 # Get our rows from each type of file
 def get_rows(path : Path):
     if path.suffix == ".csv":
@@ -64,6 +67,9 @@ def main():
         for row in get_rows(path):
             text = build_text(row)
             for chunk_index, chunk in enumerate(chunk_text(text)):
+                # don't include the courses twice
+                if str(row["_sheet"]) == "EECS Courses":
+                    continue
                 data.append({
                     "source": path.name,
                     "sheet": str(row["_sheet"]),
@@ -72,9 +78,10 @@ def main():
                     "content": chunk
                 })
 
-
-    # TODO: Pass this to our vector database
-    print(data)
+    # Write JSONL
+    with open("data.json", "w") as f:
+        for item in data:
+            f.write(json.dumps(item) + "\n")
 
 
 if __name__ == "__main__":
