@@ -1,0 +1,2285 @@
+record_key,program_slug,program_name,college,track,total_credit_hours,term_count,title,category,catalog_year,source_url,content
+bs-cse:plan-1,bs-cse,BS in Computer Science and Engineering,College of Engineering,Computer Science and Engineering,131,11,BS in Computer Science and Engineering - Computer Science and Engineering,plan_of_study,2026-2027,https://catalog.utoledo.edu/undergraduate/engineering/electrical-engineering-computer-science/bs-computer-science-engineering/,"BS in Computer Science and Engineering — Computer Science and Engineering (Total Hours: 131)
+
+Term 1 (First Term) (18 credit hours):
+- MATH 1850 Single Variable Calculus I (4 cr)
+- CHEM 1230 General Chemistry I (4 cr)
+- ENGL 1110 College Composition I (3 cr)
+- EECS 1030 Introduction to Computer Science and Engineering (4 cr)
+- PHIL 1010 Introduction To Logic (3 cr)
+
+Term 2 (Second Term) (17 credit hours):
+- MATH 1860 Single Variable Calculus II (4 cr)
+- PHYS 2130 Physics For Science And Engineering Majors I (4 cr)
+- PHYS 2135 Physics for Science and Engineering Majors I - Lab (1 cr)
+- EECS 2000 EECS Professional Development (1 cr)
+- EECS 1510 Introduction To Object Oriented Programming (4 cr)
+- ENGL 2950 Technical Writing (3 cr)
+
+Term 3 (Third Term) (17 credit hours):
+- MATH 2850 Elementary Multivariable Calculus (4 cr)
+- PHYS 2140 Physics For Science And Engineering Majors II (4 cr)
+- PHYS 2145 Physics for Science and Engineering Majors II - Lab (1 cr)
+- EECS 1100 Digital Logic Design (4 cr)
+- EECS 2500 Linear Data Structures (4 cr)
+
+Term 4 (Fourth Term) (16 credit hours):
+- MATH 2860 Elementary Differential Equations (3 cr)
+- MATH 1890 Elementary Linear Algebra (3 cr)
+- EECS 2110 Computer Architecture and Organization (3 cr)
+- EECS 2300 Electric Circuits (4 cr)
+- EECS 2520 Discrete Structures (3 cr)
+
+Term 5 (Fifth Term) (1 credit hours):
+- EECS 3940 Co-Op Experience (1 cr)
+
+Term 6 (Sixth Term) (14 credit hours):
+- EECS 2510 Non-Linear Data Structures (4 cr)
+- EECS 3210 Signals and Systems (3 cr)
+- EECS 3400 Electronics I (4 cr)
+- Social Sciences Core (3 cr)
+
+Term 7 (Seventh Term) (1 credit hours):
+- EECS 3940 Co-Op Experience (1 cr)
+
+Term 8 (Eighth Term) (16 credit hours):
+- EECS 3100 Embedded Systems (4 cr)
+- EECS 3150 Data Communications (3 cr)
+- MIME 4000 or MATH 2600 Engineering Statistics I or Introduction To Statistics (3 cr)
+- ECON 1150 or ECON 1200 Principles Of Macroeconomics or Principles Of Microeconomics (3 cr)
+- Arts/Humanities Core/Diversity of US (3 cr)
+
+Term 9 (Ninth Term) (1 credit hours):
+- EECS 3940 Co-Op Experience (1 cr)
+
+Term 10 (Tenth Term) (15 credit hours):
+- EECS 3540 Operating Systems And Systems Programming (3 cr)
+- EECS 3550 Software Engineering (3 cr)
+- EECS 4010 Senior Design Project I (1 cr)
+- EECS 4100 Theory of Computation (3 cr)
+- EECS 4560 Database Systems I (3 cr)
+- Technical Elective (2 cr)
+
+Term 11 (Eleventh Term) (15 credit hours):
+- EECS 4020 Senior Design Project II (3 cr)
+- Technical Elective (3 cr)
+- Technical Elective (3 cr)
+- Non-US Diversity (3 cr)
+- EECS 4760 Computer Security (3 cr)"
+bs-cse:plan-2,bs-cse,BS in Computer Science and Engineering,College of Engineering,Computer Science and Engineering - Microelectronics Security Concentration,131,11,BS in Computer Science and Engineering - Computer Science and Engineering - Microelectronics Security Concentration,plan_of_study,2026-2027,https://catalog.utoledo.edu/undergraduate/engineering/electrical-engineering-computer-science/bs-computer-science-engineering/,"BS in Computer Science and Engineering — Computer Science and Engineering - Microelectronics Security Concentration (Total Hours: 131)
+
+Term 1 (First Term) (17 credit hours):
+- MATH 1850 Single Variable Calculus I (4 cr)
+- CHEM 1230 General Chemistry I (4 cr)
+- ENGL 1110 College Composition I (3 cr)
+- EECS 1030 Introduction to Computer Science and Engineering (3 cr)
+- PHIL 1010 Introduction To Logic (3 cr)
+
+Term 2 (Second Term) (17 credit hours):
+- MATH 1860 Single Variable Calculus II (4 cr)
+- PHYS 2130 Physics For Science And Engineering Majors I (4 cr)
+- PHYS 2135 Physics for Science and Engineering Majors I - Lab (1 cr)
+- EECS 2000 EECS Professional Development (1 cr)
+- EECS 1510 Introduction To Object Oriented Programming (4 cr)
+- ENGL 2950 Technical Writing (3 cr)
+
+Term 3 (Third Term) (17 credit hours):
+- MATH 2850 Elementary Multivariable Calculus (4 cr)
+- PHYS 2140 Physics For Science And Engineering Majors II (4 cr)
+- PHYS 2145 Physics for Science and Engineering Majors II - Lab (1 cr)
+- EECS 1100 Digital Logic Design (4 cr)
+- EECS 2500 Linear Data Structures (4 cr)
+
+Term 4 (Fourth Term) (16 credit hours):
+- MATH 2860 Elementary Differential Equations (3 cr)
+- MATH 2890 Numerical Methods And Linear Algebra (3 cr)
+- EECS 2110 Computer Architecture and Organization (3 cr)
+- EECS 2300 Electric Circuits (4 cr)
+- EECS 2520 Discrete Structures (3 cr)
+
+Term 5 (Fifth Term) (1 credit hours):
+- EECS 3940 Co-Op Experience (1 cr)
+
+Term 6 (Sixth Term) (14 credit hours):
+- EECS 2510 Non-Linear Data Structures (4 cr)
+- EECS 3210 Signals and Systems (3 cr)
+- EECS 3400 Electronics I (4 cr)
+- Social Sciences Core (3 cr)
+
+Term 7 (Seventh Term) (1 credit hours):
+- EECS 3940 Co-Op Experience (1 cr)
+
+Term 8 (Eighth Term) (16 credit hours):
+- EECS 3100 Embedded Systems (4 cr)
+- EECS 3150 Data Communications (3 cr)
+- MIME 4000 Engineering Statistics I (3 cr)
+- ECON 1150 or ECON 1200 Principles Of Macroeconomics or Principles Of Microeconomics (3 cr)
+- Arts/Humanities Core/Diversity of US (3 cr)
+
+Term 9 (Ninth Term) (1 credit hours):
+- EECS 3940 Co-Op Experience (1 cr)
+
+Term 10 (Tenth Term) (16 credit hours):
+- EECS 3540 Operating Systems And Systems Programming (3 cr)
+- EECS 3550 Software Engineering (3 cr)
+- EECS 4010 Senior Design Project I (1 cr)
+- EECS 4100 Theory of Computation (3 cr)
+- EECS 4560 Database Systems I (3 cr)
+- Technical Elective (3 cr)
+
+Term 11 (Eleventh Term) (15 credit hours):
+- EECS 4020 Senior Design Project II (3 cr)
+- Technical Elective (3 cr)
+- Technical Elective (3 cr)
+- Non-US Diversity (3 cr)
+- EECS 4760 Computer Security (3 cr)"
+bs-cs:plan-1,bs-cs,BS in Computer Science,College of Engineering,"Computer Science, BS",124,12,"BS in Computer Science - Computer Science, BS",plan_of_study,2026-2027,https://catalog.utoledo.edu/undergraduate/engineering/electrical-engineering-computer-science/bs-computer-science/,"BS in Computer Science — Computer Science, BS (Total Hours: 124)
+
+Term 1 (First Year - First Term) (16 credit hours):
+- ECON 1200 or ECON 1150 Principles Of Microeconomics or Principles Of Macroeconomics (3 cr)
+- PHIL 1010 Introduction To Logic (3 cr)
+- MATH 1850 Single Variable Calculus I (4 cr)
+- ENGL 1110 College Composition I (3 cr)
+- EECS 1030 Introduction to Computer Science and Engineering (3 cr)
+
+Term 2 (First Year - Second Term) (15 credit hours):
+- Natural Science Core (3 cr)
+- EECS 1510 Introduction To Object Oriented Programming (4 cr)
+- EECS 2000 EECS Professional Development (1 cr)
+- ENGL 2950 or ENGL 2960 Technical Writing or Professional and Business Writing (3 cr)
+- MATH 1860 Single Variable Calculus II (4 cr)
+
+Term 3 (Second Year - First Term) (16 credit hours):
+- Natural Science Core with Lab (4 cr)
+- EECS 1100 Digital Logic Design (4 cr)
+- EECS 2500 Linear Data Structures (4 cr)
+- MATH 2850 Elementary Multivariable Calculus (4 cr)
+
+Term 4 (Second Year - Second Term) (1 credit hours):
+- EECS 3940 Co-Op Experience (1 cr)
+
+Term 5 (Second Year - Third Term) (16 credit hours):
+- EECS 2110 Computer Architecture and Organization (3 cr)
+- EECS 2520 Discrete Structures (3 cr)
+- EECS 2510 Non-Linear Data Structures (4 cr)
+- MATH 1890 Elementary Linear Algebra (3 cr)
+- Arts/Humanities Core (3 cr)
+
+Term 6 (Third Year - First Term) (1 credit hours):
+- EECS 3940 Co-Op Experience (1 cr)
+
+Term 7 (Third Year - Second Term) (13 credit hours):
+- EECS 3540 Operating Systems And Systems Programming (3 cr)
+- EECS 3xxx/4xxx Electives: Technical Elective (3 cr)
+- EECS 3xxx/4xxx Electives: (3 cr)
+- Core Elective/ US Diversity (4 cr)
+
+Term 8 (Third Year - Third Term) (1 credit hours):
+- EECS 3940 Co-Op Experience (1 cr)
+
+Term 9 (Fourth Year - First Term) (12 credit hours):
+- EECS 3150 Data Communications (3 cr)
+- EECS 3560 Programming Languages and Paradigms (3 cr)
+- MIME 4000 Engineering Statistics I (3 cr)
+- Social Science Core/Non- US Diversity (3 cr)
+
+Term 10 (Fourth Year - Second Term) (17 credit hours):
+- EECS 4010 Senior Design Project I (1 cr)
+- EECS 4560 Database Systems I (3 cr)
+- EECS 4100 Theory of Computation (3 cr)
+- EECS 3550 Software Engineering (3 cr)
+- EECS 4180 Computer Networks (4 cr)
+- EECS 3xxx/4xxx Elective (3 cr)
+
+Term 11 (Fourth Year - Third Term) (1 credit hours):
+- EECS 3940 Co-Op Experience (1 cr)
+
+Term 12 (Fifth Year - First Term) (15 credit hours):
+- EECS 4020 Senior Design Project II (3 cr)
+- EECS 4590 Algorithms (3 cr)
+- EECS 4760 Computer Security (3 cr)
+- EECS 4xxx Technical Elective (3 cr)
+- EECS 4xxx Technical Elective (3 cr)"
+bs-cs:plan-2,bs-cs,BS in Computer Science,College of Engineering,"Computer Science - AI Concentration, BS",131,11,"BS in Computer Science - Computer Science - AI Concentration, BS",plan_of_study,2026-2027,https://catalog.utoledo.edu/undergraduate/engineering/electrical-engineering-computer-science/bs-computer-science/,"BS in Computer Science — Computer Science - AI Concentration, BS (Total Hours: 131)
+
+Term 1 (First Year - First Term) (16 credit hours):
+- ECON 1200 or ECON 1150 Principles Of Microeconomics or Principles Of Macroeconomics (3 cr)
+- PHIL 1010 Introduction To Logic (3 cr)
+- MATH 1850 Single Variable Calculus I (4 cr)
+- ENGL 1110 College Composition I (3 cr)
+- EECS 1030 Introduction to Computer Science and Engineering (3 cr)
+
+Term 2 (First Year - Second Term) (16 credit hours):
+- Natural Science Core with Lab (4 cr)
+- EECS 1510 Introduction To Object Oriented Programming (4 cr)
+- EECS 2000 EECS Professional Development (1 cr)
+- ENGL 2950 or ENGL 2960 Technical Writing or Professional and Business Writing (3 cr)
+- MATH 1860 Single Variable Calculus II (4 cr)
+
+Term 3 (Second Year - First Term) (18 credit hours):
+- Natural Science Core (3 cr)
+- EECS 1100 Digital Logic Design (4 cr)
+- EECS 2500 Linear Data Structures (4 cr)
+- MATH 2850 Elementary Multivariable Calculus (4 cr)
+- EECS 2010 Introduction to Artificial Intelligence (3 cr)
+
+Term 4 (Second Year - Second Term) (1 credit hours):
+- EECS 3940 Co-Op Experience (1 cr)
+
+Term 5 (Second Year - Third Term) (16 credit hours):
+- EECS 2110 Computer Architecture and Organization (3 cr)
+- EECS 2520 Discrete Structures (3 cr)
+- EECS 2510 Non-Linear Data Structures (4 cr)
+- MATH 1890 Elementary Linear Algebra (3 cr)
+- MATH 2600 Introduction To Statistics (3 cr)
+
+Term 6 (Third Year - First Term) (1 credit hours):
+- EECS 3940 Co-Op Experience (1 cr)
+
+Term 7 (Third Year - Second Term) (15 credit hours):
+- Social Science Core Elective (3 cr)
+- EECS 3540 Operating Systems And Systems Programming (3 cr)
+- EECS 3560 Programming Languages and Paradigms (3 cr)
+- EECS 4740 Artificial Intelligence (3 cr)
+- EECS 4750 Machine Learning (3 cr)
+
+Term 8 (Third Year - Third Term) (1 credit hours):
+- EECS 3940 Co-Op Experience (1 cr)
+
+Term 9 (Fourth Year - First Term) (16 credit hours):
+- Non- US Diversity Core Elective (3 cr)
+- US Diversity Core Elective (3 cr)
+- EECS 3xxx/4xxx Electives (3 cr)
+- EECS 4180 Computer Networks (4 cr)
+- EECS 4830 Artificial Neural Networks and Deep Learning (3 cr)
+
+Term 10 (Fourth Year - Second Term) (16 credit hours):
+- EECS 4010 Senior Design Project I (1 cr)
+- EECS 4560 Database Systems I (3 cr)
+- EECS 4100 Theory of Computation (3 cr)
+- EECS 3550 Software Engineering (3 cr)
+- EECS 4840 Generative AI and Large Language Models (3 cr)
+- EECS 3xxx/4xxx Elective (3 cr)
+
+Term 11 (Fifth Year - First Term) (15 credit hours):
+- EECS 4020 Senior Design Project II (3 cr)
+- EECS 4590 Algorithms (3 cr)
+- EECS 4760 Computer Security (3 cr)
+- Arts/Humanities Core Elective (3 cr)
+- EECS 4xxx Technical Elective (3 cr)"
+bs-cyber:plan-1,bs-cyber,BS in Cyber Security,College of Engineering,Sample Plan of Study,123,8,BS in Cyber Security - Sample Plan of Study,plan_of_study,2026-2027,https://catalog.utoledo.edu/undergraduate/engineering/electrical-engineering-computer-science/bs-cyber-security/,"BS in Cyber Security — Sample Plan of Study (Total Hours: 123)
+
+Term 1 (First Year - First Term) (14 credit hours):
+- CSET 1100 Introduction to Computer Science and Engineering Technology (4 cr)
+- PHIL 1010 Introduction To Logic (3 cr)
+- ENGT 1000 Engineering Technology Orientation (1 cr)
+- ENGL 1110 College Composition I (3 cr)
+- Social Science Elective (3 cr)
+
+Term 2 (First Year - Second Term) (14 credit hours):
+- CSET 1200 Object Oriented Programming and Data Structures (3 cr)
+- PHYS 2070 General Physics I (4 cr)
+- PHYS 2075 General Physics I - Lab (1 cr)
+- Communication Elective (3 cr)
+- ENGL 2950 Technical Writing (3 cr)
+
+Term 3 (Second Year - First Term) (16 credit hours):
+- MATH 2450 Calculus For Engineering Technology I (4 cr)
+- PHYS 2080 General Physics II (4 cr)
+- PHYS 2085 General Physics II - Lab (1 cr)
+- CSET 2200 PC and Industrial Networks (4 cr)
+- Multicultural Elective (3 cr)
+
+Term 4 (Second Year - Second Term) (17 credit hours):
+- MATH 2460 Calculus For Engineering Technology II (4 cr)
+- CYBR 1400 Ethical Behavior in Computing (4 cr)
+- CSET 2520 Discrete Structures (3 cr)
+- CYBR 2410 Digital Forensics (3 cr)
+- Social Science Elective (3 cr)
+
+Term 5 (Third Year - First Term) (14 credit hours):
+- MATH 2890 Numerical Methods And Linear Algebra (3 cr)
+- ENGT 2000 Professional Development (1 cr)
+- ENGT 3010 Applied Statistics And Design Of Experiments (4 cr)
+- CYBR 3350 Managing Security Projects (3 cr)
+- CYBR 3200 Client-Server Security Models (3 cr)
+
+Term 6 (Third Year - Second Term) (15 credit hours):
+- Natural Sciences Elective (4 cr)
+- CSET 3150 Introduction to Algorithms (4 cr)
+- CSET 3300 Database-Driven Web Sites (4 cr)
+- EECS 4720 Fundamentals of Cyber Security (3 cr)
+
+Term 7 (Fourth Year - First Term) (17 credit hours):
+- INFS 3400 Information Security, Data Governance, & Ethics in AI (3 cr)
+- CSET 4250 Applied Programming Languages (3 cr)
+- CSET 3600 Software Engineering and Human Interfacing (4 cr)
+- CSET 4350 Operating Systems (3 cr)
+- CSET 4750 Computer Networks And Data Communication (4 cr)
+
+Term 8 (Fourth Year - Second Term) (16 credit hours):
+- Humanities/Multicultural Elective (3 cr)
+- EECS 4770 Computer Hacking and Forensic Analysis (3 cr)
+- EECS 4740 Artificial Intelligence (3 cr)
+- ENGT 4050 Senior Technology Capstone (3 cr)
+- CSET 4850 Computer and Network Security (4 cr)"
+bs-ee:plan-1,bs-ee,BS in Electrical Engineering,College of Engineering,Electrical Engineering,131,11,BS in Electrical Engineering - Electrical Engineering,plan_of_study,2026-2027,https://catalog.utoledo.edu/undergraduate/engineering/electrical-engineering-computer-science/bs-electrical-engineering/,"BS in Electrical Engineering — Electrical Engineering (Total Hours: 131)
+
+Term 1 (First Term) (17 credit hours):
+- MATH 1850 Single Variable Calculus I (4 cr)
+- CHEM 1230 General Chemistry I (4 cr)
+- EECS 1000 Introduction to Electrical Engineering (3 cr)
+- ECON 1150 or ECON 1200 Principles Of Macroeconomics or Principles Of Microeconomics (3 cr)
+- ENGL 1110 College Composition I (3 cr)
+
+Term 2 (Second Term) (16 credit hours):
+- MATH 1860 Single Variable Calculus II (4 cr)
+- PHYS 2130 Physics For Science And Engineering Majors I (4 cr)
+- PHYS 2135 Physics for Science and Engineering Majors I - Lab (1 cr)
+- EECS 2000 EECS Professional Development (1 cr)
+- EECS 1500 Introduction to Programming (3 cr)
+- ENGL 2950 Technical Writing (3 cr)
+
+Term 3 (Third Term) (16 credit hours):
+- MATH 2850 Elementary Multivariable Calculus (4 cr)
+- PHYS 2140 Physics For Science And Engineering Majors II (4 cr)
+- PHYS 2145 Physics for Science and Engineering Majors II - Lab (1 cr)
+- EECS 1100 Digital Logic Design (4 cr)
+- Arts/Humanities Core (3 cr)
+
+Term 4 (Fourth Term) (16 credit hours):
+- MATH 2860 Elementary Differential Equations (3 cr)
+- MATH 2890 Numerical Methods And Linear Algebra (3 cr)
+- EECS 2110 Computer Architecture and Organization (3 cr)
+- EECS 2300 Electric Circuits (4 cr)
+- Diversity of US (3 cr)
+
+Term 5 (Fifth Term) (1 credit hours):
+- EECS 3940 Co-Op Experience (1 cr)
+
+Term 6 (Sixth Term) (16 credit hours):
+- EECS 3210 Signals and Systems (3 cr)
+- EECS 3220 Electric Circuits II (3 cr)
+- EECS 3400 Electronics I (4 cr)
+- EECS 3710 Electromagnetics I (3 cr)
+- Arts/Humanities Core/Non-US Diversity (3 cr)
+
+Term 7 (Seventh Term) (1 credit hours):
+- EECS 3940 Co-Op Experience (1 cr)
+
+Term 8 (Eighth Term) (16 credit hours):
+- EECS 3100 Embedded Systems (4 cr)
+- EECS 3420 Electronics II (3 cr)
+- EECS 3460 Electrical Energy Conversion (3 cr)
+- CIVE 1150 or MIME 3400 Engineering Mechanics: Statics or Thermodynamics I (3 cr)
+- Social Sciences Core (3 cr)
+
+Term 9 (Ninth Term) (1 credit hours):
+- EECS 3940 Co-Op Experience (1 cr)
+
+Term 10 (Tenth Term) (14 credit hours):
+- EECS 3300 Probabilistic Methods In Engineering (3 cr)
+- EECS 3440 Electronics Laboratory (1 cr)
+- EECS 3720 Electromagnetics II (3 cr)
+- EECS 4010 Senior Design Project I (1 cr)
+- EECS 4200 Feedback Control Systems (3 cr)
+- Technical Elective (3 cr)
+
+Term 11 (Eleventh Term) (17 credit hours):
+- EECS 3480 Energy Conversion Laboratory (1 cr)
+- EECS 4020 Senior Design Project II (3 cr)
+- EECS 4360 Communication Systems (3 cr)
+- EECS 4600 Solid State Devices (4 cr)
+- Technical Elective (3 cr)
+- Technical Elective (3 cr)"
+bs-ee:plan-2,bs-ee,BS in Electrical Engineering,College of Engineering,"Electrical Engineering - Assured Digital Microelectronics Concentration, BS",131,11,"BS in Electrical Engineering - Electrical Engineering - Assured Digital Microelectronics Concentration, BS",plan_of_study,2026-2027,https://catalog.utoledo.edu/undergraduate/engineering/electrical-engineering-computer-science/bs-electrical-engineering/,"BS in Electrical Engineering — Electrical Engineering - Assured Digital Microelectronics Concentration, BS (Total Hours: 131)
+
+Term 1 (First Term) (17 credit hours):
+- MATH 1850 Single Variable Calculus I (4 cr)
+- CHEM 1230 General Chemistry I (4 cr)
+- EECS 1000 Introduction to Electrical Engineering (3 cr)
+- ECON 1150 or ECON 1200 Principles Of Macroeconomics or Principles Of Microeconomics (3 cr)
+- ENGL 1110 College Composition I (3 cr)
+
+Term 2 (Second Term) (16 credit hours):
+- MATH 1860 Single Variable Calculus II (4 cr)
+- PHYS 2130 Physics For Science And Engineering Majors I (4 cr)
+- PHYS 2135 Physics for Science and Engineering Majors I - Lab (1 cr)
+- EECS 2000 EECS Professional Development (1 cr)
+- EECS 1500 Introduction to Programming (3 cr)
+- ENGL 2950 Technical Writing (3 cr)
+
+Term 3 (Third Term) (16 credit hours):
+- MATH 2850 Elementary Multivariable Calculus (4 cr)
+- PHYS 2140 Physics For Science And Engineering Majors II (4 cr)
+- PHYS 2145 Physics for Science and Engineering Majors II - Lab (1 cr)
+- EECS 1100 Digital Logic Design (4 cr)
+- Arts/Humanities Core (3 cr)
+
+Term 4 (Fourth Term) (16 credit hours):
+- MATH 2860 Elementary Differential Equations (3 cr)
+- MATH 2890 Numerical Methods And Linear Algebra (3 cr)
+- EECS 2110 Computer Architecture and Organization (3 cr)
+- EECS 2300 Electric Circuits (4 cr)
+- Diversity of US (3 cr)
+
+Term 5 (Fifth Term) (1 credit hours):
+- EECS 3940 Co-Op Experience (1 cr)
+
+Term 6 (Sixth Term) (16 credit hours):
+- EECS 3210 Signals and Systems (3 cr)
+- EECS 3220 Electric Circuits II (3 cr)
+- EECS 3400 Electronics I (4 cr)
+- EECS 3710 Electromagnetics I (3 cr)
+- Arts/Humanities Core/Non-US Diversity (3 cr)
+
+Term 7 (Seventh Term) (1 credit hours):
+- EECS 3940 Co-Op Experience (1 cr)
+
+Term 8 (Eighth Term) (16 credit hours):
+- EECS 3100 Embedded Systems (4 cr)
+- EECS 3420 Electronics II (3 cr)
+- EECS 3460 Electrical Energy Conversion (3 cr)
+- CIVE 1150 or MIME 3400 Engineering Mechanics: Statics or Thermodynamics I (3 cr)
+- Social Sciences Core (3 cr)
+
+Term 9 (Ninth Term) (1 credit hours):
+- EECS 3940 Co-Op Experience (1 cr)
+
+Term 10 (Tenth Term) (14 credit hours):
+- EECS 3300 Probabilistic Methods In Engineering (3 cr)
+- EECS 3440 Electronics Laboratory (1 cr)
+- EECS 3720 Electromagnetics II (3 cr)
+- EECS 4010 Senior Design Project I (1 cr)
+- EECS 4200 Feedback Control Systems (3 cr)
+- EECS 4050 VLSI and FPGA System Design & Applications (3.0 cr)
+
+Term 11 (Eleventh Term) (17 credit hours):
+- EECS 3480 Energy Conversion Laboratory (1 cr)
+- EECS 4020 Senior Design Project II (3 cr)
+- EECS 4360 Communication Systems (3 cr)
+- EECS 4600 Solid State Devices (4 cr)
+- EECS 4720 Fundamentals of Cyber Security (3 cr)
+- EECS 4800 Assured and Trusted Digital Microelectronics (3 cr)"
+bs-cset:plan-1,bs-cset,BS in Computer Science and Engineering Technology,College of Engineering,"Computer Science and Engineering Technology, BS",128,8,"BS in Computer Science and Engineering Technology - Computer Science and Engineering Technology, BS",plan_of_study,2026-2027,https://catalog.utoledo.edu/undergraduate/engineering/electrical-engineering-computer-science/bs-computer-science-engineering-technology/,"BS in Computer Science and Engineering Technology — Computer Science and Engineering Technology, BS (Total Hours: 128)
+
+Term 1 (First Term) (15 credit hours):
+- CSET 1100 Introduction to Computer Science and Engineering Technology (4 cr)
+- EET 2420 Electrical Instrumentation Laboratory (1 cr)
+- PHIL 1010 Introduction To Logic (3 cr)
+- ENGT 1000 Engineering Technology Orientation (1 cr)
+- ENGL 1110 College Composition I (3 cr)
+- Social Sciences Core (3 cr)
+
+Term 2 (Second Term) (18 credit hours):
+- CSET 1200 Object Oriented Programming and Data Structures (3 cr)
+- Communications Elective (3 cr)
+- PHYS 2070 General Physics I (4 cr)
+- PHYS 2075 General Physics I - Lab (1 cr)
+- EET 2210 Digital Logic Fundamentals (4 cr)
+- ENGL 2950 Technical Writing (3 cr)
+
+Term 3 (Third Term) (17 credit hours):
+- MATH 2450 Calculus For Engineering Technology I (4 cr)
+- PHYS 2080 General Physics II (4 cr)
+- PHYS 2085 General Physics II - Lab (1 cr)
+- CSET 2200 PC and Industrial Networks (4 cr)
+- CSET 2230 Assembly Language and Computer Architecture (4 cr)
+
+Term 4 (Fourth Term) (18 credit hours):
+- ENGT 3050 Fundamentals Of Electricity (4 cr)
+- MATH 2460 Calculus For Engineering Technology II (4 cr)
+- EET 2410 Mechatronics I (4 cr)
+- CSET 2520 Discrete Structures (3 cr)
+- Social Sciences Core (3 cr)
+
+Term 5 (Fifth Term) (15 credit hours):
+- ENGT 2000 Professional Development (1 cr)
+- ENGT 3010 Applied Statistics And Design Of Experiments (4 cr)
+- EET 3350 Embedded Systems Design (4 cr)
+- MATH 2890 Numerical Methods And Linear Algebra (3 cr)
+- CSET Technical Elective (3 cr)
+
+Term 6 (Sixth Term) (12 credit hours):
+- Natural Sciences Core (4 cr)
+- CSET 3150 Introduction to Algorithms (4 cr)
+- CSET 3300 Database-Driven Web Sites (4 cr)
+
+Term 7 (Seventh Term) (17 credit hours):
+- Professional Development Elective (3 cr)
+- CSET 3600 Software Engineering and Human Interfacing (4 cr)
+- CSET 4350 Operating Systems (3 cr)
+- CSET 4750 Computer Networks And Data Communication (4 cr)
+- Diversity of US (3 cr)
+
+Term 8 (Eighth Term) (16 credit hours):
+- Professional Development Elective (3 cr)
+- Arts/Humanities Core/Non-US Diversity (3 cr)
+- CSET 4250 Applied Programming Languages (3 cr)
+- ENGT 4050 Senior Technology Capstone (3 cr)
+- CSET 4850 Computer and Network Security (4 cr)"
+bs-cset:plan-2,bs-cset,BS in Computer Science and Engineering Technology,College of Engineering,"Computer Science and Engineering Technology, BS - Cyber Security concentration",128,8,"BS in Computer Science and Engineering Technology - Computer Science and Engineering Technology, BS - Cyber Security concentration",plan_of_study,2026-2027,https://catalog.utoledo.edu/undergraduate/engineering/electrical-engineering-computer-science/bs-computer-science-engineering-technology/,"BS in Computer Science and Engineering Technology — Computer Science and Engineering Technology, BS - Cyber Security concentration (Total Hours: 128)
+
+Term 1 (First Term) (15 credit hours):
+- CSET 1100 Introduction to Computer Science and Engineering Technology (4 cr)
+- EET 2420 Electrical Instrumentation Laboratory (1 cr)
+- PHIL 1010 Introduction To Logic (3 cr)
+- ENGT 1000 Engineering Technology Orientation (1 cr)
+- ENGL 1110 College Composition I (3 cr)
+- Social Sciences Core (3 cr)
+
+Term 2 (Second Term) (18 credit hours):
+- CSET 1200 Object Oriented Programming and Data Structures (3 cr)
+- PHYS 2070 General Physics I (4 cr)
+- PHYS 2075 General Physics I - Lab (1 cr)
+- Communications Elective (3 cr)
+- EET 2210 Digital Logic Fundamentals (4 cr)
+- ENGL 2950 Technical Writing (3 cr)
+
+Term 3 (Third Term) (17 credit hours):
+- PHYS 2080 General Physics II (4 cr)
+- PHYS 2085 General Physics II - Lab (1 cr)
+- MATH 2450 Calculus For Engineering Technology I (4 cr)
+- CSET 2200 PC and Industrial Networks (4 cr)
+- CSET 2230 Assembly Language and Computer Architecture (4 cr)
+
+Term 4 (Fourth Term) (18 credit hours):
+- ENGT 3050 Fundamentals Of Electricity (4 cr)
+- MATH 2460 Calculus For Engineering Technology II (4 cr)
+- CSET 2520 Discrete Structures (3 cr)
+- EET 2410 Mechatronics I (4 cr)
+- Social Sciences Core (3 cr)
+
+Term 5 (Fifth Term) (15 credit hours):
+- ENGT 2000 Professional Development (1 cr)
+- ENGT 3010 Applied Statistics And Design Of Experiments (4 cr)
+- EET 3350 Embedded Systems Design (4 cr)
+- MATH 2890 Numerical Methods And Linear Algebra (3 cr)
+- CSET Technical Elective (3 cr)
+
+Term 6 (Sixth Term) (12 credit hours):
+- Natural Sciences Core (4 cr)
+- CSET 3150 Introduction to Algorithms (4 cr)
+- CSET 3300 Database-Driven Web Sites (4 cr)
+
+Term 7 (Seventh Term) (17 credit hours):
+- Professional Development Elective (3 cr)
+- CSET 3600 Software Engineering and Human Interfacing (4 cr)
+- CSET 4350 Operating Systems (3 cr)
+- CSET 4750 Computer Networks And Data Communication (4 cr)
+- Diversity of US (3 cr)
+
+Term 8 (Eighth Term) (16 credit hours):
+- Professional Development Elective (3 cr)
+- Arts/Humanities Core/Non-US Diversity (3 cr)
+- CSET 4850 Computer and Network Security (4 cr)
+- CSET 4250 Applied Programming Languages (3 cr)
+- ENGT 4050 Senior Technology Capstone (3 cr)"
+bs-eet:plan-1,bs-eet,BS in Electrical Engineering Technology,College of Engineering,Sample Plan of Study,128,8,BS in Electrical Engineering Technology - Sample Plan of Study,plan_of_study,2026-2027,https://catalog.utoledo.edu/undergraduate/engineering/electrical-engineering-computer-science/bs-electrical-engineering-technology/,"BS in Electrical Engineering Technology — Sample Plan of Study (Total Hours: 128)
+
+Term 1 (First Term) (16 credit hours):
+- EECS 1000 Introduction to Electrical Engineering (3 cr)
+- MATH 1330 Trigonometry (3 cr)
+- ENGL 1110 College Composition I (3 cr)
+- EET 1010 DC Circuits (4 cr)
+- Arts/Humanities/Social Science Core (3 cr)
+
+Term 2 (Second Term) (17 credit hours):
+- ENGL 2950 Technical Writing (3 cr)
+- EET 1020 AC Circuits (4 cr)
+- MET 1250 Computer Aided Drafting and Design (3 cr)
+- EET 2210 Digital Logic Fundamentals (4 cr)
+- Arts/Humanities/Social Science Core (3 cr)
+
+Term 3 (Third Term) (16 credit hours):
+- MATH 2450 Calculus For Engineering Technology I (4 cr)
+- PHYS 2070 General Physics I (4 cr)
+- PHYS 2075 General Physics I - Lab (1 cr)
+- Communications Elective (3 cr)
+- EET 2010 Electronic Principles (4 cr)
+
+Term 4 (Fourth Term) (17 credit hours):
+- MATH 2460 Calculus For Engineering Technology II (4 cr)
+- PHYS 2080 General Physics II (4 cr)
+- PHYS 2085 General Physics II - Lab (1 cr)
+- EET 2020 Electronic Device Applications (4 cr)
+- CSET 2200 PC and Industrial Networks (4 cr)
+
+Term 5 (Fifth Term) (18 credit hours):
+- ENGT 3010 Applied Statistics And Design Of Experiments (4 cr)
+- ENGT 3020 Applied Engineering Mathematics (3 cr)
+- EET 3150 C Programming (4 cr)
+- EET 2410 Mechatronics I (4 cr)
+- MET 2100 Statics For Technology (3 cr)
+
+Term 6 (Sixth Term) (14 credit hours):
+- CHEM 1230 General Chemistry I (4 cr)
+- EET 3250 Network Analysis (3 cr)
+- EET 3350 Embedded Systems Design (4 cr)
+- Diversity of US/Arts/Humanities/Social Science Core (3 cr)
+
+Term 7 (Seventh Term) (15 credit hours):
+- EECS 4010 Senior Design Project I (1 cr)
+- EET 4350 Electric Power Systems (4 cr)
+- EET Technical Elective (4 cr)
+- Arts/Humanities/Social Science Core (3 cr)
+- Arts/Humanities/Social Science Core/Non-US Diversity (3 cr)
+
+Term 8 (Eighth Term) (15 credit hours):
+- Elective - Professional Development (4 cr)
+- EET 4450 Automatic Control Systems (4 cr)
+- EECS 4020 Senior Design Project II (3 cr)
+- EET Technical Elective (4 cr)"
+bs-it:plan-1,bs-it,BS in Information Technology,College of Engineering,"Information Technology, BS",128,8,"BS in Information Technology - Information Technology, BS",plan_of_study,2026-2027,https://catalog.utoledo.edu/undergraduate/engineering/electrical-engineering-computer-science/bs-information-technology/,"BS in Information Technology — Information Technology, BS (Total Hours: 128)
+
+Term 1 (First Term) (16 credit hours):
+- CSET 1100 Introduction to Computer Science and Engineering Technology (4 cr)
+- MATH 1730 Calculus with Applications to Business and Finance (5 cr)
+- ECON 1150 Principles Of Macroeconomics (3 cr)
+- ENGT 1000 Engineering Technology Orientation (1 cr)
+- ENGL 1110 College Composition I (3 cr)
+
+Term 2 (Second Term) (16 credit hours):
+- CSET 1200 Object Oriented Programming and Data Structures (3 cr)
+- ECON 1200 Principles Of Microeconomics (3 cr)
+- Natural Sciences Core and Natural Science Core Laboratory (4 cr)
+- ENGL 2950 Technical Writing (3 cr)
+- Social Sciences Core (3 cr)
+
+Term 3 (Third Term) (15 credit hours):
+- BUAD 2040 Financial Accounting Information (3 cr)
+- ENGT 2500 Technical Project Management (3 cr)
+- ITEC 2100 Small Computer Systems (3 cr)
+- Diversity of US (3 cr)
+- Arts/Humanities Core (3 cr)
+
+Term 4 (Fourth Term) (17 credit hours):
+- ENGT 3050 Fundamentals Of Electricity (4 cr)
+- BUAD 2020 Information Technology Management (3 cr)
+- BUAD 2050 Accounting For Business Decision-Making (3 cr)
+- Communications Elective (3 cr)
+- CSET 2200 PC and Industrial Networks (4 cr)
+
+Term 5 (Fifth Term) (16 credit hours):
+- ENGT 3010 Applied Statistics And Design Of Experiments (4 cr)
+- CSET 3200 Client/Server Computing (3 cr)
+- CSET 3100 Advanced Web Site Design (3 cr)
+- INFS 3770 Introduction To Database Systems (3 cr)
+- Art/Humanities Core (3 cr)
+
+Term 6 (Sixth Term) (16 credit hours):
+- Technical/Professional Development Elective (3 cr)
+- CSET 3300 Database-Driven Web Sites (4 cr)
+- BUAD 3020 Principles Of Manufacturing And Service Systems (3 cr)
+- CSET 3250 Client-Side Scripting (3 cr)
+- INFS 4300 Machine Learning for Prediction & Classification (3 cr)
+
+Term 7 (Seventh Term) (16 credit hours):
+- Technical/Professional Development Elective (3 cr)
+- BUAD 3030 Managerial And Behavioral Processes In Organizations (3 cr)
+- CSET 4100 SERVER-SIDE PROGRAMMING (3 cr)
+- CSET 4750 Computer Networks And Data Communication (4 cr)
+- CSET 4150 Web Server Administration (3 cr)
+
+Term 8 (Eighth Term) (16 credit hours):
+- Technical/Professional Development Elective (3 cr)
+- CSET 4250 Applied Programming Languages (3 cr)
+- ENGT 4050 Senior Technology Capstone (3 cr)
+- CSET 4850 Computer and Network Security (4 cr)
+- Natural Sciences Core (3 cr)"
+bs-it:plan-2,bs-it,BS in Information Technology,College of Engineering,"Information Technology- Cyber Security Concentration, BS",128,8,"BS in Information Technology - Information Technology- Cyber Security Concentration, BS",plan_of_study,2026-2027,https://catalog.utoledo.edu/undergraduate/engineering/electrical-engineering-computer-science/bs-information-technology/,"BS in Information Technology — Information Technology- Cyber Security Concentration, BS (Total Hours: 128)
+
+Term 1 (First Term) (16 credit hours):
+- CSET 1100 Introduction to Computer Science and Engineering Technology (4 cr)
+- MATH 1730 Calculus with Applications to Business and Finance (5 cr)
+- ECON 1150 Principles Of Macroeconomics (3 cr)
+- ENGT 1000 Engineering Technology Orientation (1 cr)
+- ENGL 1110 College Composition I (3 cr)
+
+Term 2 (Second Term) (16 credit hours):
+- CSET 1200 Object Oriented Programming and Data Structures (3 cr)
+- Social Sciences Core (3 cr)
+- ECON 1200 Principles Of Microeconomics (3 cr)
+- Natural Sciences Core and Natural Science Core Laboratory (4 cr)
+- ENGL 2950 Technical Writing (3 cr)
+
+Term 3 (Third Term) (15 credit hours):
+- BUAD 2040 Financial Accounting Information (3 cr)
+- ENGT 2500 Technical Project Management (3 cr)
+- ITEC 2100 Small Computer Systems (3 cr)
+- Diversity of US (3 cr)
+- Arts/Humanities Core (3 cr)
+
+Term 4 (Fourth Term) (17 credit hours):
+- ENGT 3050 Fundamentals Of Electricity (4 cr)
+- BUAD 2020 Information Technology Management (3 cr)
+- BUAD 2050 Accounting For Business Decision-Making (3 cr)
+- Communication Elective (3 cr)
+- CSET 2200 PC and Industrial Networks (4 cr)
+
+Term 5 (Fifth Term) (16 credit hours):
+- ENGT 3010 Applied Statistics And Design Of Experiments (4 cr)
+- CSET 3200 Client/Server Computing (3 cr)
+- CSET 3100 Advanced Web Site Design (3 cr)
+- INFS 3770 Introduction To Database Systems (3 cr)
+- Art/Humanities Core/ Non-US Diversity (3 cr)
+
+Term 6 (Sixth Term) (16 credit hours):
+- Technical/Professional Development Elective (3 cr)
+- CSET 3300 Database-Driven Web Sites (4 cr)
+- BUAD 3020 Principles Of Manufacturing And Service Systems (3 cr)
+- CSET 3250 Client-Side Scripting (3 cr)
+- INFS 4300 Machine Learning for Prediction & Classification (3 cr)
+
+Term 7 (Seventh Term) (16 credit hours):
+- Technical/Professional Development Elective (3 cr)
+- CSET 4100 SERVER-SIDE PROGRAMMING (3 cr)
+- BUAD 3030 Managerial And Behavioral Processes In Organizations (3 cr)
+- CSET 4750 Computer Networks And Data Communication (4 cr)
+- CSET 4150 Web Server Administration (3 cr)
+
+Term 8 (Eighth Term) (16 credit hours):
+- Technical/Professional Development Elective (3 cr)
+- CSET 4250 Applied Programming Languages (3 cr)
+- ENGT 4050 Senior Technology Capstone (3 cr)
+- CSET 4850 Computer and Network Security (4 cr)
+- Natural Sciences Core (3 cr)"
+bs-bioe:plan-1,bs-bioe,BS in Bioengineering,College of Engineering,Sample Plan of Study,128,11,BS in Bioengineering - Sample Plan of Study,plan_of_study,2026-2027,https://catalog.utoledo.edu/undergraduate/engineering/bioengineering/bs-bioengineering/,"BS in Bioengineering — Sample Plan of Study (Total Hours: 128)
+
+Term 1 (First Term) (15 credit hours):
+- BIOE 1000 Orientation and Introduction to Bioengineering Computing (2 cr)
+- CHEM 1230 General Chemistry I (4 cr)
+- CHEM 1280 General Chemistry Lab I (1 cr)
+- MATH 1850 Single Variable Calculus I (4 cr)
+- ENGL 1110 College Composition I (3 cr)
+- BIOE 1410 Freshman Design Innovation I (1 cr)
+
+Term 2 (Second Term) (17 credit hours):
+- BIOE 1200 Introduction to Bioengineering Applications (2 cr)
+- CHEM 1240 General Chemistry II (4 cr)
+- CHEM 1290 General Chemistry Lab II (1 cr)
+- MATH 1860 Single Variable Calculus II (4 cr)
+- PHYS 2130 Physics For Science And Engineering Majors I (4 cr)
+- PHYS 2135 Physics for Science and Engineering Majors I - Lab (1 cr)
+- BIOE 1420 Freshman Design Innovation II (1 cr)
+
+Term 3 (Third Term) (17 credit hours):
+- CIVE 1150 Engineering Mechanics: Statics (3 cr)
+- BIOL 2170 Fundamentals of Life Science: Biomolecules, Cells, and Inheritance (4 cr)
+- BIOL 2180 Fundamentals of Life Science Laboratory: Biomolecules, Cells, and Inheritance (1 cr)
+- MATH 2850 Elementary Multivariable Calculus (4 cr)
+- PHYS 2140 Physics For Science And Engineering Majors II (4 cr)
+- PHYS 2145 Physics for Science and Engineering Majors II - Lab (1 cr)
+
+Term 4 (Fourth Term) (16 credit hours):
+- BIOE 1010 Professional Development (1 cr)
+- BIOE 2200 Biomaterials (3 cr)
+- MATH 2860 Elementary Differential Equations (3 cr)
+- BIOE 2300 Biomedical Quality Control (3 cr)
+- BIOE 3110 Introduction To Biomechanics (3 cr)
+- BIOE 2100 Bioengineering Thermodynamics (3 cr)
+
+Term 5 (Fifth Term) (15 credit hours):
+- ENGL 2950 Technical Writing (3 cr)
+- Arts/Humanities Core (3 cr)
+- Social Sciences Core (6 cr)
+- Diversity of US (3 cr)
+
+Term 6 (Sixth Term) (1 credit hours):
+- BIOE 3940 Co-Op Experience (1 cr)
+
+Term 7 (Seventh Term) (16 credit hours):
+- BIOE 3500 Bioprocessing Laboratory (3 cr)
+- BIOE 4100 Physiology And Anatomy For Bioengineers (3 cr)
+- EECS 2300 Electric Circuits (4 cr)
+- Technical Electives (6 cr)
+
+Term 8 (Eighth Term) (1 credit hours):
+- BIOE 3940 Co-Op Experience (1 cr)
+
+Term 9 (Ninth Term) (14 credit hours):
+- BIOE 3300 Biomedical Electronics (3 cr)
+- BIOE 3400 Biotransport Phenomena (3 cr)
+- BIOE 4140 Biomedical Instrumentation Laboratory (2 cr)
+- BIOE 4410 Bioengineering Design Project I (3 cr)
+- Technical Elective (3 cr)
+
+Term 10 (Tenth Term) (1 credit hours):
+- BIOE 3940 Co-Op Experience (1 cr)
+
+Term 11 (Eleventh Term) (15 credit hours):
+- BIOE 4120 Biosignal Processing (3 cr)
+- BIOE 4750 Experimental Methods In Orthopedic Biomechanics (3 cr)
+- BIOE 4420 Bioengineering Design Project II (3 cr)
+- BIOE Technical Elective (3 cr)
+- Arts/Humanities Core/Non-US Diversity (3 cr)"
+bs-chee:plan-1,bs-chee,BS in Chemical Engineering,College of Engineering,Bachelor of Science in Chemical Engineering,131,11,BS in Chemical Engineering - Bachelor of Science in Chemical Engineering,plan_of_study,2026-2027,https://catalog.utoledo.edu/undergraduate/engineering/chemical-engineering/bs-chemical-engineering/,"BS in Chemical Engineering — Bachelor of Science in Chemical Engineering (Total Hours: 131)
+
+Term 1 (First Term) (15 credit hours):
+- CHEM 1230 General Chemistry I (4 cr)
+- CHEM 1280 General Chemistry Lab I (1 cr)
+- MATH 1850 Single Variable Calculus I (4 cr)
+- CHEE 1000 Orientation And Computing For Chemical and Environmental Engineers (3 cr)
+- ENGL 1110 College Composition I (3 cr)
+
+Term 2 (Second Term) (16 credit hours):
+- CHEM 1240 General Chemistry II (4 cr)
+- CHEM 1290 General Chemistry Lab II (1 cr)
+- MATH 1860 Single Variable Calculus II (4 cr)
+- COMM 1010 Communication Principles And Practices (3 cr)
+- CHEE 1010 Professional Development (1 cr)
+- CHEE 2010 Mass And Energy Balances (3 cr)
+
+Term 3 (Third Term) (16 credit hours):
+- PHYS 2130 Physics For Science And Engineering Majors I (4 cr)
+- PHYS 2135 Physics for Science and Engineering Majors I - Lab (1 cr)
+- MATH 2850 Elementary Multivariable Calculus (4 cr)
+- CHEM 2410 Organic Chemistry I (3 cr)
+- CHEM 2460 Organic Chemistry Laboratory I for Non-Majors (1 cr)
+- CHEE 2230 Chemical Engineering Thermodynamics I (3 cr)
+
+Term 4 (Fourth Term) (16 credit hours):
+- MATH 2860 Elementary Differential Equations (3 cr)
+- CHEM 2420 Organic Chemistry II (3 cr)
+- CHEM 2470 Organic Chemistry Laboratory II for Non-Majors (1 cr)
+- CHEE 2330 Chemical Engineering Thermodynamics II (3 cr)
+- Social Sciences Core (3 cr)
+- Elective (3 cr)
+
+Term 5 (Fifth Term) (1 credit hours):
+- CHEE 3940 Co-Op Work Experience (1 cr)
+
+Term 6 (Sixth Term) (17 credit hours):
+- PHYS 2140 Physics For Science And Engineering Majors II (4 cr)
+- PHYS 2145 Physics for Science and Engineering Majors II - Lab (1 cr)
+- Advanced Chemistry Elective (3 cr)
+- CHEE 2110 Process Fluid Mechanics (3 cr)
+- CHEE 3030 Separation Processes (3 cr)
+- CHEE 3110 Process Heat Transfer (3 cr)
+
+Term 7 (Seventh Term) (1 credit hours):
+- CHEE 3940 Co-Op Work Experience (1 cr)
+
+Term 8 (Eighth Term) (18 credit hours):
+- Advanced Chemistry Elective (3 cr)
+- Engineering Elective (3 cr)
+- CHEE 3120 Mass Transfer (3 cr)
+- CHEE 3300 Reactor Engineering And Design (3 cr)
+- CHEE 4500 Chemical Engineering Laboratory I (3 cr)
+- ENGL 2950 Technical Writing (3 cr)
+
+Term 9 (Ninth Term) (1 credit hours):
+- CHEE 3940 Co-Op Work Experience (1 cr)
+
+Term 10 (Tenth Term) (15 credit hours):
+- Diversity of US (3 cr)
+- Social Sciences Core (3 cr)
+- Social Sciences Core (3 cr)
+- Engineering Elective (3 cr)
+- CHEE 4520 Chemical Process Economics And Design (3 cr)
+
+Term 11 (Eleventh Term) (15 credit hours):
+- Advanced Science Elective (3 cr)
+- CHEE Elective (3 cr)
+- CHEE 3400 Process Dynamics And Control (3 cr)
+- CHEE 4540 Chemical Process Simulation And Design (3 cr)
+- CHEE 4550 Chemical Engineering Laboratory II (3 cr)"
+bs-cive:plan-1,bs-cive,BS in Civil Engineering,College of Engineering,Sample Plan of Study,130,11,BS in Civil Engineering - Sample Plan of Study,plan_of_study,2026-2027,https://catalog.utoledo.edu/undergraduate/engineering/civil-environmental-engineering/bs-civil-engineering/,"BS in Civil Engineering — Sample Plan of Study (Total Hours: 130)
+
+Term 1 (First Term) (15 credit hours):
+- CHEM 1230 General Chemistry I (4 cr)
+- CIVE 1000 Freshman Civil Engineering Experience (1 cr)
+- CIVE 1100 Civil Engineering Measurements (3 cr)
+- CET 1100 Building Information Modeling (3 cr)
+- MATH 1850 Single Variable Calculus I (4 cr)
+
+Term 2 (Second Term) (16 credit hours):
+- CIVE 2000 Professional Development (1 cr)
+- ENGL 1110 College Composition I (3 cr)
+- MATH 1860 Single Variable Calculus II (4 cr)
+- PHYS 2130 Physics For Science And Engineering Majors I (4 cr)
+- PHYS 2135 Physics for Science and Engineering Majors I - Lab (1 cr)
+- Arts/Humanities/Social Science Core (3 cr)
+
+Term 3 (Third Term) (18 credit hours):
+- CIVE 1150 Engineering Mechanics: Statics (3 cr)
+- ENGT 3600 Engineering Economics (3 cr)
+- MATH 1890 Elementary Linear Algebra (3 cr)
+- MATH 2850 Elementary Multivariable Calculus (4 cr)
+- PHYS 2140 Physics For Science And Engineering Majors II (4 cr)
+- PHYS 2145 Physics for Science and Engineering Majors II - Lab (1 cr)
+
+Term 4 (Fourth Term) (1 credit hours):
+- CIVE 3940 First Co-op Experience (1 cr)
+
+Term 5 (Fifth Term) (15 credit hours):
+- CIVE 1160 Engineering Mechanics: Strength Of Materials (3 cr)
+- MATH 2860 Elementary Differential Equations (3 cr)
+- MIME 2300 Engineering Dynamics (3 cr)
+- Arts/Humanities/Social Science Core (3 cr)
+- ENGL 2950 Technical Writing (3 cr)
+
+Term 6 (Sixth Term) (1 credit hours):
+- CIVE 3940 Second Co-op Experience (1 cr)
+
+Term 7 (Seventh Term) (15 credit hours):
+- CIVE 1170 Fluid Mechanics For Civil Engineers (3 cr)
+- CIVE 2110 Civil Engineering Materials With Laboratory (3 cr)
+- CIVE 3120 Civil Engineering Systems Analysis (3 cr)
+- CIVE 3310 Structural Analysis (3 cr)
+- Fundamentals of Engineering Technical Elective (3 cr)
+
+Term 8 (Eighth Term) (1 credit hours):
+- CIVE 3940 Third Co-op Experience (1 cr)
+
+Term 9 (Ninth Term) (18 credit hours):
+- CIVE 3210 Soil Mechanics (3 cr)
+- CIVE 3420 Reinforced Concrete Design I (3 cr)
+- CIVE 3510 Transportation Engineering I (3 cr)
+- CIVE 3610 Water Supply And Treatment (3 cr)
+- CIVE Technical Elective (3 cr)
+- Arts/Humanities/Social Science Core (3 cr)
+
+Term 10 (Tenth Term) (15 credit hours):
+- CIVE 3220 Foundation Engineering (3 cr)
+- CIVE 3410 Steel Design I (3 cr)
+- CIVE 3520 Transportation Engineering II (3 cr)
+- MIME 4000 Engineering Statistics I (3 cr)
+- Arts/Humanities/Social Science Core (3 cr)
+
+Term 11 (Eleventh Term) (15 credit hours):
+- CIVE 3630 Wastewater Engineering (3 cr)
+- CIVE 4750 Senior Design Projects (3 cr)
+- CIVE Technical Elective (3 cr)
+- Technical Elective (3 cr)
+- Arts/Humanities Core/Non-US Diversity (3 cr)"
+bs-enve:plan-1,bs-enve,BS in Environmental Engineering,College of Engineering,Sample Plan of Study,130,11,BS in Environmental Engineering - Sample Plan of Study,plan_of_study,2026-2027,https://catalog.utoledo.edu/undergraduate/engineering/civil-environmental-engineering/bs-environmental-engineering/,"BS in Environmental Engineering — Sample Plan of Study (Total Hours: 130)
+
+Term 1 (First Term) (15 credit hours):
+- CHEE 1000 Orientation And Computing For Chemical and Environmental Engineers (3 cr)
+- CHEM 1230 General Chemistry I (4 cr)
+- CHEM 1280 General Chemistry Lab I (1 cr)
+- EEES 2020 or EEES 2030 Introduction to the Environment: Energy and Climate or Introduction to the Environment Land-Use and Water (3 cr)
+- MATH 1850 Single Variable Calculus I (4 cr)
+
+Term 2 (Second Term) (16 credit hours):
+- CHEE 2010 Mass And Energy Balances (3 cr)
+- CHEM 1240 General Chemistry II (4 cr)
+- CHEM 1290 General Chemistry Lab II (1 cr)
+- CIVE 2000 Professional Development (1 cr)
+- MATH 1860 Single Variable Calculus II (4 cr)
+- CET 1100 Building Information Modeling (3 cr)
+
+Term 3 (Third Term) (18 credit hours):
+- CHEE 2230 Chemical Engineering Thermodynamics I (3 cr)
+- CIVE 2550 Sustainable Systems (3 cr)
+- ENGL 1110 College Composition I (3 cr)
+- MATH 2850 Elementary Multivariable Calculus (4 cr)
+- PHYS 2130 Physics For Science And Engineering Majors I (4 cr)
+- PHYS 2135 Physics for Science and Engineering Majors I - Lab (1 cr)
+
+Term 4 (Fourth Term) (1 credit hours):
+- CIVE 3940 First Co-op Experience (1 cr)
+
+Term 5 (Fifth Term) (15 credit hours):
+- CIVE 1150 Engineering Mechanics: Statics (3 cr)
+- ECON 3240 Environmental Economics (3 cr)
+- ENGL 2950 or ENGL 2960 Technical Writing or Professional and Business Writing (3 cr)
+- MATH 2860 Elementary Differential Equations (3 cr)
+- Arts/Humanities/Social Science Core (3 cr)
+
+Term 6 (Sixth Term) (1 credit hours):
+- CIVE 3940 Second Co-op Experience (1 cr)
+
+Term 7 (Seventh Term) (18 credit hours):
+- CIVE 1160 Engineering Mechanics: Strength Of Materials (3 cr)
+- CIVE 1170 Fluid Mechanics For Civil Engineers (3 cr)
+- CIVE 3120 Civil Engineering Systems Analysis (3 cr)
+- EEES 3050 General Ecology (3 cr)
+- Arts/Humanities/Social Science Core (3 cr)
+- Arts/Humanities/Social Science Core (3 cr)
+
+Term 8 (Eighth Term) (1 credit hours):
+- CIVE 3940 Third Co-op Experience (1 cr)
+
+Term 9 (Ninth Term) (15 credit hours):
+- CIVE 3210 Soil Mechanics (3 cr)
+- CIVE 3610 Water Supply And Treatment (3 cr)
+- CIVE 3620 Air Pollution Engineering I (3 cr)
+- CIVE 4610 Hydrology And Water Resources (3 cr)
+- CIVE 4670 Waste Management (3 cr)
+
+Term 10 (Tenth Term) (15 credit hours):
+- CIVE 4680 Environmental Law (3 cr)
+- MIME 4000 Engineering Statistics I (3 cr)
+- Technical Elective (3 cr)
+- Arts/Humanities/Social Science Core (3 cr)
+- Arts/Humanities/Social Science Core (3 cr)
+
+Term 11 (Eleventh Term) (15 credit hours):
+- CIVE 3630 Wastewater Engineering (3 cr)
+- CIVE 4750 Senior Design Projects (3 cr)
+- Technical Elective (3 cr)
+- Technical Elective (3 cr)
+- EEES Technical Elective (3 cr)"
+bs-cet:plan-1,bs-cet,BS in Construction Engineering Technology,College of Engineering,Sample Plan of Study,127,11,BS in Construction Engineering Technology - Sample Plan of Study,plan_of_study,2026-2027,https://catalog.utoledo.edu/undergraduate/engineering/civil-environmental-engineering/bs-construction-engineering-technology/,"BS in Construction Engineering Technology — Sample Plan of Study (Total Hours: 127)
+
+Term 1 (First Term) (16 credit hours):
+- MATH 1330 Trigonometry (3 cr)
+- CIVE 1000 Freshman Civil Engineering Experience (1 cr)
+- GNEN 1800 Engineering Applications of Mathematics (3 cr)
+- ENGL 1110 College Composition I (3 cr)
+- CET 1100 Building Information Modeling (3 cr)
+- Social Science/Arts/Humanities/Diversity of US Core (3 cr)
+
+Term 2 (Second Term) (16 credit hours):
+- ENGL 2950 Technical Writing (3 cr)
+- MATH 1850 Single Variable Calculus I (4 cr)
+- PHYS 2130 Physics For Science And Engineering Majors I (4 cr)
+- PHYS 2135 Physics for Science and Engineering Majors I - Lab (1 cr)
+- CIVE 1100 Civil Engineering Measurements (3 cr)
+- CIVE 2000 Professional Development (1 cr)
+
+Term 3 (Third Term) (1 credit hours):
+- CIVE 3940 Co-Op Experience (1 cr)
+
+Term 4 (Fourth Term) (15 credit hours):
+- CET 1150 Construction Materials and Systems (3 cr)
+- CET 1250 Building Systems (3 cr)
+- CIVE 1150 Engineering Mechanics: Statics (3 cr)
+- Social Science/Arts/Humanities/Non-US Diversity Core (3 cr)
+- COMM Elective (3 cr)
+
+Term 5 (Fifth Term) (13 credit hours):
+- CET 2060 Construction Estimating (3 cr)
+- CIVE 1160 Engineering Mechanics: Strength Of Materials (3 cr)
+- CET 2010 Construction Safety (1 cr)
+- CET 2030 Construction Graphics (3 cr)
+- Social Science / Arts / Humanities Core (3 cr)
+
+Term 6 (Sixth Term) (1 credit hours):
+- CIVE 3940 Co-Op Experience (1 cr)
+
+Term 7 (Seventh Term) (16 credit hours):
+- CET 2250 Structural Design (4 cr)
+- CIVE 2110 Civil Engineering Materials With Laboratory (3 cr)
+- CET 3220 Hydrology And Hydraulics (3 cr)
+- CET 3160 Construction Contracts (3 cr)
+- Natural Science Core (3 cr)
+
+Term 8 (Eighth Term) (17 credit hours):
+- CET 3010 Advanced Building Information Modeling (4 cr)
+- CET 4250 Advanced Structural Design (4 cr)
+- CET 4460 Construction Management And Scheduling (3 cr)
+- Professional Development or Technical Elective (3 cr)
+- Social Science / Arts / Humanities Core (3 cr)
+
+Term 9 (Ninth Term) (1 credit hours):
+- CIVE 3940 Co-Op Experience (1 cr)
+
+Term 10 (Tenth Term) (16 credit hours):
+- CET 3210 Surveying Applications (3 cr)
+- CIVE 3210 Soil Mechanics (3 cr)
+- ENGT 3010 Applied Statistics And Design Of Experiments (4 cr)
+- Professional Development or Technical Elective (3 cr)
+- Social Science / Arts / Humanities Core (3 cr)
+
+Term 11 (Eleventh Term) (15 credit hours):
+- ENGT 4050 Senior Technology Capstone (3 cr)
+- CET 3120 Advanced Construction Materials (3 cr)
+- CIVE 3220 Foundation Engineering (3 cr)
+- ENGT 3600 Engineering Economics (3 cr)
+- Social Science / Arts / Humanities Core (3 cr)"
+bs-me:plan-1,bs-me,BS in Mechanical Engineering,College of Engineering,BS in Mechanical Engineering with no concentration (general),125,11,BS in Mechanical Engineering - BS in Mechanical Engineering with no concentration (general),plan_of_study,2026-2027,https://catalog.utoledo.edu/undergraduate/engineering/mechanical-industrial-manufacturing-engineering/bs-mechanical-engineering/,"BS in Mechanical Engineering — BS in Mechanical Engineering with no concentration (general) (Total Hours: 125)
+
+Term 1 (First Year - First Term) (15 credit hours):
+- MIME 1020 Orientation to Mechanical Engineering I (2 cr)
+- MIME 1110 Introduction to CAD for Mechanical Engineers (2 cr)
+- CHEM 1230 General Chemistry I (4 cr)
+- MATH 1850 Single Variable Calculus I (4 cr)
+- ENGL 1110 College Composition I (3 cr)
+
+Term 2 (First Year - Second Term) (16 credit hours):
+- MIME 1030 Orientation to Mechanical Engineering II (2 cr)
+- MIME 1120 Intermediate CAD for Mechanical Engineers (2 cr)
+- MATH 1860 Single Variable Calculus II (4 cr)
+- PHYS 2130 Physics For Science And Engineering Majors I (4 cr)
+- PHYS 2135 Physics for Science and Engineering Majors I - Lab (1 cr)
+- ENGL 2950 Technical Writing (3 cr)
+
+Term 3 (Second Year - First Term) (15 credit hours):
+- MIME 1650 Materials Science & Engineering (3 cr)
+- CIVE 1150 Engineering Mechanics: Statics (3 cr)
+- MATH 2850 Elementary Multivariable Calculus (4 cr)
+- PHYS 2140 Physics For Science And Engineering Majors II (4 cr)
+- PHYS 2145 Physics for Science and Engineering Majors II - Lab (1 cr)
+
+Term 4 (Second Year - Second Term) (16 credit hours):
+- MATH 2870 Introduction to Differential Equations and Linear Algebra for Engineers (4 cr)
+- MIME 2300 Engineering Dynamics (3 cr)
+- CIVE 1160 Engineering Mechanics: Strength Of Materials (3 cr)
+- ECON 1010 or ECON 1150 or ECON 1200 Introduction To Economic Issues or Principles Of Macroeconomics or Principles Of Microeconomics (3 cr)
+- Non-US Diversity (3 cr)
+
+Term 5 (Second Year - Third Term) (1 credit hours):
+- MIME 3940 Co-Op Experience (1 cr)
+
+Term 6 (Third Year - First Term) (15 credit hours):
+- MIME 2650 Manufacturing Processes (3 cr)
+- MIME 2700 Applied Measure & Instrument (4 cr)
+- MIME 3100 Mechanical Design 1 with Lab (4 cr)
+- MIME 3600 Introduction to Thermodynamics with Lab (4 cr)
+
+Term 7 (Third Year - Second Term) (1 credit hours):
+- MIME 3940 Co-Op Experience (1 cr)
+
+Term 8 (Third Year - Third Term) (14 credit hours):
+- MIME 3320 Mechanical Design II (3 cr)
+- MIME 3340 Mechanical Vibrations with Laboratory (4 cr)
+- MIME 3610 Fluid Mechanics with Lab (4 cr)
+- Social Sciences (or Humanities) Core (3 cr)
+
+Term 9 (Fourth Year - First Term) (1 credit hours):
+- MIME 3940 Co-Op Experience (1 cr)
+
+Term 10 (Fourth Year - Second Term) (16 credit hours):
+- MIME 3200 Senior Design Projects I (3 cr)
+- MIME 3620 Introduction to Heat Transfer with Lab (4 cr)
+- MIME 3380 Modeling and Control of Engineering Systems (3 cr)
+- Technical Elelctive (3 cr)
+- Technical Elelctive (3 cr)
+
+Term 11 (Fifth Year - First Term) (15 credit hours):
+- MIME 4200 Senior Design Projects II (3 cr)
+- Arts/Humanities/Non-US Div Core (3 cr)
+- Technical Elective (3 cr)
+- Technical Elective (3 cr)
+- Humanities (or Social Sciences) Core (3 cr)"
+bs-me:plan-2,bs-me,BS in Mechanical Engineering,College of Engineering,BS in Mechanical Engineering with a Mechatronics Concentration,131,11,BS in Mechanical Engineering - BS in Mechanical Engineering with a Mechatronics Concentration,plan_of_study,2026-2027,https://catalog.utoledo.edu/undergraduate/engineering/mechanical-industrial-manufacturing-engineering/bs-mechanical-engineering/,"BS in Mechanical Engineering — BS in Mechanical Engineering with a Mechatronics Concentration (Total Hours: 131)
+
+Term 1 (First Term) (17 credit hours):
+- MATH 1850 Single Variable Calculus I (4 cr)
+- ENGL 1110 College Composition I (3 cr)
+- CHEM 1230 General Chemistry I (4 cr)
+- MIME 1000 Orientation To ME & IE (3 cr)
+- MIME 1100 Introduction to CAD (3 cr)
+
+Term 2 (Second Term) (16 credit hours):
+- MATH 1860 Single Variable Calculus II (4 cr)
+- PHYS 2130 Physics For Science And Engineering Majors I (4 cr)
+- PHYS 2135 Physics for Science and Engineering Majors I - Lab (1 cr)
+- MIME 1010 Professional Development (1 cr)
+- Select one of the following: (3 cr)
+- ECON 1010 Introduction To Economic Issues
+- ECON 1150 Principles Of Macroeconomics
+- ECON 1200 Principles Of Microeconomics
+- ENGL 2950 Technical Writing (3 cr)
+
+Term 3 (Third Term) (18 credit hours):
+- MATH 2850 Elementary Multivariable Calculus (4 cr)
+- PHYS 2140 Physics For Science And Engineering Majors II (4 cr)
+- PHYS 2145 Physics for Science and Engineering Majors II - Lab (1 cr)
+- MIME 1650 Materials Science & Engineering (3 cr)
+- CIVE 1150 Engineering Mechanics: Statics (3 cr)
+- Arts/Humanities Core (3 cr)
+
+Term 4 (Fourth Term) (16 credit hours):
+- MATH 2860 Elementary Differential Equations (3 cr)
+- MIME 2650 Manufacturing Processes (3 cr)
+- MIME 4000 Engineering Statistics I (3 cr)
+- CIVE 1160 Engineering Mechanics: Strength Of Materials (3 cr)
+- MIME 2700 Applied Measure & Instrument (4 cr)
+
+Term 5 (Fifth Term) (1 credit hours):
+- MIME 3940 Co-Op Experience (1 cr)
+
+Term 6 (Sixth Term) (13 credit hours):
+- MIME 2300 Engineering Dynamics (3 cr)
+- MIME 3300 Design And Analysis Of Mechanical Systems (3 cr)
+- MIME 3310 Mechanical Design I (3 cr)
+- MIME 3330 Mechanics Laboratory (1 cr)
+- MIME 3400 Thermodynamics I (3 cr)
+
+Term 7 (Seventh Term) (1 credit hours):
+- MIME 3940 Co-Op Experience (1 cr)
+
+Term 8 (Eighth Term) (17 credit hours):
+- MIME 3320 Mechanical Design II (3 cr)
+- MIME 3360 Vibration Laboratory (1 cr)
+- MIME 3370 Mechanical Vibration (3 cr)
+- MIME 3410 Thermodynamics II (3 cr)
+- MIME 3420 Fluids Laboratory (1 cr)
+- MIME 3430 Fluid Mechanics (3 cr)
+- Diversity of US (3 cr)
+
+Term 9 (Ninth Term) (1 credit hours):
+- MIME 3940 Co-Op Experience (1 cr)
+
+Term 10 (Tenth Term) (16 credit hours):
+- MIME 3200 Senior Design Projects I (3 cr)
+- MIME 3380 Modeling and Control of Engineering Systems (3 cr)
+- MIME 3440 Heat Transfer (3 cr)
+- MIME 3450 Energy Laboratory (1 cr)
+- MIME 4460 MATLAB and C/C++ for Engineers (3 cr)
+- Technical Elective (3 cr)
+
+Term 11 (Eleventh Term) (15 credit hours):
+- MIME 4200 Senior Design Projects II (3 cr)
+- MIME 4430 or MIME 4450 Automotive Control Systems or Automation Design (3 cr)
+- MIME 4440 Mechatronics (3 cr)
+- Arts/Humanities Core/Non-US Diversity (3 cr)
+- Social Sciences Core (3 cr)"
+bs-met:plan-1,bs-met,BS in Mechanical Engineering Technology,College of Engineering,Sample Plan of Study,128,8,BS in Mechanical Engineering Technology - Sample Plan of Study,plan_of_study,2026-2027,https://catalog.utoledo.edu/undergraduate/engineering/mechanical-industrial-manufacturing-engineering/bs-mechanical-engineering-technology/,"BS in Mechanical Engineering Technology — Sample Plan of Study (Total Hours: 128)
+
+Term 1 (First Term) (16 credit hours):
+- ENGT 1000 Engineering Technology Orientation (1 cr)
+- MATH 1330 Trigonometry (3 cr)
+- MET 1020 Technical Drawing (3 cr)
+- MET 1050 Computers for Engineering Technology (3 cr)
+- MET 1110 Metal Machining And Processes (3 cr)
+- Arts/Humanities Core (3 cr)
+
+Term 2 (Second Term) (16 credit hours):
+- ENGL 1110 College Composition I (3 cr)
+- ENGT 2000 Professional Development (1 cr)
+- PHYS 2070 General Physics I (4 cr)
+- PHYS 2075 General Physics I - Lab (1 cr)
+- MET 1120 Metal Machining & Processes Lab (1 cr)
+- MET 1250 Computer Aided Drafting and Design (3 cr)
+- Social Sciences Core (3 cr)
+
+Term 3 (Third Term) (18 credit hours):
+- ENGL 2950 Technical Writing (3 cr)
+- PHYS 2080 General Physics II (4 cr)
+- PHYS 2085 General Physics II - Lab (1 cr)
+- MATH 2450 Calculus For Engineering Technology I (4 cr)
+- MET 2100 Statics For Technology (3 cr)
+- MET 2350 Advanced Computer Aided Drafting and Design (3 cr)
+
+Term 4 (Fourth Term) (16 credit hours):
+- MET 2050 Fluid And Hydraulic Mechanics (4 cr)
+- MATH 2460 Calculus For Engineering Technology II (4 cr)
+- MET 2210 Technical Thermodynamics (4 cr)
+- MET 2120 Strength Of Materials For Technology (4 cr)
+
+Term 5 (Fifth Term) (18 credit hours):
+- MET 3400 Applied Dynamics (3 cr)
+- COMM 2820 Group Communication (3 cr)
+- ENGT 3010 Applied Statistics And Design Of Experiments (4 cr)
+- ENGT 3020 Applied Engineering Mathematics (3 cr)
+- CHEM 1230 General Chemistry I (4 cr)
+- CHEM 1280 General Chemistry Lab I (1 cr)
+
+Term 6 (Sixth Term) (14 credit hours):
+- MET 3200 Mechanical Design I (3 cr)
+- MET 3100 Applied Thermodynamics (4 cr)
+- Technical Elective (3 cr)
+- MET 2310 Materials Science (3 cr)
+- MET 2320 Materials Science Laboratory (1 cr)
+
+Term 7 (Seventh Term) (17 credit hours):
+- MET 4200 Mechanical Design II (3 cr)
+- Social Sciences Core (3 cr)
+- MET 4100 Applied Fluid Mechanics (4 cr)
+- ENGT 3050 Fundamentals Of Electricity (4 cr)
+- Diversity of US (3 cr)
+
+Term 8 (Eighth Term) (13 credit hours):
+- ENGT 4050 Senior Technology Capstone (3 cr)
+- EET 4450 Automatic Control Systems (4 cr)
+- Professional Development Elective (3 cr)
+- Arts/Humanities Core/Non-US Diversity (3 cr)"
+bs-data-sci:plan-1,bs-data-sci,BS in Data Science,College of Natural Sciences and Mathematics,"Data Science-Astrophysics Concentration, BS",119-120,8,"BS in Data Science - Data Science-Astrophysics Concentration, BS",plan_of_study,2026-2027,https://catalog.utoledo.edu/undergraduate/natural-sciences-mathematics/school-of-interdisciplinary-data-science/bs-data-science/,"BS in Data Science — Data Science-Astrophysics Concentration, BS (Total Hours: 119-120)
+
+Term 1 (First Term) (13-14 credit hours):
+- NSM 1000 Foundations of Academic Success for Science and Math Majors (0-1 cr)
+- MATH 1850 Single Variable Calculus I (4 cr)
+- DATA 2500 Data Science I (3 cr)
+- ENGL 1110 College Composition I (3 cr)
+- Arts/Humanities Core (3 cr)
+
+Term 2 (Second Term) (15 credit hours):
+- MATH 1860 Single Variable Calculus II (4 cr)
+- ENGL 1130 College Composition II: Academic Disciplines And Discourse (3 cr)
+- CSET 1100 Introduction to Computer Science and Engineering Technology (4 cr)
+- ASTR 2020 Stars, Galaxies, And The Universe (3 cr)
+- NSM 1500 Building a Career in Science and Math (1 cr)
+
+Term 3 (Third Term) (15 credit hours):
+- MATH 2850 Elementary Multivariable Calculus (4 cr)
+- MATH 3610 Statistical Methods I (3 cr)
+- PHYS 2130 Physics For Science And Engineering Majors I (4 cr)
+- PHYS 2135 Physics for Science and Engineering Majors I - Lab (1 cr)
+- EECS 1030 Introduction to Computer Science and Engineering (3 cr)
+
+Term 4 (Fourth Term) (15 credit hours):
+- MATH 1890 Elementary Linear Algebra (3 cr)
+- MATH 3620 Statistical Methods II (3 cr)
+- EECS 1510 Introduction To Object Oriented Programming (4 cr)
+- PHYS 2140 Physics For Science And Engineering Majors II (4 cr)
+- PHYS 2145 Physics for Science and Engineering Majors II - Lab (1 cr)
+
+Term 5 (Fifth Term) (16 credit hours):
+- MATH 4680 Introduction To Theory Of Probability (3 cr)
+- PHYS 3310 Modern Physics I ( WAC ) (3 cr)
+- CSET 3300 Database-Driven Web Sites (4 cr)
+- Non‐US Diversity (3 cr)
+- Social Science Core (3 cr)
+
+Term 6 (Sixth Term) (16 credit hours):
+- MATH 4690 Introduction To Mathematical Statistics (3 cr)
+- PHIL 3160 Data Science Ethics (3 cr)
+- ASTR 3880 Foundations of Astronomy (4 cr)
+- Elective (3 cr)
+- Arts/Humanities Core (3 cr)
+
+Term 7 (Seventh Term) (15 credit hours):
+- GEPL 4110 Geographic Information Systems (3 cr)
+- ECON 4810 Econometrics Models And Methods I (3 cr)
+- Natural Sciences Core (3 cr)
+- ART 2800 Visual Literacy-Data Visualization (3 cr)
+- EECS 4750 Machine Learning (3 cr)
+
+Term 8 (Eighth Term) (14 credit hours):
+- DATA 4500 Data Science II (3 cr)
+- Social Sciences Core (3 cr)
+- US Diversity (3 cr)
+- Electives (5 cr)"
+bs-data-sci:plan-2,bs-data-sci,BS in Data Science,College of Natural Sciences and Mathematics,"Data Science-Environmental Data Concentration, BS",120,8,"BS in Data Science - Data Science-Environmental Data Concentration, BS",plan_of_study,2026-2027,https://catalog.utoledo.edu/undergraduate/natural-sciences-mathematics/school-of-interdisciplinary-data-science/bs-data-science/,"BS in Data Science — Data Science-Environmental Data Concentration, BS (Total Hours: 120)
+
+Term 1 (First Term) (14 credit hours):
+- NSM 1000 Foundations of Academic Success for Science and Math Majors (1 cr)
+- MATH 1850 Single Variable Calculus I (4 cr)
+- HHS 2500 Data Science I (3 cr)
+- ENGL 1110 College Composition I (3 cr)
+- Arts/Humanities Core (3 cr)
+
+Term 2 (Second Term) (15 credit hours):
+- NSM 1500 Building a Career in Science and Math (1 cr)
+- MATH 1860 Single Variable Calculus II (4 cr)
+- ENGL 1130 College Composition II: Academic Disciplines And Discourse (3 cr)
+- CSET 1100 Introduction to Computer Science and Engineering Technology (4 cr)
+- Social Sciences Core (3 cr)
+
+Term 3 (Third Term) (15 credit hours):
+- MATH 2850 Elementary Multivariable Calculus (4 cr)
+- MATH 3610 Statistical Methods I (3 cr)
+- EEES 2100 Fundamentals Of Geology (4 cr)
+- EECS 1030 Introduction to Computer Science and Engineering (3 cr)
+- EEES 1020 Introductory Geology Laboratory (1 cr)
+
+Term 4 (Fourth Term) (17 credit hours):
+- MATH 1890 Elementary Linear Algebra (3 cr)
+- MATH 3620 Statistical Methods II (3 cr)
+- EECS 1510 Introduction To Object Oriented Programming (4 cr)
+- CSET 3300 Database-Driven Web Sites (4 cr)
+- EEES 2020 Introduction to the Environment: Energy and Climate (3 cr)
+
+Term 5 (Fifth Term) (15 credit hours):
+- MATH 4680 Introduction To Theory Of Probability (3 cr)
+- EEES 2030 Introduction to the Environment Land-Use and Water (3 cr)
+- Social Sciences Core (3 cr)
+- Non‐US Diversity (3 cr)
+- Arts/Humanities Core (3 cr)
+
+Term 6 (Sixth Term) (15 credit hours):
+- ART 2800 Visual Literacy-Data Visualization (3 cr)
+- MATH 4690 Introduction To Mathematical Statistics (3 cr)
+- PHIL 3160 Data Science Ethics (3 cr)
+- EEES 3900 Literature and Communications in the Environmental Sciences (3 cr)
+- Diversity of US (3 cr)
+
+Term 7 (Seventh Term) (16 credit hours):
+- GEPL 4110 Geographic Information Systems (3 cr)
+- ECON 4810 Econometrics Models And Methods I (3 cr)
+- EEES 4160 Environmental Data Management and Visualization (3 cr)
+- EEES 4490 Remote Sensing of The Environment (4 cr)
+- EECS 4750 Machine Learning (3 cr)
+
+Term 8 (Eighth Term) (13 credit hours):
+- HHS 4500 Data Science II (3 cr)
+- Social Sciences Core (3 cr)
+- Elective (3 cr)
+- Natural Science Core (4 cr)"
+bs-data-sci:plan-3,bs-data-sci,BS in Data Science,College of Natural Sciences and Mathematics,"Data Science-Individualized Concentration, BS",120-121,8,"BS in Data Science - Data Science-Individualized Concentration, BS",plan_of_study,2026-2027,https://catalog.utoledo.edu/undergraduate/natural-sciences-mathematics/school-of-interdisciplinary-data-science/bs-data-science/,"BS in Data Science — Data Science-Individualized Concentration, BS (Total Hours: 120-121)
+
+Term 1 (First Year - First Term) (14 credit hours):
+- NSM 1000 Foundations of Academic Success for Science and Math Majors (1 cr)
+- MATH 1850 Single Variable Calculus I (4 cr)
+- HHS 2500 Data Science I (3 cr)
+- ENGL 1110 College Composition I (3 cr)
+- Arts/Humanities Core (3 cr)
+
+Term 2 (First Year - Second Term) (15 credit hours):
+- ENGL 1130 College Composition II: Academic Disciplines And Discourse (3 cr)
+- MATH 1860 Single Variable Calculus II (4 cr)
+- CSET 1100 Introduction to Computer Science and Engineering Technology (4 cr)
+- Elective in Concentration/Minor requirement (3 cr)
+- NSM 1500 Building a Career in Science and Math (1 cr)
+
+Term 3 (Second Year - Third Term) (16 credit hours):
+- ART 2800 Visual Literacy-Data Visualization (3 cr)
+- MATH 2850 Elementary Multivariable Calculus (4 cr)
+- MATH 3610 Statistical Methods I (3 cr)
+- EECS 1030 Introduction to Computer Science and Engineering (3 cr)
+- Elective (3 cr)
+
+Term 4 (Second Year - Fourth Term) (14-15 credit hours):
+- MATH 1890 Elementary Linear Algebra (3 cr)
+- MATH 3620 Statistical Methods II (3 cr)
+- EECS 1510 Introduction To Object Oriented Programming (4 cr)
+- Natural Sciences Core and Natural Sciences Core Laboratory (4-5 cr)
+
+Term 5 (Third Year - Fifth Term) (16 credit hours):
+- MATH 4680 Introduction To Theory Of Probability (3 cr)
+- CSET 3300 Database-Driven Web Sites (4 cr)
+- Elective in Concentration/ Minor requirement (3 cr)
+- US Diversity (WAC) (3 cr)
+- Social Sciences Core (3 cr)
+
+Term 6 (Third Year - Sixth Term) (15 credit hours):
+- MATH 4690 Introduction To Mathematical Statistics (3 cr)
+- PHIL 3160 Data Science Ethics (3 cr)
+- Elective in Concentration/ Minor requirement (3 cr)
+- Elective (3 cr)
+- Arts/Humanities Core (3 cr)
+
+Term 7 (Fourth Year - Seventh Term) (15 credit hours):
+- GEPL 4110 Geographic Information Systems (3 cr)
+- ECON 4810 Econometrics Models And Methods I (3 cr)
+- EECS 4750 Machine Learning (3 cr)
+- Natural Science Core (3 cr)
+- Elective in Concentration/ Minor requirement (3 cr)
+
+Term 8 (Fourth Year - Eighth Term) (15 credit hours):
+- HHS 4500 Data Science II (3 cr)
+- Elective in Concentration/ Minor requirement (3 cr)
+- Social Science Core (3 cr)
+- Non-US Diversity (3 cr)
+- Elective (3 cr)"
+bs-data-sci:plan-4,bs-data-sci,BS in Data Science,College of Natural Sciences and Mathematics,"Data Science-Public Health Data Concentration, BS",120-122,8,"BS in Data Science - Data Science-Public Health Data Concentration, BS",plan_of_study,2026-2027,https://catalog.utoledo.edu/undergraduate/natural-sciences-mathematics/school-of-interdisciplinary-data-science/bs-data-science/,"BS in Data Science — Data Science-Public Health Data Concentration, BS (Total Hours: 120-122)
+
+Term 1 (First Term) (14 credit hours):
+- NSM 1000 Foundations of Academic Success for Science and Math Majors (1 cr)
+- MATH 1850 Single Variable Calculus I (4 cr)
+- HHS 2500 Data Science I (3 cr)
+- ENGL 1110 College Composition I (3 cr)
+- Arts/Humanities Core (3 cr)
+
+Term 2 (Second Term) (15 credit hours):
+- MATH 1860 Single Variable Calculus II (4 cr)
+- ENGL 1130 College Composition II: Academic Disciplines And Discourse (3 cr)
+- CSET 1100 Introduction to Computer Science and Engineering Technology (4 cr)
+- Social Sciences Core (3 cr)
+- NSM 1500 Building a Career in Science and Math (1 cr)
+
+Term 3 (Third Term) (14-15 credit hours):
+- MATH 2850 Elementary Multivariable Calculus (4 cr)
+- MATH 3610 Statistical Methods I (3 cr)
+- Natural Sciences Core & Natural Sciences Core Laboratory (4-5 cr)
+- EECS 1030 Introduction to Computer Science and Engineering (3 cr)
+
+Term 4 (Fourth Term) (17 credit hours):
+- MATH 1890 Elementary Linear Algebra (3 cr)
+- MATH 3620 Statistical Methods II (3 cr)
+- EECS 1510 Introduction To Object Oriented Programming (4 cr)
+- CSET 3300 Database-Driven Web Sites (4 cr)
+- HEAL 2700 Introduction to Public Health (3 cr)
+
+Term 5 (Fifth Term) (15 credit hours):
+- MATH 4680 Introduction To Theory Of Probability (3 cr)
+- ART 2800 Visual Literacy-Data Visualization (3 cr)
+- HEAL 3000 Global Health (3 cr)
+- HEAL 2750 Introduction to Epidemiology (3 cr)
+- US Diversity (WAC) (3 cr)
+
+Term 6 (Sixth Term) (15 credit hours):
+- MATH 4690 Introduction To Mathematical Statistics (3 cr)
+- PHIL 3160 Data Science Ethics (3 cr)
+- Diversity of US (3 cr)
+- HEAL 3500 Environmental Health (3 cr)
+- Elective (3 cr)
+
+Term 7 (Seventh Term) (15-16 credit hours):
+- GEPL 4110 Geographic Information Systems (3 cr)
+- HEAL 3600 Prevention And Control Of Disease (3 cr)
+- ECON 4810 Econometrics Models And Methods I (3 cr)
+- EECS 4750 Machine Learning (3 cr)
+- Natural Sciences Core (3-4 cr)
+
+Term 8 (Eighth Term) (15 credit hours):
+- HHS 4500 Data Science II (3 cr)
+- HEAL 4800 Public Health Research And Statistics (3 cr)
+- Social Sciences Core (3 cr)
+- Arts/Humanities Core (3 cr)
+- Non-US Diversity (3 cr)"
+bs-math:plan-1,bs-math,BS in Mathematics,College of Natural Sciences and Mathematics,Bachelor of Science in Mathematics: Concentration: Pure Mathematics,120,8,BS in Mathematics - Bachelor of Science in Mathematics: Concentration: Pure Mathematics,plan_of_study,2026-2027,https://catalog.utoledo.edu/undergraduate/natural-sciences-mathematics/mathematics-statistics/bs-mathematics/,"BS in Mathematics — Bachelor of Science in Mathematics: Concentration: Pure Mathematics (Total Hours: 120)
+
+Term 1 (First Term) (13 credit hours):
+- MATH 1850 Single Variable Calculus I (4 cr)
+- NSM 1000 Foundations of Academic Success for Science and Math Majors (1 cr)
+- ENGL 1110 College Composition I (3 cr)
+- Natural Sciences Core (4 cr)
+- Natural Science Core Laboratory (1 cr)
+
+Term 2 (Second Term) (17 credit hours):
+- MATH 1860 Single Variable Calculus II (4 cr)
+- NSM 1500 Building a Career in Science and Math (1 cr)
+- ENGL 1130 College Composition II: Academic Disciplines And Discourse (3 cr)
+- Natural Sciences Core (3 cr)
+- Social Sciences Core (3 cr)
+- Diversity of US (3 cr)
+
+Term 3 (Third Term) (17 credit hours):
+- MATH 2850 Elementary Multivariable Calculus (4 cr)
+- MATH 3190 or MATH 2190 Introduction To Mathematical Analysis or Foundations of Mathematics (3 cr)
+- Non-US Diversity (3 cr)
+- Arts/Humanities Core (3 cr)
+- STEM Elective (4 cr)
+
+Term 4 (Fourth Term) (13 credit hours):
+- MATH 3320 Introduction To Abstract Algebra 1 (3 cr)
+- MATH 2860 Elementary Differential Equations (3 cr)
+- MATH 1890 or MATH 2890 Elementary Linear Algebra or Numerical Methods And Linear Algebra (3 cr)
+- Related Field (4 cr)
+
+Term 5 (Fifth Term) (15 credit hours):
+- MATH 4330 or MATH 4820 Abstract Algebra I or Introduction To Real Analysis I (3 cr)
+- STEM Elective (3 cr)
+- Arts/Humanities Core (3 cr)
+- Elective (3 cr)
+- Related Elective (3 cr)
+
+Term 6 (Sixth Term) (15 credit hours):
+- MATH 4880 Complex Variables (3 cr)
+- MATH 4340 or MATH 4830 Abstract Algebra II or Introduction To Real Analysis II (3 cr)
+- Social Sciences Core/STEM Elective (6 cr)
+- Elective (3 cr)
+
+Term 7 (Seventh Term) (15 credit hours):
+- MATH 4820 or MATH 4330 Introduction To Real Analysis I or Abstract Algebra I (3 cr)
+- Select one of the folowing: (3 cr)
+- MATH 4450 Introduction To Topology I
+- MATH 4300 Linear Algebra I
+- MATH 4540 Classical Differential Geometry I
+- Advanced Math Elective (3 cr)
+- Related Electives (6 cr)
+
+Term 8 (Eighth Term) (15 credit hours):
+- Advanced Math Elective (3 cr)
+- Elective 1 (3 cr)
+- Related Electives (9 cr)"
+bs-math:plan-2,bs-math,BS in Mathematics,College of Natural Sciences and Mathematics,Bachelor of Science in Mathematics: Concentration: Applied Mathematics,120,8,BS in Mathematics - Bachelor of Science in Mathematics: Concentration: Applied Mathematics,plan_of_study,2026-2027,https://catalog.utoledo.edu/undergraduate/natural-sciences-mathematics/mathematics-statistics/bs-mathematics/,"BS in Mathematics — Bachelor of Science in Mathematics: Concentration: Applied Mathematics (Total Hours: 120)
+
+Term 1 (First Term) (13 credit hours):
+- MATH 1850 Single Variable Calculus I (4 cr)
+- NSM 1000 Foundations of Academic Success for Science and Math Majors (1 cr)
+- ENGL 1110 College Composition I (3 cr)
+- Natural Sciences Core (4 cr)
+- Natural Sciences Laboratory (1 cr)
+
+Term 2 (Second Term) (18 credit hours):
+- MATH 1860 Single Variable Calculus II (4 cr)
+- NSM 1500 Building a Career in Science and Math (1 cr)
+- ENGL 1130 College Composition II: Academic Disciplines And Discourse (3 cr)
+- Natural Sciences Core (4 cr)
+- Social Sciences Core (3 cr)
+- Diversity of US (3 cr)
+
+Term 3 (Third Term) (16 credit hours):
+- MATH 2850 Elementary Multivariable Calculus (4 cr)
+- MATH 3190 or MATH 2190 Introduction To Mathematical Analysis or Foundations of Mathematics (3 cr)
+- Non-US Diversity (3 cr)
+- Arts/Humanities Core (3 cr)
+- STEM Elective (3 cr)
+
+Term 4 (Fourth Term) (15 credit hours):
+- MATH 2860 Elementary Differential Equations (3 cr)
+- MATH 3320 Introduction To Abstract Algebra ( or Related Field or Elective ) 1 (3 cr)
+- MATH 1890 or MATH 2890 Elementary Linear Algebra or Numerical Methods And Linear Algebra (3 cr)
+- Arts/Humanities Core (3 cr)
+- Related Field or Elective (3 cr)
+
+Term 5 (Fifth Term) (13 credit hours):
+- MATH 4710 Methods Of Numerical Analysis I (3 cr)
+- MATH 4330 Abstract Algebra I ( or Related Field or Elective ) (3 cr)
+- STEM Elective (4 cr)
+- Related Field or Elective (3 cr)
+
+Term 6 (Sixth Term) (15 credit hours):
+- MATH 4720 Methods Of Numerical Analysis II (3 cr)
+- MATH 4880 or MATH 4820 Complex Variables or Introduction To Real Analysis I (3 cr)
+- Social Sciences Core (3 cr)
+- STEM Elective (3 cr)
+- Elective (3 cr)
+
+Term 7 (Seventh Term) (15 credit hours):
+- MATH 4820 or MATH 4880 Introduction To Real Analysis I ( or Related Field or Elective ) or Complex Variables (3 cr)
+- Select one of the following: (3 cr)
+- MATH 3610 Statistical Methods I
+- MATH 4680 Introduction To Theory Of Probability
+- MATH 4800 Ordinary Differential Equations
+- MATH 4810 Partial Differential Equations
+- MATH 4350 or MATH 4300 Applied Linear Algebra or Linear Algebra I (3 cr)
+- Related Field or Elective (3 cr)
+- Related Field or Elective (3 cr)
+
+Term 8 (Eighth Term) (15 credit hours):
+- MATH 4300 or MATH 4350 Linear Algebra I ( or Related Field or Elective ) or Applied Linear Algebra (3 cr)
+- Math Elective 3000-4000 Level (3 cr)
+- Related Field or Elective (3 cr)
+- Related Field or Elective (3 cr)
+- Related Field or Elective (3 cr)"
+bs-math:plan-3,bs-math,BS in Mathematics,College of Natural Sciences and Mathematics,Bachelor of Science in Mathematics: Concentration: Computer Science,120,8,BS in Mathematics - Bachelor of Science in Mathematics: Concentration: Computer Science,plan_of_study,2026-2027,https://catalog.utoledo.edu/undergraduate/natural-sciences-mathematics/mathematics-statistics/bs-mathematics/,"BS in Mathematics — Bachelor of Science in Mathematics: Concentration: Computer Science (Total Hours: 120)
+
+Term 1 (First Term) (13 credit hours):
+- MATH 1850 Single Variable Calculus I (4 cr)
+- NSM 1000 Foundations of Academic Success for Science and Math Majors (1 cr)
+- ENGL 1110 College Composition I (3 cr)
+- Natural Science Core (4 cr)
+- Natural Science Core Laboratory (1 cr)
+
+Term 2 (Second Term) (18 credit hours):
+- MATH 1860 Single Variable Calculus II (4 cr)
+- NSM 1500 Building a Career in Science and Math (1 cr)
+- ENGL 1130 College Composition II: Academic Disciplines And Discourse (3 cr)
+- Natural Science Core (4 cr)
+- Social Science Core (3 cr)
+- Diversity of US (3 cr)
+
+Term 3 (Third Term) (16 credit hours):
+- MATH 2850 Elementary Multivariable Calculus (4 cr)
+- MATH 3190 or MATH 2190 Introduction To Mathematical Analysis or Foundations of Mathematics (3 cr)
+- Non-US Diversity (3 cr)
+- STEM Elective (3 cr)
+- Arts/Humanities Core (3 cr)
+
+Term 4 (Fourth Term) (15 credit hours):
+- MATH 3320 or MATH 4330 Introduction To Abstract Algebra ( or Related Field or Elective ) or Abstract Algebra I (3 cr)
+- MATH 2860 Elementary Differential Equations (3 cr)
+- MATH 1890 or MATH 2890 Elementary Linear Algebra or Numerical Methods And Linear Algebra (3 cr)
+- Arts/Humanities Core (3 cr)
+- EECS Elective (3 cr)
+
+Term 5 (Fifth Term) (12 credit hours):
+- MATH 4710 Methods Of Numerical Analysis I (3 cr)
+- MATH 4330 or MATH 3320 Abstract Algebra I ( or Related Field or Elective ) or Introduction To Abstract Algebra (3 cr)
+- STEM Elective (3 cr)
+- EECS Elective (3 cr)
+
+Term 6 (Sixth Term) (15 credit hours):
+- MATH 4720 or MATH 4350 Methods Of Numerical Analysis II or Applied Linear Algebra (3 cr)
+- MATH 4880 or MATH 4820 Complex Variables ( or Related Field or Elective ) or Introduction To Real Analysis I (3 cr)
+- Social Sciences Core (3 cr)
+- EECS Elective (3 cr)
+- Elective (3 cr)
+
+Term 7 (Seventh Term) (16 credit hours):
+- MATH 4380 Discrete Structures And Analysis Of Algorithms (3 cr)
+- EECS 2500 Linear Data Structures ( or EECS 3000- 4000 level ) (4 cr)
+- MATH 4820 or MATH 4880 Introduction To Real Analysis I ( or Math Elective 3000-4000 Level ) or Complex Variables (3 cr)
+- EECS Elective (3 cr)
+- STEM Elective (3 cr)
+
+Term 8 (Eighth Term) (15 credit hours):
+- Math Elective 3000-4000 Level (3 cr)
+- EECS 3000-4000 level course or EECS 2500 (3 cr)
+- Related Field or Elective (3 cr)
+- Related Field or Elective (3 cr)
+- Related Field or Elective (3 cr)"
+bs-math:plan-4,bs-math,BS in Mathematics,College of Natural Sciences and Mathematics,Bachelor of Science in Mathematics: Concentration: Statistics,120,8,BS in Mathematics - Bachelor of Science in Mathematics: Concentration: Statistics,plan_of_study,2026-2027,https://catalog.utoledo.edu/undergraduate/natural-sciences-mathematics/mathematics-statistics/bs-mathematics/,"BS in Mathematics — Bachelor of Science in Mathematics: Concentration: Statistics (Total Hours: 120)
+
+Term 1 (First Term) (13 credit hours):
+- MATH 1850 Single Variable Calculus I (4 cr)
+- NSM 1000 Foundations of Academic Success for Science and Math Majors (1 cr)
+- ENGL 1110 College Composition I (3 cr)
+- Natural Sciences Core (4 cr)
+- Natural Sciences Laboratory (1 cr)
+
+Term 2 (Second Term) (18 credit hours):
+- MATH 1860 Single Variable Calculus II (4 cr)
+- ENGL 1130 College Composition II: Academic Disciplines And Discourse (3 cr)
+- NSM 1500 Building a Career in Science and Math (1 cr)
+- Natural Sciences Core (4 cr)
+- Social Science Core (3 cr)
+- Diversity of US (3 cr)
+
+Term 3 (Third Term) (16 credit hours):
+- MATH 2850 Elementary Multivariable Calculus (4 cr)
+- MATH 3190 or MATH 2190 Introduction To Mathematical Analysis or Foundations of Mathematics (3 cr)
+- MATH 3610 Statistical Methods I (3 cr)
+- Non-US Diversity (3 cr)
+- STEM Elective (3 cr)
+
+Term 4 (Fourth Term) (16 credit hours):
+- MATH 1890 or MATH 2890 Elementary Linear Algebra or Numerical Methods And Linear Algebra (3 cr)
+- MATH 3620 Statistical Methods II (3 cr)
+- Arts/Humanities Core (3 cr)
+- Social Sciences Core (3 cr)
+- STEM Elective (4 cr)
+
+Term 5 (Fifth Term) (15 credit hours):
+- MATH 4680 Introduction To Theory Of Probability (3 cr)
+- STEM Elective (3 cr)
+- Arts/Humanities Core (3 cr)
+- Related Field or Elective (3 cr)
+- Related Field or Elective (3 cr)
+
+Term 6 (Sixth Term) (15 credit hours):
+- MATH 4690 Introduction To Mathematical Statistics (3 cr)
+- Elective (3 cr)
+- Related Field or Elective (3 cr)
+- Related Field or Elective (3 cr)
+- Related Field or Elective (3 cr)
+
+Term 7 (Seventh Term) (15 credit hours):
+- MATH 4600 Advanced Statistical Methods I (3 cr)
+- Math Elective 3000-4000 Level (3 cr)
+- Related Field or Elective (3 cr)
+- Related Field or Elective (3 cr)
+- Related Field or Elective (3 cr)
+
+Term 8 (Eighth Term) (12 credit hours):
+- MATH 4350 Applied Linear Algebra (3 cr)
+- MATH 4610 Applications Of Statistics II (3 cr)
+- Related Field or Elective (3 cr)
+- Related Field or Elective (3 cr)"
+bs-math:plan-5,bs-math,BS in Mathematics,College of Natural Sciences and Mathematics,Bachelor of Science in Mathematics: Concentration: Actuarial Science,120,8,BS in Mathematics - Bachelor of Science in Mathematics: Concentration: Actuarial Science,plan_of_study,2026-2027,https://catalog.utoledo.edu/undergraduate/natural-sciences-mathematics/mathematics-statistics/bs-mathematics/,"BS in Mathematics — Bachelor of Science in Mathematics: Concentration: Actuarial Science (Total Hours: 120)
+
+Term 1 (First Term) (14 credit hours):
+- MATH 1860 Single Variable Calculus II (4 cr)
+- NSM 1000 Foundations of Academic Success for Science and Math Majors (1 cr)
+- ENGL 1110 College Composition I (3 cr)
+- ECON 1150 Principles Of Macroeconomics (3 cr)
+- Non-US Diversity (3 cr)
+
+Term 2 (Second Term) (17 credit hours):
+- MATH 2850 Elementary Multivariable Calculus (4 cr)
+- MATH 1890 or MATH 2890 Elementary Linear Algebra or Numerical Methods And Linear Algebra (3 cr)
+- NSM 1500 Building a Career in Science and Math (1 cr)
+- ENGL 1130 College Composition II: Academic Disciplines And Discourse (3 cr)
+- ECON 1200 Principles Of Microeconomics (3 cr)
+- BUAD 1020 Micro-Computer Applications In Business (3 cr)
+
+Term 3 (Third Term) (17 credit hours):
+- MATH 4680 Introduction To Theory Of Probability (3 cr)
+- MATH 3190 or MATH 2190 Introduction To Mathematical Analysis or Foundations of Mathematics (3 cr)
+- BUAD 2040 Financial Accounting Information (3 cr)
+- Natural Science Core (4 cr)
+- Natural Science Core Laboratory (1 cr)
+- Arts/Humanities Core (3 cr)
+
+Term 4 (Fourth Term) (15 credit hours):
+- MATH 4690 Introduction To Mathematical Statistics (3 cr)
+- MATH 4620 Theory Of Interest ( For actuarial FM exam ) (3 cr)
+- Arts/Humanities Core (3 cr)
+- Natural Science Core (3 cr)
+- Related Field or Elective (3 cr)
+
+Term 5 (Fifth Term) (15 credit hours):
+- MATH 3610 Statistical Methods I (3 cr)
+- MATH 2860 Elementary Differential Equations (3 cr)
+- BUAD 2050 Accounting For Business Decision-Making (3 cr)
+- Social Science Core (3 cr)
+- STEM Elective (3 cr)
+
+Term 6 (Sixth Term) (15 credit hours):
+- MATH 3620 Statistical Methods II (3 cr)
+- BUAD 3040 Principles Of Financial Management (3 cr)
+- Elective (3 cr)
+- Diversity of US (3 cr)
+- STEM Elective (3 cr)
+
+Term 7 (Seventh Term) (12 credit hours):
+- MATH 4760 Actuarial Mathematics I (3 cr)
+- FINA 3600 Risk Management (3 cr)
+- Related Field or Elective (3 cr)
+- STEM Elective (3 cr)
+
+Term 8 (Eighth Term) (15 credit hours):
+- MATH 4770 Actuarial Mathematics II (3 cr)
+- INFS 3150 Fundamentals of Python in Business (3 cr)
+- Related Field or Elective (9 cr)"
+bs-biol:plan-1,bs-biol,BS in Biology,College of Natural Sciences and Mathematics,"Biology -Bioinformatics Concentration, BS",120,8,"BS in Biology - Biology -Bioinformatics Concentration, BS",plan_of_study,2026-2027,https://catalog.utoledo.edu/undergraduate/natural-sciences-mathematics/molecular-cellular-developmental-biology/bs-biology/,"BS in Biology — Biology -Bioinformatics Concentration, BS (Total Hours: 120)
+
+Term 1 (First Term) (14 credit hours):
+- NSM 1000 Foundations of Academic Success for Science and Math Majors (1 cr)
+- BIOL 2170 Fundamentals of Life Science: Biomolecules, Cells, and Inheritance (4 cr)
+- BIOL 2180 Fundamentals of Life Science Laboratory: Biomolecules, Cells, and Inheritance (1 cr)
+- CHEM 1230 General Chemistry I (4 cr)
+- CHEM 1280 General Chemistry Lab I (1 cr)
+- ENGL 1110 College Composition I (3 cr)
+
+Term 2 (Second Term) (17 credit hours):
+- NSM 1500 Building a Career in Science and Math (1 cr)
+- BIOL 2150 Fundamentals Of Life Science: Diversity Of Life, Evolution And Adaptation (4 cr)
+- BIOL 2160 Fundamentals Of Life Science Laboratory: Diversity Of Life, Evolution And Adaptation (1 cr)
+- CHEM 1240 General Chemistry II (4 cr)
+- CHEM 1290 General Chemistry Lab II (1 cr)
+- ENGL 1130 or ENGL 2950 College Composition II: Academic Disciplines And Discourse or Technical Writing (3 cr)
+- Arts/Humanities Core (3 cr)
+
+Term 3 (Third Term) (17 credit hours):
+- NSM 2000 Professional Career Preparation in Math and Science (1 cr)
+- BIOL 3010 Molecular Genetics (3 cr)
+- BIOL 3020 or BIOL 3040 Molecular Genetics Laboratory Students pursuing the BIOI concentration are required to take BIOL 3020 Molecular Genetics Lab. or Cell Biology Laboratory (2 cr)
+- CHEM 2410 Organic Chemistry I (3 cr)
+- CHEM 2460 Organic Chemistry Laboratory I for Non-Majors (1 cr)
+- MATH 1750 or MATH 1760 or MATH 1850 or MATH 1860 Calculus For The Life Sciences With Applications I or Calculus For The Life Sciences With Applications II or Single Variable Calculus I or Single Variable Calculus II (4 cr)
+- Social Sciences Core (3 cr)
+
+Term 4 (Fourth Term) (15 credit hours):
+- BIOL 3030 Cell Biology (3 cr)
+- Select one of the following (3 cr)
+- BIOL 3070 or BIOL 3090 or BIOL 4030 Human Physiology or Developmental Biology or Microbiology
+- CHEM 2420 Organic Chemistry II ( NOTE that adding CHEM 2470 (1 cr. Organic II Lab) would give you a minor in chemistry.] ) (3 cr)
+- Arts/Humanities Core (3 cr)
+- Social Sciences Core (3 cr)
+
+Term 5 (Fifth Term) (15 credit hours):
+- PHYS 2070 or PHYS 2130 General Physics I or Physics For Science And Engineering Majors I (4 cr)
+- PHYS 2075 or PHYS 2135 General Physics I - Lab or Physics for Science and Engineering Majors I - Lab (1 cr)
+- CHEM 3510 Biochemistry I (3 cr)
+- MATH 2600 Introduction To Statistics (3 cr)
+- BIOL 4910 Undergraduate Research (1 cr)
+- Electives to get to 120 (3 cr)
+
+Term 6 (Sixth Term) (14 credit hours):
+- BIOL 4010 or BIOL 4110 or BIOL 4210 Molecular Biology or Human Genetics and Genomics or Molecular Basis of Disease (3 cr)
+- CHEM 3520 Biochemistry II (3 cr)
+- PHYS 2080 General Physics II (4 cr)
+- PHYS 2085 General Physics II - Lab (1 cr)
+- Electives to get to 120 credits (3 cr)
+
+Term 7 (Seventh Term) (15 credit hours):
+- BIPG 5100 Fund Bioinformatics Proteomics (3 cr)
+- BIPG 5200 Statistical Methods in Bioinformatics (3 cr)
+- Select one the following (3 cr)
+- BIOL 4030 or BIOL 3070 or BIOL 3090 Microbiology or Human Physiology or Developmental Biology
+- Multicultural: U.S. Diversity (3 cr)
+- Electives to get to 120 credits (3 cr)
+
+Term 8 (Eighth Term) (13 credit hours):
+- BIOL 4700 Biological Literature And Communication (3 cr)
+- BIPG 6500 Applied Statistics for Bioinformatics (3 cr)
+- Multicultural: Non-U.S. Diversity (3 cr)
+- Electives to get to 120 credits (4 cr)"
+bs-biol:plan-2,bs-biol,BS in Biology,College of Natural Sciences and Mathematics,"Biology - Cell and Molecular Biology Concentration, BS",120,8,"BS in Biology - Biology - Cell and Molecular Biology Concentration, BS",plan_of_study,2026-2027,https://catalog.utoledo.edu/undergraduate/natural-sciences-mathematics/molecular-cellular-developmental-biology/bs-biology/,"BS in Biology — Biology - Cell and Molecular Biology Concentration, BS (Total Hours: 120)
+
+Term 1 (First Term) (14 credit hours):
+- NSM 1000 Foundations of Academic Success for Science and Math Majors (1 cr)
+- BIOL 2170 Fundamentals of Life Science: Biomolecules, Cells, and Inheritance (4 cr)
+- BIOL 2180 Fundamentals of Life Science Laboratory: Biomolecules, Cells, and Inheritance (1 cr)
+- CHEM 1230 General Chemistry I (4 cr)
+- CHEM 1280 General Chemistry Lab I (1 cr)
+- ENGL 1110 College Composition I (3 cr)
+
+Term 2 (Second Term) (17 credit hours):
+- NSM 1500 Building a Career in Science and Math (1 cr)
+- BIOL 2150 Fundamentals Of Life Science: Diversity Of Life, Evolution And Adaptation (4 cr)
+- BIOL 2160 Fundamentals Of Life Science Laboratory: Diversity Of Life, Evolution And Adaptation (1 cr)
+- CHEM 1240 General Chemistry II (4 cr)
+- CHEM 1290 General Chemistry Lab II (1 cr)
+- ENGL 1130 College Composition II: Academic Disciplines And Discourse (3 cr)
+- Arts/Humanities Core (3 cr)
+
+Term 3 (Third Term) (17 credit hours):
+- NSM 2000 Professional Career Preparation in Math and Science (1 cr)
+- BIOL 3010 Molecular Genetics (3 cr)
+- BIOL 3020 or BIOL 3040 Molecular Genetics Laboratory 1 or Cell Biology Laboratory (2 cr)
+- CHEM 2410 Organic Chemistry I (3 cr)
+- CHEM 2460 Organic Chemistry Laboratory I for Non-Majors (1 cr)
+- Select one of the following: (4 cr)
+- MATH 1750 or MATH 1760 or MATH 1850 or MATH 1860 Calculus For The Life Sciences With Applications I or Calculus For The Life Sciences With Applications II or Single Variable Calculus I or Single Variable Calculus II
+- Social Sciences Core (3 cr)
+
+Term 4 (Fourth Term) (15 credit hours):
+- BIOL 3030 Cell Biology (3 cr)
+- BIOL 3070 or BIOL 3090 or BIOL 4030 Human Physiology 2 of these 3 courses are required or Developmental Biology or Microbiology (3 cr)
+- CHEM 2420 Organic Chemistry II (3 cr)
+- Social Sciences Core (3 cr)
+- Arts/Humanities Core (3 cr)
+
+Term 5 (Fifth Term) (15 credit hours):
+- BIOL 4010 Molecular Biology (3 cr)
+- PHYS 2070 General Physics I (4 cr)
+- PHYS 2075 General Physics I - Lab (1 cr)
+- CHEM 3510 Biochemistry I (3 cr)
+- Diversity of US (3 cr)
+- Elective Biology Lab 1 (1 cr)
+
+Term 6 (Sixth Term) (14 credit hours):
+- PHYS 2080 General Physics II (4 cr)
+- PHYS 2085 General Physics II - Lab (1 cr)
+- CHEM 3520 Biochemistry II (3 cr)
+- BIOL 3XXX/4XXX Major/Concentration Requirement 2 (3 cr)
+- Elective to get to 120 (3 cr)
+
+Term 7 (Seventh Term) (13 credit hours):
+- BIOL 3XXX/4XXX Major/Concentration Requirement 2 (3 cr)
+- Elective BIOL Lab 1 (1 cr)
+- BIOL 4910 Undergraduate Research in a section with a focus in cellular or molecular biology (3 cr)
+- BIOL 4030 or BIOL 3070 or BIOL 3090 Microbiology 2 of these 3 courses are required or Human Physiology or Developmental Biology (3 cr)
+- Arts/Humanities Core (3 cr)
+
+Term 8 (Eighth Term) (15 credit hours):
+- BIOL 4700 Biological Literature And Communication (3 cr)
+- BIOL 3XXX/4XXX Major/Concentration Requirement 2 (3 cr)
+- MATH 2600 or MATH 2640 Introduction To Statistics or Statistics for Applied Science (3 cr)
+- Non-US Diversity (3 cr)
+- Electives to get to 120 credit hours 3 (3 cr)"
+bs-biol:plan-3,bs-biol,BS in Biology,College of Natural Sciences and Mathematics,"Biology -Neuroscience Concentration, BS",120,8,"BS in Biology - Biology -Neuroscience Concentration, BS",plan_of_study,2026-2027,https://catalog.utoledo.edu/undergraduate/natural-sciences-mathematics/molecular-cellular-developmental-biology/bs-biology/,"BS in Biology — Biology -Neuroscience Concentration, BS (Total Hours: 120)
+
+Term 1 (First Term) (14 credit hours):
+- NSM 1000 Foundations of Academic Success for Science and Math Majors (1 cr)
+- BIOL 2170 Fundamentals of Life Science: Biomolecules, Cells, and Inheritance (4 cr)
+- BIOL 2180 Fundamentals of Life Science Laboratory: Biomolecules, Cells, and Inheritance (1 cr)
+- CHEM 1230 General Chemistry I (4 cr)
+- CHEM 1280 General Chemistry Lab I (1 cr)
+- ENGL 1110 College Composition I (3 cr)
+
+Term 2 (Second Term) (17 credit hours):
+- NSM 1500 Building a Career in Science and Math (1 cr)
+- BIOL 2150 Fundamentals Of Life Science: Diversity Of Life, Evolution And Adaptation (4 cr)
+- BIOL 2160 Fundamentals Of Life Science Laboratory: Diversity Of Life, Evolution And Adaptation (1 cr)
+- CHEM 1240 General Chemistry II (4 cr)
+- CHEM 1290 General Chemistry Lab II (1 cr)
+- Humanities Core (3 cr)
+- ENGL 1130 College Composition II: Academic Disciplines And Discourse (3 cr)
+
+Term 3 (Third Term) (17 credit hours):
+- NSM 2000 Professional Career Preparation in Math and Science (1 cr)
+- BIOL 3010 Molecular Genetics (3 cr)
+- BIOL 3020 or BIOL 3040 Molecular Genetics Laboratory 1 or Cell Biology Laboratory (2 cr)
+- CHEM 2410 Organic Chemistry I (3 cr)
+- CHEM 2460 Organic Chemistry Laboratory I for Non-Majors (1 cr)
+- Select one of the following: (4 cr)
+- MATH 1750 or MATH 1760 or MATH 1850 or MATH 1860 Calculus For The Life Sciences With Applications I or Calculus For The Life Sciences With Applications II or Single Variable Calculus I or Single Variable Calculus II
+- Social Sciences Core (3 cr)
+
+Term 4 (Fourth Term) (16 credit hours):
+- BIOL 3030 Cell Biology (3 cr)
+- BIOL 3070 or BIOL 3090 or BIOL 4030 Human Physiology or Developmental Biology or Microbiology (3 cr)
+- CHEM 2420 Organic Chemistry II (3 cr)
+- Arts/Humanities Core (3 cr)
+- Social Sciences Core (3 cr)
+- NSM 2000 Professional Career Preparation in Math and Science (1 cr)
+
+Term 5 (Fifth Term) (14 credit hours):
+- BIOL 3090 or BIOL 3070 Developmental Biology or Human Physiology (3 cr)
+- PSY 2400 Cognitive Psychology (3 cr)
+- PHYS 2070 General Physics I (4 cr)
+- PHYS 2075 General Physics I - Lab (1 cr)
+- CHEM 3510 Biochemistry I (3 cr)
+
+Term 6 (Sixth Term) (15 credit hours):
+- PHYS 2080 General Physics II (4 cr)
+- PHYS 2085 General Physics II - Lab (1 cr)
+- CHEM 3520 Biochemistry II (3 cr)
+- NSCI 2050 Fundamentals of Neuroscience I (3 cr)
+- Electives to get to 120 hours (4 cr)
+
+Term 7 (Seventh Term) (12 credit hours):
+- NSCI 3050 Fundamentals of Neuroscience II (3 cr)
+- BIOL 4910 or INDI 4000 Undergraduate Research or Directed Research in Human Health Sciences (3 cr)
+- MATH 2600 or MATH 2640 Introduction To Statistics or Statistics for Applied Science (3 cr)
+- Non US Diversity (3 cr)
+
+Term 8 (Eighth Term) (15 credit hours):
+- BIOL 4700 Biological Literature And Communication ( (Neuro) ) (3 cr)
+- PSY 3400 or PSY 3610 Cognitive Neuropsychology or Behavioral Neuroscience (3 cr)
+- ANY NSCI course numbered 4000 or above
+- Electives to get to 120 hours (3 cr)
+- Diversity of US (6 cr)"
+bs-biol:plan-4,bs-biol,BS in Biology,College of Natural Sciences and Mathematics,"Biology - Pre-Medical Studies Concentration , BS",120,8,"BS in Biology - Biology - Pre-Medical Studies Concentration , BS",plan_of_study,2026-2027,https://catalog.utoledo.edu/undergraduate/natural-sciences-mathematics/molecular-cellular-developmental-biology/bs-biology/,"BS in Biology — Biology - Pre-Medical Studies Concentration , BS (Total Hours: 120)
+
+Term 1 (First Term) (14 credit hours):
+- NSM 1000 Foundations of Academic Success for Science and Math Majors (1 cr)
+- BIOL 2170 Fundamentals of Life Science: Biomolecules, Cells, and Inheritance (4 cr)
+- BIOL 2180 Fundamentals of Life Science Laboratory: Biomolecules, Cells, and Inheritance (1 cr)
+- CHEM 1230 General Chemistry I (4 cr)
+- CHEM 1280 General Chemistry Lab I (1 cr)
+- ENGL 1110 College Composition I (3 cr)
+
+Term 2 (Second Term) (17 credit hours):
+- NSM 1500 Building a Career in Science and Math (1 cr)
+- BIOL 2150 Fundamentals Of Life Science: Diversity Of Life, Evolution And Adaptation (4 cr)
+- BIOL 2160 Fundamentals Of Life Science Laboratory: Diversity Of Life, Evolution And Adaptation (1 cr)
+- CHEM 1240 General Chemistry II (4 cr)
+- CHEM 1290 General Chemistry Lab II (1 cr)
+- ENGL 1130 College Composition II: Academic Disciplines And Discourse (3 cr)
+- Arts/Humanities Core (3 cr)
+
+Term 3 (Third Term) (16 credit hours):
+- BIOL 3010 Molecular Genetics (3 cr)
+- BIOL 3020 Molecular Genetics Laboratory 1 (2 cr)
+- CHEM 2410 Organic Chemistry I (3 cr)
+- CHEM 2460 Organic Chemistry Laboratory I for Non-Majors (1 cr)
+- NSM 2000 Professional Career Preparation in Math and Science (1 cr)
+- Social Sciences Core (3 cr)
+- MATH 2600 or MATH 2640 Introduction To Statistics or Statistics for Applied Science (3 cr)
+
+Term 4 (Fourth Term) (15 credit hours):
+- BIOL 3030 Cell Biology (3 cr)
+- BIOL 3070 Human Physiology (3 cr)
+- CHEM 2420 Organic Chemistry II (3 cr)
+- Social Sciences Core (3 cr)
+- Arts/Humanities Core (3 cr)
+
+Term 5 (Fifth Term) (14 credit hours):
+- PHYS 2070 General Physics I (4 cr)
+- PHYS 2075 General Physics I - Lab (1 cr)
+- CHEM 3510 Biochemistry I (3 cr)
+- BIOL 3XXX/4XXX Major/Concentration Requirement 1 (3 cr)
+- Diversity of US (3 cr)
+
+Term 6 (Sixth Term) (11 credit hours):
+- PHYS 2080 General Physics II (4 cr)
+- PHYS 2085 General Physics II - Lab (1 cr)
+- BIOL 3XXX/4XXX Major/Concentration Requirement 1 (3 cr)
+- BIOL 4050 Immunology (3 cr)
+
+Term 7 (Seventh Term) (18 credit hours):
+- BIOL 4910 Undergraduate Research in a section with a focus in cellular or molecular biology (3 cr)
+- BIOL 4030 Microbiology (3 cr)
+- BIOL 4090 Cancer Biology (3 cr)
+- BIOL 3XXX/4XXX Major/Concentration Requirement 1 (3 cr)
+- Arts/Humanities Core (3 cr)
+- Electives to get to 120 hours 1 (3 cr)
+
+Term 8 (Eighth Term) (15 credit hours):
+- BIOL 4210 Molecular Basis of Disease (3 cr)
+- BIOL 4700 Biological Literature And Communication (3 cr)
+- One other MATH course of students choosing 2 (3 cr)
+- Non-US Diversity (3 cr)
+- Electives to get to 120 hours 1 (3 cr)"
+bba-infs:plan-1,bba-infs,BBA Information Systems,Neff College of Business and Innovation,Sample Plan of Study,120,8,BBA Information Systems - Sample Plan of Study,plan_of_study,2026-2027,https://catalog.utoledo.edu/undergraduate/business-innovation/department-information-systems-and-supply-chain-management/bba-information-systems/,"BBA Information Systems — Sample Plan of Study (Total Hours: 120)
+
+Term 1 (First Term) (16 credit hours):
+- BUAD 1000 Orientation For Business Students (1 cr)
+- BUAD 1010 Introduction To Business (3 cr)
+- ENGL 1110 College Composition I (3 cr)
+- MATH 1320 College Algebra 4 (3 cr)
+- Arts/Humanities Core 1 (3 cr)
+- Social Science Core 1 (3 cr)
+
+Term 2 (Second Term) (16 credit hours):
+- BUAD 1020 Micro-Computer Applications In Business (3 cr)
+- ENGL 2960 Professional and Business Writing (3 cr)
+- ECON 1150 Principles Of Macroeconomics (3 cr)
+- Diversity of US 1 (3 cr)
+- Natural Sciences Core 1 (3 cr)
+- Natural Sciences Laboratory 1 (1 cr)
+
+Term 3 (Third Term) (16 credit hours):
+- BUAD 2000 Career Development I (1 cr)
+- BUAD 2020 Information Technology Management (3 cr)
+- BUAD 2030 Executive Communication Essentials (3 cr)
+- BUAD 2040 Financial Accounting Information (3 cr)
+- BUAD 2060 Business Statistics (3 cr)
+- ECON 1200 Principles Of Microeconomics (3 cr)
+
+Term 4 (Fourth Term) (15 credit hours):
+- BUAD 2050 Accounting For Business Decision-Making (3 cr)
+- BUAD 2070 Business Analytics (3 cr)
+- BUAD 2080 Global Environment Of Business (3 cr)
+- Arts/Humanities Core 1 (3 cr)
+- Natural Science Core 1 (3 cr)
+
+Term 5 (Fifth Term) (16 credit hours):
+- BUAD 3000 Career Development II (1 cr)
+- BUAD 3010 Principles Of Marketing (3 cr)
+- BUAD 3020 Principles Of Manufacturing And Service Systems (3 cr)
+- BUAD 3030 Managerial And Behavioral Processes In Organizations (3 cr)
+- INFS 3150 Fundamentals of Python in Business (3 cr)
+- Non-US Diversity 1 (3 cr)
+
+Term 6 (Sixth Term) (15 credit hours):
+- BUAD 3470 The Legal And Ethical Environment Of Business (3 cr)
+- BUAD 3040 Principles Of Financial Management (3 cr)
+- INFS 3250 Business Data Analysis & Reporting (3 cr)
+- INFS 3770 Introduction To Database Systems (3 cr)
+- Minor or 3000/4000 Business Elective 2 (3 cr)
+
+Term 7 (Seventh Term) (14 credit hours):
+- BUAD 4020 Senior Business Policy Forum (3 cr)
+- INFS 4510 or INFS 4100 (3 cr)
+- INFS 4940 Internship or INFS Elective 3 (3 cr)
+- Minor or 3000/4000 level Business 2 (3 cr)
+- Elective (2 cr)
+
+Term 8 (Eighth Term) (12 credit hours):
+- INFS 3160 or INFS Major Electrive 3 (3 cr)
+- OSCM 4210 or ACCT 3100 (3 cr)
+- Minor/Business Elective 2 (3 cr)
+- Elective (3 cr)"
+bba-fina:plan-1,bba-fina,BBA Finance,Neff College of Business and Innovation,Sample Plan of Study,120,8,BBA Finance - Sample Plan of Study,plan_of_study,2026-2027,https://catalog.utoledo.edu/undergraduate/business-innovation/department-finance/bba-finance/,"BBA Finance — Sample Plan of Study (Total Hours: 120)
+
+Term 1 (First Term) (16 credit hours):
+- BUAD 1000 Orientation For Business Students (1 cr)
+- BUAD 1010 Introduction To Business (3 cr)
+- ENGL 1110 College Composition I (3 cr)
+- Social Science Core 1 (3 cr)
+- Mathematics Core 5 (3 cr)
+- Arts/Humanities Core 1 (3 cr)
+
+Term 2 (Second Term) (16 credit hours):
+- BUAD 1020 Micro-Computer Applications In Business (3 cr)
+- ENGL 2960 Professional and Business Writing (3 cr)
+- ECON 1150 Principles Of Macroeconomics (3 cr)
+- Natural Sciences Core 1 (3 cr)
+- Natural Sciences Laboratory 1 (1 cr)
+- Diversity of US 1 (3 cr)
+
+Term 3 (Third Term) (16 credit hours):
+- BUAD 2000 Career Development I (1 cr)
+- BUAD 2020 Information Technology Management (3 cr)
+- BUAD 2030 Executive Communication Essentials (3 cr)
+- BUAD 2040 Financial Accounting Information (3 cr)
+- BUAD 2060 Business Statistics (3 cr)
+- ECON 1200 Principles Of Microeconomics (3 cr)
+
+Term 4 (Fourth Term) (15 credit hours):
+- BUAD 2050 Accounting For Business Decision-Making (3 cr)
+- BUAD 2070 Business Analytics (3 cr)
+- BUAD 2080 Global Environment Of Business (3 cr)
+- Natural Science Core 1 (3 cr)
+- Arts/Humanities Core 1 (3 cr)
+
+Term 5 (Fifth Term) (16 credit hours):
+- BUAD 3000 Career Development II (1 cr)
+- BUAD 3010 Principles Of Marketing (3 cr)
+- BUAD 3020 Principles Of Manufacturing And Service Systems (3 cr)
+- BUAD 3030 Managerial And Behavioral Processes In Organizations (3 cr)
+- BUAD 3040 Principles Of Financial Management (3 cr)
+- Non-US Diversity 1 (3 cr)
+
+Term 6 (Sixth Term) (15 credit hours):
+- BUAD 3470 The Legal And Ethical Environment Of Business (3 cr)
+- FINA 3480 Investments (3 cr)
+- FINA 4090 Financial Markets And Institutions (3 cr)
+- Minor/Business Elective 2 (3 cr)
+- Minor/Business Elective 2 (3 cr)
+
+Term 7 (Seventh Term) (14 credit hours):
+- FINA 4080 Intermediate Financial Management (3 cr)
+- FINA Major Elective 3 (3 cr)
+- FINA Major Elective 3 (3 cr)
+- BUAD 4020 Senior Business Policy Forum (3 cr)
+- Elective (2 cr)
+
+Term 8 (Eighth Term) (12 credit hours):
+- FINA 4670 Advanced Financial Management 4 (3 cr)
+- Elective (3 cr)
+- FINA Major Elective 3 (3 cr)
+- Minor/Business Elective 2 (3 cr)"
+ba-psy:plan-1,ba-psy,B.A. in Psychology,"Judith Herb College of Arts, Social Sciences and Education",Sample Plan of Study,120,8,B.A. in Psychology - Sample Plan of Study,plan_of_study,2026-2027,https://catalog.utoledo.edu/undergraduate/arts-social-sciences-education/psychology/ba-psychology/,"B.A. in Psychology — Sample Plan of Study (Total Hours: 120)
+
+Term 1 (First Term) (16 credit hours):
+- AR 1000 First Year Orientation (1 cr)
+- PSY 1010 Principles Of Psychology (3 cr)
+- ENGL 1110 College Composition I (3 cr)
+- Natural Science Core (3 cr)
+- Math Core (3 cr)
+- Arts/Humanities Core (3 cr)
+
+Term 2 (Second Term) (15 credit hours):
+- PSY 2100 Statistical Methods (3 cr)
+- PSY 2510 or PSY 2500 Lifespan Developmental Psychology or Developmental Psychology (3 cr)
+- Foundations and Applications of Psychological Science Major Elective (3 cr)
+- ENGL 1130 College Composition II: Academic Disciplines And Discourse (3 cr)
+- College Breadth Course (3 cr)
+
+Term 3 (Third Term) (16 credit hours):
+- PSY 3110 Research Methods In Psychology ( WAC ) (4 cr)
+- PSY 2700 Social Psychology (3 cr)
+- CLT 2000 or PSC 1210 The American Constitutional Tradition ( Civic Literacy ) or American National Government and Civics (3 cr)
+- Social Sciences Core (3 cr)
+- Arts/Humanities Core (3 cr)
+
+Term 4 (Fourth Term) (16 credit hours):
+- PSY 2200 Abnormal Psychology (3 cr)
+- PSY 3200 Personality And Individual Differences (3 cr)
+- Natural Sciences Core (3 cr)
+- Natural Sciences Core Laboratory (1 cr)
+- College Breadth Course (3 cr)
+- Diversity of U.S. (3 cr)
+
+Term 5 (Fifth Term) (15 credit hours):
+- Foundations and Applications of Psychological Science Major Elective (3 cr)
+- Psychological Science of Health Major Elective (3 cr)
+- Social Science Core (3 cr)
+- Elementary Language I (3 cr)
+- Non-U.S. Diversity (3 cr)
+
+Term 6 (Sixth Term) (15 credit hours):
+- Foundations and Applications of Psychological Science Major Elective (3 cr)
+- Elementary Language II (3 cr)
+- Electives (9 cr)
+
+Term 7 (Seventh Term) (15 credit hours):
+- Psychology Major Elective (3 cr)
+- Electives (3000 or 4000-level) (6 cr)
+- Electives (6 cr)
+
+Term 8 (Eighth Term) (12 credit hours):
+- Psychology Major Elective (3 cr)
+- Elective (3000 or 4000-level) (3 cr)
+- Elective (3 cr)
+- College Breadth Course (3 cr)"
+bsn-nurs:plan-1,bsn-nurs,Bachelor of Science in Nursing (BSN),College of Health and Human Services,Sample Plan of Study,120,8,Bachelor of Science in Nursing (BSN) - Sample Plan of Study,plan_of_study,2026-2027,https://catalog.utoledo.edu/undergraduate/health-human-services/school-of-nursing/bs-nursing/,"Bachelor of Science in Nursing (BSN) — Sample Plan of Study (Total Hours: 120)
+
+Term 1 (First Term) (14 credit hours):
+- CHEM 1120 Chemistry For Health Sciences (4 cr)
+- ENGL 1110 College Composition I (3 cr)
+- BIOL 2010 Major Concepts In Biology (3 cr)
+- NURS 1000 Professional Nursing Orientation (1 cr)
+- PSY 1010 Principles Of Psychology (3 cr)
+
+Term 2 (Second Term) (15 credit hours):
+- ENGL 2950 Technical Writing (3 cr)
+- HEAL 1800 Medical Terminology (3 cr)
+- EXSC 2560 Anatomy and Physiology I (3 cr)
+- EXSC 2460 Human Anatomy And Physiology I Lab (1 cr)
+- Elective (2 cr)
+- Arts/Humanities Core (3 cr)
+
+Term 3 (Third Term) (16 credit hours):
+- MATH 2600 Introduction To Statistics (3 cr)
+- EXSC 2570 Human Anatomy and Physiol II (3 cr)
+- EXSC 2470 Human Anatomy And Physiology II Lab (1 cr)
+- PSY 2510 Lifespan Developmental Psychology (3 cr)
+- Arts/Humanities Core (3 cr)
+- Social Sciences Core (3 cr)
+
+Term 4 (Fourth Term) (15 credit hours):
+- HEAL 2800 Principles Of Nutrition (3 cr)
+- EXSC 2590 Microbiology and Infectious Diseases (3 cr)
+- PHIL 3370 Medical Ethics (3 cr)
+- Diversity of US (3 cr)
+- Non-US Diversity (3 cr)
+- Students must apply and be accepted into the upper division professional major. Admission is competitive based on academic performance. All major courses must be completed with a grade of ""C"" or higher. A cumulative GPA of 3.0 is required to apply.
+
+Term 5 (Fifth Term) (15 credit hours):
+- NURS 3020 Nursing to Promote Wellness (4 cr)
+- NURS 3080 Fundamentals of Nursing and Assessment Across the Lifespan (5 cr)
+- NURS 3150 Pathopharmacology 1 (3 cr)
+- NURS 3030 Evidence-Based Practice in Nursing (3 cr)
+
+Term 6 (Sixth Term) (15 credit hours):
+- NURS 3280 Advanced Fundamentals (3 cr)
+- NURS 3220 Medical-Surgical Nursing 1 (5 cr)
+- NURS 3540 Pathopharmacology 2 (3 cr)
+- NURS 4510 Population Health (4 cr)
+
+Term 7 (Seventh Term) (15 credit hours):
+- NURS 3310 Mental Health Nursing (4 cr)
+- NURS 3330 Pediatric Nursing (4 cr)
+- NURS 4630 Management of Care (2 cr)
+- NURS 3320 Medical-Surgical Nursing 2 (5 cr)
+
+Term 8 (Eighth Term) (15 credit hours):
+- NURS 4070 Family Health Nursing (4 cr)
+- NURS 4620 Precepted Clinical Practicum (5 cr)
+- NURS 4760 Professional Nursing Competency (3 cr)
+- NURS 4700 Nursing Care of Persons and Families with Complex Care Needs (3 cr)"
