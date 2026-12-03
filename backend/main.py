@@ -1,15 +1,17 @@
 import os
 
-from fastapi import FastAPI, HTTPException
+from fastapi import FastAPI, HTTPException, Request
 from fastapi.middleware.cors import CORSMiddleware
 from groq import APIError
 from pydantic import BaseModel, Field
 
 from backend.rag.retrieval import retrieve_catalog_records
+from backend.rate_limit import AskRateLimiter, get_client_ip
 from backend.services.cloudflare_client import CloudflareConfigurationError, CloudflareError
 from backend.services.groq_client import answer_question
 
 app = FastAPI() # create the backend application
+ask_rate_limiter = AskRateLimiter()
 
 app.add_middleware(
     CORSMiddleware, # let the frontend send requests to the backend from another origin
@@ -39,10 +41,18 @@ class AskResponse(BaseModel): # this is the response shape the frontend expects
 
 
 @app.post("/ask", response_model=AskResponse)
-def ask(data: AskRequest): # answer one question from the chat form
+def ask(data: AskRequest, request: Request): # answer one question from the chat form
     question = data.question.strip() # remove whitespace around the question
     if not question: # reject questions made up of just spaces
         raise HTTPException(status_code=422, detail="Enter a question for RocketBot.")
+
+    retry_after = ask_rate_limiter.retry_after(get_client_ip(request)) # limit requests before using paid services
+    if retry_after is not None:
+        raise HTTPException(
+            status_code=429,
+            detail=f"Too many questions. Try again in {retry_after} seconds.",
+            headers={"Retry-After": str(retry_after)},
+        )
 
     try:
         records = retrieve_catalog_records(question) # find catalog evidence before calling groq

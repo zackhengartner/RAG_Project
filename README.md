@@ -177,6 +177,8 @@ Copy `backend/.env.example` to `backend/.env` and fill in your Cloudflare accoun
 uv run --with-requirements backend/requirements.txt python -m uvicorn backend.main:app --reload
 ```
 
+`/ask` allows five questions per minute per IP on a single backend instance.
+
 ### Catalog Index
 
 Run these commands in PowerShell from the repo root to set up a new index or update the catalog.
