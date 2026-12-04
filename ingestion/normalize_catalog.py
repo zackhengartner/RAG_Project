@@ -83,6 +83,22 @@ def course_records_from_data_json(rows):
     return courses
 
 
+def technical_elective_summary(content):
+    credits = []
+    total = 0
+    for line in content.splitlines():
+        if not line.startswith("Technical Elective (") or not line.endswith(")"):
+            continue
+        detail = line.split("(", 1)[1].rstrip(")")
+        hours, _, unit = detail.partition(" ") # read the credits from the source row
+        if hours.isdigit() and unit in ("cr", "credit", "credits"):
+            credits.append(hours)
+            total += int(hours)
+    if not credits:
+        return ""
+    return f"Technical electives: {total} credits across {len(credits)} slots ({', '.join(credits)} credits respectively)."
+
+
 def legacy_degree_records(rows):
     metadata = workbook_metadata(rows, DEGREE_FILE, "CSE Program")
     if not metadata:
@@ -109,8 +125,7 @@ def legacy_degree_records(rows):
         if code == "EECS 3940":
             section = "Co-op"
         text = f"{code} {name}".strip()
-        if name != "Technical Elective":
-            text += f" ({hours} credit{'s' if hours != '1' else ''})"
+        text += f" ({hours} credit{'s' if hours != '1' else ''})"
         if "Unnamed: 4" in fields:
             text += f" or {fields['Unnamed: 4']} {fields.get('Unnamed: 5', '')}".rstrip()
         sections.setdefault(section, []).append(text)
@@ -119,9 +134,14 @@ def legacy_degree_records(rows):
         key = section.lower().replace(" ", "-")
         if section == "Co-op":
             entries = [f"The degree lists {len(entries)} separate co-op entries: {entries[0]} each."]
+        content = "\n".join(entries)
+        if section == "Electives and Core":
+            summary = technical_elective_summary(content)
+            if summary:
+                content = f"{summary}\n{content}" # put the breakdown in the same chunk as the elective slots
         item = record(
             "degree_requirements", f"bs-cse:{key}", f"{program} - {section} Degree Requirements", year, url,
-            "\n".join(entries),
+            content,
         )
         requirements.append(item)
     return requirements
@@ -154,11 +174,22 @@ def structured_csv_records(csv_path, existing_ids):
                 row["source_url"].strip(),
                 row["content"].strip(),
             )
-            if item["id"] in existing_ids:
-                # Preserve legacy CSE workbook record ID if already loaded from data.json
+            if item["id"] not in existing_ids:
+                existing_ids.add(item["id"])
+                items.append(item)
+
+            if row["record_key"] != "bs-cse:req-1":
                 continue
-            existing_ids.add(item["id"])
-            items.append(item)
+            summary = technical_elective_summary(item["content"])
+            if summary:
+                elective = record(
+                    "degree_requirements", "bs-cse:electives-and-core",
+                    f"{row['program_name']} - Electives and Core Degree Requirements",
+                    item["catalog_year"], item["url"], summary,
+                )
+                if elective["id"] not in existing_ids:
+                    existing_ids.add(elective["id"])
+                    items.append(elective)
     return items
 
 
@@ -191,13 +222,13 @@ def main():
         seen_ids.add(item["id"])
         records.append(item)
 
-    # 2. Legacy CSE degree & plan records (preserved for full backwards compatibility if data.json has them)
+    # keep the legacy cse degree and plan sections when data.json is available
     for item in legacy_degree_records(rows) + legacy_plan_records(rows):
         if item["id"] not in seen_ids:
             seen_ids.add(item["id"])
             records.append(item)
 
-    # 3. Expanded programs, plans of study, and policies/core curriculum CSVs
+    # load the expanded programs, plans, and policies
     for filename in (EXPANDED_PROGRAM_FILE, EXPANDED_PLAN_FILE, EXPANDED_POLICY_FILE):
         csv_path = args.data_dir / filename
         if csv_path.exists():

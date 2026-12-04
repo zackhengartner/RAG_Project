@@ -213,11 +213,8 @@ Example:
 
 Vector search uses cosine similarity to find relevant catalog records.
 
-Future experiments may compare:
+The [retrieval evaluation](evaluation/README.md#retrieval-comparison) compares dense vector search, BM25 keyword search, and hybrid retrieval. Future experiments may compare:
 
-- Dense vector retrieval
-- BM25 keyword retrieval
-- Hybrid retrieval
 - Cross-encoder reranking
 - Different chunk sizes
 - Different Top-K retrieval values
@@ -226,7 +223,7 @@ Future experiments may compare:
 
 RocketBot will be evaluated using a collection of UToledo-specific questions with known relevant sources.
 
-Potential retrieval metrics include:
+The retrieval evaluation reports:
 
 - Recall@K
 - Precision@K

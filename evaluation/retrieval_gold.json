@@ -1,0 +1,17 @@
+{
+  "RB-01": ["2026-2027:degree-requirements:bs-cse:overview", "2026-2027:degree-requirements:bs-cse:req-1"],
+  "RB-02": ["2026-2027:course:eecs-4760"],
+  "RB-03": ["2026-2027:course:eecs-4560", "2026-2027:plan-of-study:bs-cse:term-10", "2026-2027:plan-of-study:bs-cse:plan-1"],
+  "RB-04": ["2026-2027:course:eecs-4750"],
+  "RB-05": ["2026-2027:course:eecs-3540"],
+  "RB-06": ["2026-2027:plan-of-study:bs-cse:term-5", "2026-2027:plan-of-study:bs-cse:term-7", "2026-2027:plan-of-study:bs-cse:term-9", "2026-2027:plan-of-study:bs-cse:plan-1"],
+  "RB-09": ["2026-2027:course:eecs-2510", "2026-2027:course:eecs-2520"],
+  "RB-10": ["2026-2027:course:eecs-1030", "2026-2027:plan-of-study:bs-cse:term-1", "2026-2027:plan-of-study:bs-cse:plan-1"],
+  "RB-11": ["2026-2027:degree-requirements:bs-cse:econ", "2026-2027:degree-requirements:bs-cse:req-1"],
+  "RB-12": ["2026-2027:plan-of-study:bs-cse:term-10", "2026-2027:plan-of-study:bs-cse:term-11", "2026-2027:plan-of-study:bs-cse:plan-1"],
+  "RB-13": ["2026-2027:course:eecs-3100", "2026-2027:course:eecs-3150"],
+  "RB-14": ["2026-2027:degree-requirements:bs-cse:electives-and-core", "2026-2027:degree-requirements:bs-cse:req-1", "2026-2027:plan-of-study:bs-cse:plan-1"],
+  "RB-15": ["2026-2027:course:eecs-2500"],
+  "RB-16": ["2026-2027:course:eecs-4980"],
+  "RB-18": ["2026-2027:plan-of-study:bs-cse:term-8", "2026-2027:plan-of-study:bs-cse:plan-1", "2026-2027:degree-requirements:bs-cse:mime", "2026-2027:degree-requirements:bs-cse:req-1"]
+}

@@ -2,7 +2,24 @@
 
 Automated benchmark suite for evaluating **RocketBot** (UToledo Academic Advising RAG Chatbot) against 20 curated, source-grounded UToledo advising questions.
 
-Runs on **Python 3 standard library only** — no `pip install` or virtual environment required.
+The answer evaluation (`run_eval.py`) uses the Python standard library.
+
+## Retrieval Comparison
+
+Generate the catalog export and run the comparison from the repo root with the Cloudflare credentials in `backend/.env`:
+
+```powershell
+uv run python ingestion/normalize_catalog.py
+uv run --with-requirements backend/requirements.txt python -m evaluation.run_retrieval_eval
+```
+
+Use an export that matches the Vectorize index. The comparison takes up to 25 results each from Vectorize cosine search and BM25 over the local export. BM25 skips common question words and gives titles extra weight. Hybrid combines both lists with reciprocal rank fusion and makes room for plans or degree requirements the question asks for. The comparison calls Cloudflare directly and skips the chatbot's exact-course lookup and answer generation.
+
+The script averages Recall@K, Precision@K, and MRR@K at 1, 4, 10, and 25. It also shows precision as a percentage of the highest possible precision for that cutoff and set of labels. It uses the record IDs in `retrieval_gold.json` to score 15 questions. The four abstention questions and the source-navigation question stay in the answer evaluation.
+
+Run with `--cross-program` to score 16 additional questions about courses, plans, and policies. These labels include cases where the answer needs both a course record and a plan for a specific program or concentration.
+
+Each completed run gets its own timestamped folder under `evaluation/results/retrieval/`. Open `report.md` for the score table, the rank of each labeled record, and each method's first result. `results.json` keeps the full rankings and per-question scores. Use `--out-dir` to save the run history elsewhere.
 
 ## Contents
 

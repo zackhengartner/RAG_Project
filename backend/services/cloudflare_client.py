@@ -75,10 +75,13 @@ class CloudflareClient:
                 raise CloudflareError("Cloudflare returned an unexpected embedding dimension.")
         return vectors
 
-    def query(self, vector): # fetch the four closest records along with their catalog text
-        result = self._request(
-            "POST", f"{self.index_url}/query", json={"vector": vector, "topK": 4, "returnMetadata": "all"}
-        )
+    def query(self, vector, *, top_k=4, return_metadata="all"): # let the evaluation request more matches
+        body = {
+            "vector": vector,
+            "topK": top_k,
+            "returnMetadata": return_metadata,
+        }
+        result = self._request("POST", f"{self.index_url}/query", json=body)
         matches = result.get("matches") if isinstance(result, dict) else None
         if not isinstance(matches, list):
             raise CloudflareError("Vectorize returned an unexpected search result.")
