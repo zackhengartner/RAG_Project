@@ -234,3 +234,8 @@ def keep_requested_sources(question, ranked_ids, records, year, keyword_index=No
 
     remaining = [record_id for record_id in ranked_ids if record_id not in selected]
     return (selected + remaining)[:len(ranked_ids)]
+
+
+def rank_hybrid(question, semantic_ids, keyword_ids, records, year, keyword_index, top_k=25):
+    ranked_ids = reciprocal_rank_fusion(semantic_ids, keyword_ids, top_k=top_k)
+    return keep_requested_sources(question, ranked_ids, records, year, keyword_index)

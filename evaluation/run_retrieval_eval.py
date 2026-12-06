@@ -9,8 +9,8 @@ from statistics import mean
 
 import httpx
 
-from backend.rag.keyword import BM25, keep_requested_sources, reciprocal_rank_fusion
-from backend.rag.retrieval import QUERY_PREFIX
+from backend.rag.keyword import BM25, rank_hybrid
+from backend.rag.retrieval import HYBRID_CANDIDATES, QUERY_PREFIX
 from backend.services.cloudflare_client import CloudflareClient, CloudflareConfigurationError, CloudflareError
 from evaluation.run_eval import DEFAULT_CSV_PATH
 from ingestion.index_catalog import CATALOG_PATH, read_catalog
@@ -19,7 +19,7 @@ from ingestion.index_catalog import CATALOG_PATH, read_catalog
 GOLD_PATH = Path(__file__).with_name("retrieval_gold.json")
 CROSS_PROGRAM_PATH = GOLD_PATH.with_name("retrieval_cross_program.json")
 RESULTS_DIR = GOLD_PATH.parent / "results" / "retrieval"
-CANDIDATE_DEPTH = 25
+CANDIDATE_DEPTH = HYBRID_CANDIDATES
 METHODS = ("semantic", "bm25", "hybrid")
 
 
@@ -57,11 +57,10 @@ def evaluate(client, records, questions, gold, cutoffs):
         matches = client.query(vector, top_k=CANDIDATE_DEPTH, return_metadata="none") # rankings only need record ids
         semantic = [match["id"] for match in matches if match["id"] in records] # skip any old records outside the current export
         keyword = keyword_index.search(question, top_k=CANDIDATE_DEPTH)
-        hybrid = reciprocal_rank_fusion(semantic, keyword, top_k=CANDIDATE_DEPTH)
         rankings = {
             "semantic": semantic,
             "bm25": keyword,
-            "hybrid": keep_requested_sources(question, hybrid, records, client.catalog_year, keyword_index),
+            "hybrid": rank_hybrid(question, semantic, keyword, records, client.catalog_year, keyword_index),
         }
         scores = {}
         for method, ranking in rankings.items():

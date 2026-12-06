@@ -179,6 +179,16 @@ uv run --with-requirements backend/requirements.txt python -m uvicorn backend.ma
 
 `/ask` allows five questions per minute per IP on a single backend instance.
 
+### Enable hybrid retrieval
+
+Run the ingestion and normalization steps under [Catalog Index](#catalog-index) to generate `ingestion/catalog.jsonl`, then set `ROCKETBOT_RETRIEVAL=hybrid` and restart the backend. Use the same catalog export that was uploaded to Vectorize. Set `ROCKETBOT_RETRIEVAL=semantic` to switch back.
+
+On Render, use the repo root and this build command to generate the local keyword catalog before enabling hybrid.
+
+```bash
+pip install -r backend/requirements.txt -r ingestion/requirements.txt && (cd ingestion && python ingest.py) && python ingestion/normalize_catalog.py
+```
+
 ### Catalog Index
 
 Run these commands in PowerShell from the repo root to set up a new index or update the catalog.

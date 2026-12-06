@@ -1,13 +1,19 @@
+import os
 import re
 from dataclasses import dataclass
+from functools import lru_cache
 
 import httpx
 
-from backend.services.cloudflare_client import CloudflareClient
+from backend.rag.keyword import BM25, rank_hybrid
+from backend.services.cloudflare_client import CloudflareClient, CloudflareConfigurationError
+from ingestion.index_catalog import CATALOG_PATH, read_catalog
 
 COURSE_CODE = re.compile(r"\bEECS[\s-]*(\d{4})\b", re.IGNORECASE) # match codes with or without spaces or dashes
 CATALOG_YEAR = re.compile(r"\b(20\d{2})\s*[-–—]\s*(20\d{2})\b") # capture both years in a range
 QUERY_PREFIX = "Represent this sentence for searching relevant passages: " # tell the embedding model this text is a search query
+HYBRID_CANDIDATES = 25
+CHAT_RESULTS = 4
 
 
 @dataclass(frozen=True) # give the retrieved text and its source fields names
@@ -16,6 +22,36 @@ class CatalogRecord:
     url: str
     catalog_year: str
     content: str
+
+
+@lru_cache(maxsize=1)
+def load_keyword_catalog(year):
+    try:
+        records = read_catalog(CATALOG_PATH, year)
+    except (OSError, ValueError) as error:
+        raise CloudflareConfigurationError("Generate ingestion/catalog.jsonl before enabling hybrid retrieval.") from error
+    return records, BM25(records) # build the keyword index once per process
+
+
+def hybrid_matches(client, question, course_ids):
+    records, keyword_index = load_keyword_catalog(client.catalog_year)
+    for course_id in course_ids:
+        if course_id not in records:
+            return [] # keep abstaining on unknown eecs codes
+
+    vector = client.embed([f"{QUERY_PREFIX}{question}"])[0]
+    matches = client.query(vector, top_k=HYBRID_CANDIDATES, return_metadata="none")
+    semantic_ids = [match["id"] for match in matches if match["id"] in records]
+    keyword_ids = keyword_index.search(question, top_k=HYBRID_CANDIDATES)
+    ranked_ids = rank_hybrid(question, semantic_ids, keyword_ids, records, client.catalog_year, keyword_index)
+    top_ids = ranked_ids[:CHAT_RESULTS]
+    if not top_ids:
+        return []
+
+    by_id = {}
+    for match in client.get_by_ids(top_ids):
+        by_id[match["id"]] = match
+    return [by_id[record_id] for record_id in top_ids if record_id in by_id] # keep the ranking when fetching source text
 
 
 def retrieve_catalog_records(question):
@@ -31,7 +67,9 @@ def retrieve_catalog_records(question):
             if record_id not in ids: # a question can repeat the same code
                 ids.append(record_id)
 
-        if ids: # an exact course code can skip embedding and vector search
+        if os.getenv("ROCKETBOT_RETRIEVAL", "semantic") == "hybrid":
+            matches = hybrid_matches(client, question, ids)
+        elif ids: # an exact course code can skip embedding and vector search
             matches = client.get_by_ids(ids)
             found_ids = set()
             for match in matches:
