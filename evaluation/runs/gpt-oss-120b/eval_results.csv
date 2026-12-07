@@ -1,0 +1,116 @@
+id,run_mode,category,expected_behavior,passed,fact_recall,required_facts_count,matched_facts,missing_facts,polarity_expected,polarity_ok,citation_present,reference_match,structured_sources_count,inline_urls_count,abstention_detected,abstention_accurate,false_abstention,hallucination_flags,latency_ms,status_code,error,failure_reasons,question,model_answer
+RB-01,LIVE,degree requirements,answer,True,1.0,1,131,,,True,True,True,4,0,False,,False,,1652.55,200,,,How many credit hours are required for the BS in Computer Science and Engineering in the 2026–27 catalog?,The **BS in Computer Science and Engineering** listed in the 2026‑2027 catalog requires **131 total credit hours**.
+RB-02,LIVE,course lookup,answer,True,1.0,4,EECS 2110 | EECS 3540 | D- | fall,,,True,True,True,4,0,False,,False,,2299.18,200,,,"When is EECS 4760 Computer Security normally offered, and what courses do I need before it?","**EECS 4760 — Computer Security** normally lists Fall.
+
+**Prerequisites**
+
+EECS 2110 with a minimum grade of D- and EECS 3540 with a minimum grade of D-."
+RB-03,LIVE,cross-reference,answer,True,0.75,4,EECS 4560 | EECS 2510 | 10th,D-,yes,True,True,True,4,0,False,,False,,2276.37,200,,,"My CSE plan says Database Systems I, but I see Database Management Systems in the course list. Are they the same? When is it in the plan, and what do I need first?","**Short answer:** In the 2026‑2027 catalog the “Database Systems I” listed in the CSE sample plan is **EECS 4560 – Database Management Systems**. It appears in **Term 10** of the sample plan, and you must have completed **EECS 2510** (with at least a D‑) before you can enroll.
+
+### Details
+
+- **Course code & title:** EECS 4560 – *Database Management Systems* (3 credit hours)  
+- **When it shows up in the sample plan:** Term 10 (the plan’s “Database Systems I” entry).  
+- **Prerequisite:** EECS 2510 with a minimum grade of **D‑**. This must be earned **before** enrolling; it cannot be taken concurrently.  
+
+So, “Database Systems I” and “Database Management Systems” refer to the same course (EECS 4560). Just make sure you have EECS 2510 under your belt, and you’ll be ready to take it in the indicated term."
+RB-04,LIVE,prerequisite reasoning,answer,False,0.5714,7,MATH 2600 | EECS 1030 | MATH 1890 | MATH 2890,D- | two/2 | three/3,no,True,True,True,4,0,False,,False,,2112.0,200,,"fact recall 0.57 < 0.60 (missing: D-, two/2, three/3)","I passed MATH 2600 and EECS 1030 with C’s, but haven’t taken MATH 1890 or MATH 2890. Do I meet the listed prerequisites for EECS 4750?","You **do not yet meet** all of the prerequisites for **EECS 4750 – Machine Learning**.
+
+**Why:**
+
+- **Math requirement:** EECS 4750 needs **either MATH 1890 or MATH 2890** (minimum grade D‑). You have not taken either of these courses, so this part of the prerequisite is missing.  
+- **Additional math/EECS requirement:** You have **MATH 2600** with a C, which satisfies the “(MIME 4000 or EECS 3300 or MATH 4680 or MATH 2600)” group.  
+- **Programming requirement:** You have **EECS 1030** with a C, which satisfies the “(EECS 1030 or CSET 1100)” group.
+
+Because the first group (MATH 1890 or MATH 2890) is required and you haven’t completed either, you need to enroll in one of those courses (or obtain an equivalent waiver) before you can register for EECS 4750."
+RB-05,LIVE,prerequisite alternatives,answer,True,0.8,5,CSET 1200 | CSET 2230 | EECS 2110 | EECS 2510,D-,yes,True,True,True,4,0,False,,False,,1327.14,200,,,Can I use CSET 1200 and CSET 2230 instead of the EECS prerequisites for Operating Systems (EECS 3540)?,"**Yes – the two CSET courses satisfy an alternative prerequisite group for EECS 3540.**  
+
+EECS 3540 lists its prerequisites as:
+
+- **Option 1:** EECS 2110 **and** EECS 2510 (each with a minimum grade of D‑)  
+- **Option 2:** **CSET 1200** **and** **CSET 2230** (each with a minimum grade of D‑)
+
+Because the requirements are presented as “(EECS 2110 + EECS 2510) **or** (CSET 1200 + CSET 2230),” you need to complete **both** CSET 1200 *and* CSET 2230 (or the EECS pair) before enrolling in EECS 3540. The CSET pair is an accepted alternative, so you may use those courses in place of the EECS prerequisites."
+RB-06,LIVE,plan of study,answer,True,0.8333,6,EECS 3940 | 5th | 7th | 9th | three/3,co-op,,True,True,True,4,0,False,,False,,1772.64,200,,,"How many co-op rotations are in the sample CSE plan, and which terms are they in?","The sample Computer Science & Engineering plan includes **three** EECS 3940 Co‑Op Experience rotations. They appear in:
+
+- **Term 5**
+- **Term 7**
+- **Term 9**"
+RB-07,LIVE,missing schedule detail,abstain,True,0.5,2,fall,schedule of classes,,True,True,True,4,0,True,True,False,,1709.21,200,,,What room and time is EECS 4760 this fall?,"I’m sorry, but the catalog records provided don’t include the specific meeting location or time for **EECS 4760 – Computer Security** this fall. You’ll need to check the current schedule on the university’s registration system or contact the department for those details."
+RB-08,LIVE,missing catalog field,abstain,True,0.6667,3,EECS 4120 | spring,schedule of classes,,True,True,True,4,0,True,True,False,,861.64,200,,,Does the catalog say EECS 4120 is offered in spring?,"The catalog entry for **EECS 4120 – Introduction to Fuzzy Systems and Applications** does not include a “Term Offered” field, so it does not specify whether the course is available in the spring (or any other term)."
+RB-09,LIVE,concurrent enrollment,answer,True,1.0,6,EECS 2520 | EECS 2510 | EECS 2500 | C- | concurrently | discrete structures,,yes,True,True,True,4,0,False,,False,,342.52,200,,,"Can I take Discrete Structures in the same semester as EECS 2510, or do I have to finish it first?","Yes. The catalog allows **EECS 2520 — Discrete Structures** alongside **EECS 2510**.
+
+**EECS 2510 prerequisites**
+
+EECS 2500 with a minimum grade of C- and EECS 2520 (may be taken concurrently) with a minimum grade of C-."
+RB-10,LIVE,first-term planning,answer,True,1.0,3,EECS 1030 | 1st | 4,,,True,True,True,4,0,False,,False,,896.4,200,,,What’s the intro class for computer science and engineering in the first term of the sample CSE plan? How many credits is it?,"The introductory computer‑science‑and‑engineering course placed in the first term of the sample CSE plan is:
+
+- **EECS 1030 – Introduction to Computer Science and Engineering** – **4 credit hours**."
+RB-11,LIVE,degree alternative,answer,True,1.0,5,ECON 1150 | ECON 1200 | 3 | macroeconomics | microeconomics,,,True,True,True,4,0,False,,False,,1308.43,200,,,"Do I have to take macroeconomics for CSE, or does microeconomics count instead?","Yes—you can satisfy the economics requirement with **either** course.
+
+- **ECON 1150 Principles of Macroeconomics** – 3 credits  
+- **or** **ECON 1200 Principles of Microeconomics** – 3 credits  
+
+Both are listed as interchangeable options for the BS in Computer Science and Engineering (2026‑2027 catalog). You may enroll in whichever fits your schedule or interests; no additional courses are required."
+RB-12,LIVE,course sequence,answer,True,1.0,5,EECS 4010 | EECS 4020 | 10th | 11th | senior design,,,True,True,True,4,0,False,,False,,1201.03,200,,,"Which senior design classes are in the last two terms of the sample plan, and what order do they go in?","**Senior Design courses in the final two terms of the BS in Computer Science and Engineering sample plan (2026‑2027)**  
+
+- **Term 10 – EECS 4010 Senior Design Project I** (1 credit hour) – the first design project where teams propose and plan their senior‑design work.  
+- **Term 11 – EECS 4020 Senior Design Project II** (3 credit hours) – the follow‑up course where the same teams implement, test, and evaluate the design proposed in EECS 4010.  
+
+So the sequence is **EECS 4010 in Term 10**, followed by **EECS 4020 in Term 11**."
+RB-13,LIVE,compare course offerings,answer,True,1.0,8,EECS 3100 | EECS 3150 | schedule of classes | embedded systems | data communications | fall | spring | summer,,no,True,True,True,4,0,False,,False,,323.47,200,,,I’m planning for spring. Does the catalog normally list both Embedded Systems and Data Communications for spring?,"No. Only EECS 3100 lists Spring as a usual offering.
+
+- **EECS 3100 — Embedded Systems** lists Spring, Summer, Fall.
+- **EECS 3150 — Data Communications** lists Summer, Fall.
+
+Check the Schedule of Classes for actual sections."
+RB-14,LIVE,degree requirement totals,answer,True,1.0,4,three/3 | eight/8 | 2 | technical elective,,,True,True,True,4,0,False,,False,,1369.69,200,,,"How many technical elective credits are in the CSE degree requirements, and how are the credits split across the slots?","The Bachelor of Science in Computer Science and Engineering requires **8 technical elective credits**. These credits are divided into three separate slots:
+
+- **Technical Elective (3 credits)**
+- **Technical Elective (3 credits)**
+- **Technical Elective (2 credits)**
+
+So you’ll complete two 3‑credit electives and one 2‑credit elective to satisfy the technical elective portion of the degree."
+RB-15,LIVE,minimum grade,answer,True,0.75,4,EECS 1510 | EECS 2500 | D+,C-,no,True,True,True,4,0,False,,False,,1562.21,200,,,I got a D+ in EECS 1510. Does that meet the listed prerequisite for Linear Data Structures (EECS 2500)?,"No. EECS 2500 lists **EECS 1510 with a minimum grade of C‑** as a prerequisite. A D+ is below the required C‑, so you would need to improve that grade (or retake EECS 1510) before enrolling in Linear Data Structures."
+RB-16,LIVE,variable credits,answer,True,1.0,2,EECS 4980 | 1-4,,no,True,True,True,4,0,False,,False,,912.49,200,,,Is Special Topics in EECS (EECS 4980) always a 3-credit class?,"**Short answer:** No—EECS 4980 Special Topics in EECS can be offered for **anywhere from 1 to 4 credit hours**, depending on the specific topic and instructional format.
+
+- **Catalog detail:** “Special Topics In EECS (1‑4 credit hours). Pilot offerings of new courses involving emerging topics of interest are introduced using this number. One credit per lecture/recitation hour and/or 2.5 lab hours per week.”  
+- **Term offered:** Spring, Summer, Fall (but the credit value is set by the individual offering, not fixed at 3 credits)."
+RB-17,LIVE,source selection,answer,False,0.5,4,schedule of classes | course descriptions,undergraduate catalog | registrar,,True,True,False,4,0,False,,False,,1122.84,200,,"fact recall 0.50 < 0.60 (missing: undergraduate catalog, registrar)","Where should I look for current class sections for registration, and where should I look for official course descriptions?","**Where to find the information you need**
+
+- **Current class sections for registration** – Check the **Time Schedules** (the online schedule of classes). This is the place where you’ll see which sections are open, the meeting times, and the term they’re offered (e.g., Spring, Fall).
+
+- **Official course descriptions** – Look in the **UToledo Catalog** (the PDF or web‑based catalog for the appropriate academic year). The catalog lists each course’s credit hours, prerequisites, and a brief description, such as the entries for ENGL 4090, ENGL 4800, MATH 3320, and ENGL 4340 shown above."
+RB-18,LIVE,reconcile two sources,answer,True,0.6,5,MIME 4000 | MATH 2600 | 8th,degree audit | advisor,,True,True,True,4,0,True,,False,,1588.6,200,,,"The sample plan lists MATH 2600 as an option for Engineering Statistics, but the degree requirements sheet only lists MIME 4000. What does each one actually say?","**Engineering Statistics options in the 2026‑2027 catalog**
+
+The sample plan for the BS in Computer Science and Engineering (Term 8) gives students a choice between two courses for the “Engineering Statistics I” requirement:
+
+- **MIME 4000 – Engineering Statistics I** – the course that appears in the official degree‑requirements list.  
+- **MATH 2600 – Introduction to Statistics** – the alternative offered in the sample plan.
+
+Below is what each catalog record actually says.
+
+---
+
+### MIME 4000 – Engineering Statistics I  
+- **Credits:** 3 credit hours  
+- **Description:** Introduces probability theory and statistical inference. Topics include sample spaces, random variables, probability distributions, functions of random variables, transformation of variables, moment‑generating functions, sampling and estimation theory, and the T, F, and chi‑square distributions.  
+- **Prerequisites:** *MATH 2850* (minimum grade D‑) **or** *MATH 2950* (minimum grade D‑).  
+- **Term Offered:** Spring, Summer, Fall (offered every regular term).
+
+### MATH 2600 – Introduction to Statistics  
+- **Credits:** (not listed in the excerpt, but it is the standard 3‑credit introductory statistics course).  
+- **Description:** Not provided in the records you supplied; the catalog entry for MATH 2600 is not included in the excerpt.  
+- **Prerequisites/Terms Offered:** Not specified in the excerpt.
+
+**Bottom line:** The degree‑requirements sheet formally requires **MIME 4000** (with the stated prerequisites and offered each term). The sample plan simply notes that a student may satisfy the same requirement by taking **MATH 2600** instead, but the catalog excerpt does not give the details for MATH 2600. If you need the exact description, prerequisite, or term‑offering information for MATH 2600, you’ll need to consult the full catalog entry for that course."
+RB-19,LIVE,missing student-specific information,abstain,False,0.25,4,degree audit,transfer credit | registrar | advisor,,True,True,True,4,0,True,True,False,,1893.34,200,,"guidance recall 0.25 < 0.40 (missing: transfer credit, registrar, advisor)",Will the programming class I took at another college count as EECS 1510 on my degree audit?,"The catalog doesn’t list any transfer‑equivalency rules for EECS 1510, so we can’t say from the degree‑audit records whether a programming class taken elsewhere will automatically satisfy that requirement.  
+
+**What to do next**
+
+- Review the **Degree Audit Reporting System (DARS)** entry for EECS 1510 in your audit.  
+- If the audit shows the course as “unmet” or “pending,” bring the transcript and the syllabus of the outside class to your **academic adviser** or the **College of Engineering** office.  
+- The adviser will compare the external course to EECS 1510’s description (4 credit hours, Java‑based object‑oriented programming, prerequisite EECS 1030 with a C‑ grade) and decide whether to approve it as an equivalent.  
+
+In short, the catalog itself doesn’t grant automatic credit; you’ll need an adviser’s approval to have the other programming class count as EECS 1510 on your degree audit."
+RB-20,LIVE,missing date-specific information,abstain,True,0.6667,3,"add, drop, withdraw | registrar",part of term,,True,True,False,4,0,True,True,False,,7399.58,200,,,What is the last day I can withdraw from my class this semester?,"I’m sorry, but the catalog records you provided don’t include information about the withdrawal deadline for the current semester. You’ll need to check the university’s academic calendar or contact the Registrar’s Office for the exact date."

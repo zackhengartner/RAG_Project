@@ -2,6 +2,8 @@
 
 RocketBot is a Retrieval-Augmented Generation (RAG) chatbot designed to help University of Toledo students quickly find accurate information about courses, academic programs, university policies, campus resources, and other UToledo-related topics.
 
+**Live app:** [rocketbot.zackhengartner.workers.dev](https://rocketbot.zackhengartner.workers.dev/)
+
 Instead of relying directly on an Large Language Model (LLM) for hopefully having this kind of knowledge from its training, we utilize relevant public data that UToledo provides to give the LLM further context to allow for better responses.
 
 ## Project Goal
@@ -30,26 +32,22 @@ University of Toledo Data
    Data Ingestion
         │
         ▼
-  Text Chunking
+ One Record per Item
         │
-        ▼
-    Embeddings
-        │
-        ▼
-   Vector Database
-        │
-        │
-        ├──────────────────────────┐
-        │                          │
-        │                   Student Question
-        │                          │
-        │                          ▼
-        │                    Query Embedding
-        │                          │
-        └──────────────► Vector Similarity Search
-                                   │
-                                   ▼
-                           Relevant Documents
+        ├────────────────────┐
+        ▼                    ▼
+    Embeddings        BM25 Keyword Index
+        │                    │
+        ▼                    │
+   Vector Database           │
+        │                    │       Student Question
+        │                    │              │
+        └──────────┬─────────┴──────────────┘
+                   ▼
+   Hybrid Search (vector + BM25, rank fusion)
+                   │
+                   ▼
+           Top 4 Catalog Records
                                    │
                                    ▼
                            LLM + Retrieved Context
@@ -60,9 +58,10 @@ University of Toledo Data
 
 When a user asks a question:
 
-1. FastAPI looks up explicit EECS course codes directly. For other questions, it embeds the question and searches Vectorize for matching catalog records.
-2. Groq uses the question and the retrieved text to write an answer.
-3. The frontend displays the answer and the original catalog links.
+1. FastAPI runs hybrid retrieval. It embeds the question and searches Vectorize, and it also searches a local BM25 keyword index over the same catalog export. It takes up to 25 results from each and combines the two rankings with reciprocal rank fusion. Course codes, programs and plans named in the question get priority. The top 4 records are kept.
+2. If those records answer a course-offering or concurrent-enrollment question directly, the backend replies from the catalog fields. Otherwise Groq writes an answer using only the retrieved records.
+3. If nothing relevant is found, RocketBot says so and doesn't call the model.
+4. The frontend displays the answer and the original catalog links.
 
 ## Tech Stack
 
@@ -71,7 +70,6 @@ When a user asks a question:
 - React 19
 - Vite 8
 - Oxlint for linting
-- Tailwind CSS (planned - not installed yet)
 
 ### Backend
 
@@ -86,35 +84,32 @@ When a user asks a question:
 ### Database
 
 - Cloudflare Vectorize for storing and searching catalog embeddings
+- An in-process BM25 index built from `ingestion/catalog.jsonl` for keyword search
 
 ### Data Collection
 
 - UToledo catalog CSV and Excel workbooks
 - Python with pandas and openpyxl for ingestion and JSONL export
 
-### Planned Deployment
+### Deployment
 
-- Cloudflare - frontend
-- Render - FastAPI backend
+- Frontend on Cloudflare: [rocketbot.zackhengartner.workers.dev](https://rocketbot.zackhengartner.workers.dev/)
+- FastAPI backend on Render, running hybrid retrieval with `openai/gpt-oss-20b`
 
 ## Data Sources
 
-The current index covers 55 selected EECS courses, CSE degree requirements, and the CSE sample plan from the 2026–2027 UToledo catalog.
+The index covers the 2026–2027 UToledo catalog. It holds **1,041 records**:
 
-Planned data sources include:
+| Category | Records |
+| --- | ---: |
+| Courses (25 subjects) | 837 |
+| Degree requirements (21 majors) | 112 |
+| Plans of study | 48 |
+| Academic policy sections | 44 |
 
-- UToledo Undergraduate Course Catalog
-- Course descriptions and prerequisites
-- Degree and program requirements
-- College of Engineering information
-- Academic policies
-- Co-op information
-- Student services and resources
-- Financial aid information
-- Parking and transportation information
-- University webpages and publicly available documents
+The source spreadsheets are in [ingestion/](ingestion/). Each record keeps its catalog URL and year, so answers can link to the original source.
 
-Each stored document chunk contains metadata identifying its original source so that generated answers can provide citations.
+Possible future sources include co-op information, student services, financial aid, and parking and transportation pages.
 
 ## Project Structure
 
@@ -128,25 +123,34 @@ RAG_PROJECT/
 │   ├── .oxlintrc.json
 │   ├── public/
 │   └── src/
-|       ├──assets
-        │  └── toledo.png
+│       ├── assets/
+│       │   └── toledo.png
 │       ├── main.jsx
 │       ├── App.jsx
 │       └── index.css
 │
 ├── backend/
-│   ├── main.py
-│   ├── api/
-│   └── rag/
+│   ├── main.py                  # FastAPI app and POST /ask
+│   ├── rate_limit.py            # per-IP limit on /ask
+│   ├── requirements.txt
+│   ├── .env.example
+│   ├── rag/
+│   │   ├── retrieval.py         # semantic and hybrid retrieval
+│   │   └── keyword.py           # BM25 index and rank fusion
+│   └── services/
+│       ├── cloudflare_client.py # Workers AI embeddings and Vectorize
+│       └── groq_client.py       # answer generation
 │
-├── ingestion/
+├── ingestion/                   # source spreadsheets, catalog export, indexing
 │
 ├── evaluation/
+│   ├── run_eval.py              # 20-question answer evaluation
+│   ├── run_retrieval_eval.py    # semantic vs BM25 vs hybrid
+│   └── runs/                    # saved answer-evaluation runs (final = live 20B)
 │
+├── findings.md                  # retrieval and answer evaluation results
 └── README.md
 ```
-
-The project structure may change as development progresses.
 
 ## Getting Started
 
@@ -203,9 +207,7 @@ uv run --with-requirements backend/requirements.txt python -m ingestion.index_ca
 
 ## Retrieval
 
-Documents are divided into smaller chunks before being converted into vector embeddings.
-
-Each chunk contains both the text and associated metadata.
+Each course, degree requirement, plan of study, and policy section is stored as one record rather than split into fixed-size chunks. Each record holds the text and its metadata.
 
 Example:
 
@@ -221,32 +223,19 @@ Example:
 }
 ```
 
-Vector search uses cosine similarity to find relevant catalog records.
+Vector search uses cosine similarity. BM25 matches keywords and gives titles extra weight. Hybrid retrieval combines the two rankings.
 
-The [retrieval evaluation](evaluation/README.md#retrieval-comparison) compares dense vector search, BM25 keyword search, and hybrid retrieval. Future experiments may compare:
-
-- Cross-encoder reranking
-- Different chunk sizes
-- Different Top-K retrieval values
+We also tested a cross-encoder reranker, smaller plan-of-study chunks, and Top-K values of 1, 4, 10 and 25. Reranking and smaller chunks both lowered recall, so the defaults stay hybrid, one record per item, and K=4. [findings.md](findings.md) has the details.
 
 ## Evaluation
 
-RocketBot will be evaluated using a collection of UToledo-specific questions with known relevant sources.
+RocketBot is evaluated in two ways. Full results are in [findings.md](findings.md).
 
-The retrieval evaluation reports:
+**Retrieval.** Recall@K, Precision@K and MRR are measured on 15 labeled questions plus 16 cross-program questions. At K=4, hybrid retrieval reached 82.2% recall on the original set and 100% on the cross-program set. Semantic search alone reached 66.7% and 56.3%.
 
-- Recall@K
-- Precision@K
-- Mean Reciprocal Rank (MRR)
+**Answers.** The 20-question benchmark in [evaluation/](evaluation/) sends each question to `POST /ask`. It checks key facts, citations, and whether RocketBot declines out-of-scope questions. RocketBot passed 17 of 20 questions. It cited a source on every answer and declined all 4 out-of-scope questions. Switching to `gpt-oss-120b` also scored 17 of 20, so the live app uses the smaller 20B model. The saved run is in [evaluation/runs/final/](evaluation/runs/final/).
 
-Generated responses may also be evaluated for:
-
-- Answer correctness
-- Faithfulness to retrieved context
-- Citation correctness
-- Relevance
-
-This allows different RAG configurations to be compared quantitatively instead of evaluating the system only through example conversations.
+[evaluation/README.md](evaluation/README.md) explains how to reproduce both evaluations.
 
 ## Disclaimer
 

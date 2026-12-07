@@ -24,4 +24,27 @@ We compared three ways to search the UToledo catalog. Semantic search matches me
 
 On the original set, hybrid ranked a relevant record first on **14 of 15** questions. Its **41.7%** precision reached **75.8% of the 55.0% maximum** allowed by the labels.
 
-These scores measure retrieval in the evaluator. Answer correctness and citation quality still need an end-to-end check. The [evaluation guide](evaluation/README.md#retrieval-comparison) shows how to reproduce the results.
+These scores measure retrieval in the evaluator. The [evaluation guide](evaluation/README.md#retrieval-comparison) shows how to reproduce the results.
+
+## Answer evaluation
+
+We sent the 20 benchmark questions to the live app's `POST /ask`, which runs hybrid retrieval with `openai/gpt-oss-20b`. RocketBot passed **17 of 20**. Every answer cited a source. It declined all **4 of 4** out-of-scope questions without inventing details. Mean key-fact recall was **78.6%**, and the median response took **1.4 s**. The saved run is in [evaluation/runs/final/](evaluation/runs/final/).
+
+| Question | Result | What was missing |
+| --- | --- | --- |
+| RB-17: where to find class sections vs. course descriptions | Fail | Didn't name the Schedule of Classes, the Undergraduate Catalog, or the Registrar |
+| RB-18: MATH 2600 vs. MIME 4000 for Engineering Statistics | Fail | Left out the 8th-term placement and the advice to check the degree audit with an advisor |
+| RB-19: will a transfer course count as EECS 1510 | Fail | Declined correctly and pointed to "an academic adviser" and the degree-audit office. The grader looks for the exact words "advisor", "transfer credit" and "Registrar", so it failed on wording. |
+
+All three misses involve pointing students to offices or tools that aren't in the indexed catalog records. None of the misses were wrong facts.
+
+### 20B vs. 120B
+
+We ran the same 20 questions with `openai/gpt-oss-120b` on a local backend that used the same hybrid retrieval. Only the model changed.
+
+| Model | Passed | Mean fact recall | Refusals | Misses |
+| --- | ---: | ---: | ---: | --- |
+| gpt-oss-20b (live) | **17/20** | 78.6% | 4/4 | RB-17, RB-18, RB-19 |
+| gpt-oss-120b | **17/20** | 79.4% | 4/4 | RB-04, RB-17, RB-19 |
+
+The larger model didn't improve the pass rate. It fixed RB-18 but missed RB-04, a prerequisite question. We kept the 20B model because it's smaller and faster and scored the same. Each model was run once, and LLM output varies between runs. The 120B run is in [evaluation/runs/gpt-oss-120b/](evaluation/runs/gpt-oss-120b/).
