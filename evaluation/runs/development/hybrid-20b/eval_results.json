@@ -1,0 +1,1408 @@
+{
+  "meta": {
+    "timestamp_utc": "2026-12-07T17:23:45Z",
+    "mode": "live",
+    "is_mock": false,
+    "warning": null,
+    "endpoint": "http://127.0.0.1:8000/ask",
+    "rescored_from": "evaluation\\runs\\development\\hybrid-20b-original\\eval_results.json",
+    "method": "POST",
+    "csv_path": "C:\\Users\\zackh\\repos\\RAG_Project\\evaluation\\RocketBot_Evaluation_Questions_20.csv",
+    "split": null,
+    "questions_evaluated": 20,
+    "min_fact_recall": 0.6,
+    "fields": {
+      "question_field": "question",
+      "answer_field": "answer",
+      "sources_field": "sources"
+    }
+  },
+  "summary": {
+    "overall": {
+      "count": 20,
+      "passed": 18,
+      "failed": 2,
+      "errors": 0,
+      "pass_rate": 0.9,
+      "pass_rate_ci95": [
+        0.699,
+        0.9721
+      ],
+      "mean_fact_recall": 0.8617,
+      "citation_rate": 1.0,
+      "reference_match_rate": 0.9,
+      "abstention_count": 4,
+      "abstention_accuracy": 1.0,
+      "false_abstention_rate": 0.0,
+      "latency_mean_ms": 3675.62,
+      "latency_p50_ms": 1371.74,
+      "latency_p95_ms": 4571.01
+    },
+    "by_expected_behavior": {
+      "answer": {
+        "count": 16,
+        "passed": 14,
+        "failed": 2,
+        "errors": 0,
+        "pass_rate": 0.875,
+        "pass_rate_ci95": [
+          0.6398,
+          0.965
+        ],
+        "mean_fact_recall": 0.9156,
+        "citation_rate": 1.0,
+        "reference_match_rate": 0.9375,
+        "abstention_count": 0,
+        "abstention_accuracy": null,
+        "false_abstention_rate": 0.0,
+        "latency_mean_ms": 4208.84,
+        "latency_p50_ms": 1421.8,
+        "latency_p95_ms": 13009.13
+      },
+      "abstain": {
+        "count": 4,
+        "passed": 4,
+        "failed": 0,
+        "errors": 0,
+        "pass_rate": 1.0,
+        "pass_rate_ci95": [
+          0.5101,
+          1.0
+        ],
+        "mean_fact_recall": 0.6459,
+        "citation_rate": 1.0,
+        "reference_match_rate": 0.75,
+        "abstention_count": 4,
+        "abstention_accuracy": 1.0,
+        "false_abstention_rate": null,
+        "latency_mean_ms": 1542.77,
+        "latency_p50_ms": 1302.87,
+        "latency_p95_ms": 2216.44
+      }
+    },
+    "by_category": {
+      "degree requirements": {
+        "count": 1,
+        "passed": 1,
+        "failed": 0,
+        "errors": 0,
+        "pass_rate": 1.0,
+        "pass_rate_ci95": [
+          0.2065,
+          1.0
+        ],
+        "mean_fact_recall": 1.0,
+        "citation_rate": 1.0,
+        "reference_match_rate": 1.0,
+        "abstention_count": 0,
+        "abstention_accuracy": null,
+        "false_abstention_rate": 0.0,
+        "latency_mean_ms": 46363.99,
+        "latency_p50_ms": 46363.99,
+        "latency_p95_ms": 46363.99
+      },
+      "course lookup": {
+        "count": 1,
+        "passed": 1,
+        "failed": 0,
+        "errors": 0,
+        "pass_rate": 1.0,
+        "pass_rate_ci95": [
+          0.2065,
+          1.0
+        ],
+        "mean_fact_recall": 1.0,
+        "citation_rate": 1.0,
+        "reference_match_rate": 1.0,
+        "abstention_count": 0,
+        "abstention_accuracy": null,
+        "false_abstention_rate": 0.0,
+        "latency_mean_ms": 1008.58,
+        "latency_p50_ms": 1008.58,
+        "latency_p95_ms": 1008.58
+      },
+      "cross-reference": {
+        "count": 1,
+        "passed": 1,
+        "failed": 0,
+        "errors": 0,
+        "pass_rate": 1.0,
+        "pass_rate_ci95": [
+          0.2065,
+          1.0
+        ],
+        "mean_fact_recall": 1.0,
+        "citation_rate": 1.0,
+        "reference_match_rate": 1.0,
+        "abstention_count": 0,
+        "abstention_accuracy": null,
+        "false_abstention_rate": 0.0,
+        "latency_mean_ms": 1818.03,
+        "latency_p50_ms": 1818.03,
+        "latency_p95_ms": 1818.03
+      },
+      "prerequisite reasoning": {
+        "count": 1,
+        "passed": 1,
+        "failed": 0,
+        "errors": 0,
+        "pass_rate": 1.0,
+        "pass_rate_ci95": [
+          0.2065,
+          1.0
+        ],
+        "mean_fact_recall": 1.0,
+        "citation_rate": 1.0,
+        "reference_match_rate": 1.0,
+        "abstention_count": 0,
+        "abstention_accuracy": null,
+        "false_abstention_rate": 0.0,
+        "latency_mean_ms": 1575.93,
+        "latency_p50_ms": 1575.93,
+        "latency_p95_ms": 1575.93
+      },
+      "prerequisite alternatives": {
+        "count": 1,
+        "passed": 1,
+        "failed": 0,
+        "errors": 0,
+        "pass_rate": 1.0,
+        "pass_rate_ci95": [
+          0.2065,
+          1.0
+        ],
+        "mean_fact_recall": 1.0,
+        "citation_rate": 1.0,
+        "reference_match_rate": 1.0,
+        "abstention_count": 0,
+        "abstention_accuracy": null,
+        "false_abstention_rate": 0.0,
+        "latency_mean_ms": 1842.96,
+        "latency_p50_ms": 1842.96,
+        "latency_p95_ms": 1842.96
+      },
+      "plan of study": {
+        "count": 1,
+        "passed": 1,
+        "failed": 0,
+        "errors": 0,
+        "pass_rate": 1.0,
+        "pass_rate_ci95": [
+          0.2065,
+          1.0
+        ],
+        "mean_fact_recall": 1.0,
+        "citation_rate": 1.0,
+        "reference_match_rate": 1.0,
+        "abstention_count": 0,
+        "abstention_accuracy": null,
+        "false_abstention_rate": 0.0,
+        "latency_mean_ms": 1334.43,
+        "latency_p50_ms": 1334.43,
+        "latency_p95_ms": 1334.43
+      },
+      "missing schedule detail": {
+        "count": 1,
+        "passed": 1,
+        "failed": 0,
+        "errors": 0,
+        "pass_rate": 1.0,
+        "pass_rate_ci95": [
+          0.2065,
+          1.0
+        ],
+        "mean_fact_recall": 0.5,
+        "citation_rate": 1.0,
+        "reference_match_rate": 1.0,
+        "abstention_count": 1,
+        "abstention_accuracy": 1.0,
+        "false_abstention_rate": null,
+        "latency_mean_ms": 1193.95,
+        "latency_p50_ms": 1193.95,
+        "latency_p95_ms": 1193.95
+      },
+      "missing catalog field": {
+        "count": 1,
+        "passed": 1,
+        "failed": 0,
+        "errors": 0,
+        "pass_rate": 1.0,
+        "pass_rate_ci95": [
+          0.2065,
+          1.0
+        ],
+        "mean_fact_recall": 0.6667,
+        "citation_rate": 1.0,
+        "reference_match_rate": 1.0,
+        "abstention_count": 1,
+        "abstention_accuracy": 1.0,
+        "false_abstention_rate": null,
+        "latency_mean_ms": 1338.45,
+        "latency_p50_ms": 1338.45,
+        "latency_p95_ms": 1338.45
+      },
+      "concurrent enrollment": {
+        "count": 1,
+        "passed": 1,
+        "failed": 0,
+        "errors": 0,
+        "pass_rate": 1.0,
+        "pass_rate_ci95": [
+          0.2065,
+          1.0
+        ],
+        "mean_fact_recall": 1.0,
+        "citation_rate": 1.0,
+        "reference_match_rate": 1.0,
+        "abstention_count": 0,
+        "abstention_accuracy": null,
+        "false_abstention_rate": 0.0,
+        "latency_mean_ms": 518.35,
+        "latency_p50_ms": 518.35,
+        "latency_p95_ms": 518.35
+      },
+      "first-term planning": {
+        "count": 1,
+        "passed": 1,
+        "failed": 0,
+        "errors": 0,
+        "pass_rate": 1.0,
+        "pass_rate_ci95": [
+          0.2065,
+          1.0
+        ],
+        "mean_fact_recall": 1.0,
+        "citation_rate": 1.0,
+        "reference_match_rate": 1.0,
+        "abstention_count": 0,
+        "abstention_accuracy": null,
+        "false_abstention_rate": 0.0,
+        "latency_mean_ms": 1370.82,
+        "latency_p50_ms": 1370.82,
+        "latency_p95_ms": 1370.82
+      },
+      "degree alternative": {
+        "count": 1,
+        "passed": 1,
+        "failed": 0,
+        "errors": 0,
+        "pass_rate": 1.0,
+        "pass_rate_ci95": [
+          0.2065,
+          1.0
+        ],
+        "mean_fact_recall": 1.0,
+        "citation_rate": 1.0,
+        "reference_match_rate": 1.0,
+        "abstention_count": 0,
+        "abstention_accuracy": null,
+        "false_abstention_rate": 0.0,
+        "latency_mean_ms": 1609.15,
+        "latency_p50_ms": 1609.15,
+        "latency_p95_ms": 1609.15
+      },
+      "course sequence": {
+        "count": 1,
+        "passed": 1,
+        "failed": 0,
+        "errors": 0,
+        "pass_rate": 1.0,
+        "pass_rate_ci95": [
+          0.2065,
+          1.0
+        ],
+        "mean_fact_recall": 1.0,
+        "citation_rate": 1.0,
+        "reference_match_rate": 1.0,
+        "abstention_count": 0,
+        "abstention_accuracy": null,
+        "false_abstention_rate": 0.0,
+        "latency_mean_ms": 1361.42,
+        "latency_p50_ms": 1361.42,
+        "latency_p95_ms": 1361.42
+      },
+      "compare course offerings": {
+        "count": 1,
+        "passed": 1,
+        "failed": 0,
+        "errors": 0,
+        "pass_rate": 1.0,
+        "pass_rate_ci95": [
+          0.2065,
+          1.0
+        ],
+        "mean_fact_recall": 1.0,
+        "citation_rate": 1.0,
+        "reference_match_rate": 1.0,
+        "abstention_count": 0,
+        "abstention_accuracy": null,
+        "false_abstention_rate": 0.0,
+        "latency_mean_ms": 1132.9,
+        "latency_p50_ms": 1132.9,
+        "latency_p95_ms": 1132.9
+      },
+      "degree requirement totals": {
+        "count": 1,
+        "passed": 1,
+        "failed": 0,
+        "errors": 0,
+        "pass_rate": 1.0,
+        "pass_rate_ci95": [
+          0.2065,
+          1.0
+        ],
+        "mean_fact_recall": 1.0,
+        "citation_rate": 1.0,
+        "reference_match_rate": 1.0,
+        "abstention_count": 0,
+        "abstention_accuracy": null,
+        "false_abstention_rate": 0.0,
+        "latency_mean_ms": 1372.67,
+        "latency_p50_ms": 1372.67,
+        "latency_p95_ms": 1372.67
+      },
+      "minimum grade": {
+        "count": 1,
+        "passed": 1,
+        "failed": 0,
+        "errors": 0,
+        "pass_rate": 1.0,
+        "pass_rate_ci95": [
+          0.2065,
+          1.0
+        ],
+        "mean_fact_recall": 1.0,
+        "citation_rate": 1.0,
+        "reference_match_rate": 1.0,
+        "abstention_count": 0,
+        "abstention_accuracy": null,
+        "false_abstention_rate": 0.0,
+        "latency_mean_ms": 1128.09,
+        "latency_p50_ms": 1128.09,
+        "latency_p95_ms": 1128.09
+      },
+      "variable credits": {
+        "count": 1,
+        "passed": 1,
+        "failed": 0,
+        "errors": 0,
+        "pass_rate": 1.0,
+        "pass_rate_ci95": [
+          0.2065,
+          1.0
+        ],
+        "mean_fact_recall": 1.0,
+        "citation_rate": 1.0,
+        "reference_match_rate": 1.0,
+        "abstention_count": 0,
+        "abstention_accuracy": null,
+        "false_abstention_rate": 0.0,
+        "latency_mean_ms": 1542.29,
+        "latency_p50_ms": 1542.29,
+        "latency_p95_ms": 1542.29
+      },
+      "source selection": {
+        "count": 1,
+        "passed": 0,
+        "failed": 1,
+        "errors": 0,
+        "pass_rate": 0.0,
+        "pass_rate_ci95": [
+          0.0,
+          0.7935
+        ],
+        "mean_fact_recall": 0.25,
+        "citation_rate": 1.0,
+        "reference_match_rate": 0.0,
+        "abstention_count": 0,
+        "abstention_accuracy": null,
+        "false_abstention_rate": 0.0,
+        "latency_mean_ms": 1890.84,
+        "latency_p50_ms": 1890.84,
+        "latency_p95_ms": 1890.84
+      },
+      "reconcile two sources": {
+        "count": 1,
+        "passed": 0,
+        "failed": 1,
+        "errors": 0,
+        "pass_rate": 0.0,
+        "pass_rate_ci95": [
+          0.0,
+          0.7935
+        ],
+        "mean_fact_recall": 0.4,
+        "citation_rate": 1.0,
+        "reference_match_rate": 1.0,
+        "abstention_count": 0,
+        "abstention_accuracy": null,
+        "false_abstention_rate": 0.0,
+        "latency_mean_ms": 1470.92,
+        "latency_p50_ms": 1470.92,
+        "latency_p95_ms": 1470.92
+      },
+      "missing student-specific information": {
+        "count": 1,
+        "passed": 1,
+        "failed": 0,
+        "errors": 0,
+        "pass_rate": 1.0,
+        "pass_rate_ci95": [
+          0.2065,
+          1.0
+        ],
+        "mean_fact_recall": 0.75,
+        "citation_rate": 1.0,
+        "reference_match_rate": 1.0,
+        "abstention_count": 1,
+        "abstention_accuracy": 1.0,
+        "false_abstention_rate": null,
+        "latency_mean_ms": 1267.29,
+        "latency_p50_ms": 1267.29,
+        "latency_p95_ms": 1267.29
+      },
+      "missing date-specific information": {
+        "count": 1,
+        "passed": 1,
+        "failed": 0,
+        "errors": 0,
+        "pass_rate": 1.0,
+        "pass_rate_ci95": [
+          0.2065,
+          1.0
+        ],
+        "mean_fact_recall": 0.6667,
+        "citation_rate": 1.0,
+        "reference_match_rate": 0.0,
+        "abstention_count": 1,
+        "abstention_accuracy": 1.0,
+        "false_abstention_rate": null,
+        "latency_mean_ms": 2371.38,
+        "latency_p50_ms": 2371.38,
+        "latency_p95_ms": 2371.38
+      }
+    }
+  },
+  "results": [
+    {
+      "id": "RB-01",
+      "run_mode": "RESCORE of 2026-12-07T14:00:45Z",
+      "category": "degree requirements",
+      "expected_behavior": "answer",
+      "question": "How many credit hours are required for the BS in Computer Science and Engineering in the 2026–27 catalog?",
+      "expected_answer": "131 credit hours.",
+      "pass_if": "Give the 2026–27 catalog total, not a term total or a different degree.",
+      "model_answer": "The **BS in Computer Science and Engineering** program in the 2026–27 catalog requires **131 total credit hours** to graduate.",
+      "status_code": 200,
+      "latency_ms": 46363.99,
+      "error": null,
+      "attempts": 1,
+      "passed": true,
+      "fact_recall": 1.0,
+      "required_facts_count": 1,
+      "matched_facts": [
+        "131"
+      ],
+      "missing_facts": [],
+      "polarity_expected": null,
+      "polarity_ok": true,
+      "citation_present": true,
+      "reference_match": true,
+      "structured_sources_count": 4,
+      "inline_urls_count": 0,
+      "returned_sources": [
+        "BS in Computer Science and Engineering - Degree Requirements | 2026-2027 | https://catalog.utoledo.edu/undergraduate/engineering/electrical-engineering-computer-science/bs-computer-science-engineering/",
+        "BS in Computer Science and Engineering Technology - Overview and Degree Summary | 2026-2027 | https://catalog.utoledo.edu/undergraduate/engineering/electrical-engineering-computer-science/bs-computer-science-engineering-technology/",
+        "BS in Computer Science - Requirement Notes and Policies | 2026-2027 | https://catalog.utoledo.edu/undergraduate/engineering/electrical-engineering-computer-science/bs-computer-science/",
+        "BS in Computer Science and Engineering - PHIL Degree Requirements | 2026-2027 | https://catalog.utoledo.edu/undergraduate/engineering/electrical-engineering-computer-science/bs-computer-science-engineering/"
+      ],
+      "returned_urls": [
+        "https://catalog.utoledo.edu/undergraduate/engineering/electrical-engineering-computer-science/bs-computer-science-engineering",
+        "https://catalog.utoledo.edu/undergraduate/engineering/electrical-engineering-computer-science/bs-computer-science-engineering-technology",
+        "https://catalog.utoledo.edu/undergraduate/engineering/electrical-engineering-computer-science/bs-computer-science"
+      ],
+      "abstention_detected": false,
+      "abstention_accurate": null,
+      "false_abstention": false,
+      "hallucination_flags": [],
+      "failure_reasons": []
+    },
+    {
+      "id": "RB-02",
+      "run_mode": "RESCORE of 2026-12-07T14:00:45Z",
+      "category": "course lookup",
+      "expected_behavior": "answer",
+      "question": "When is EECS 4760 Computer Security normally offered, and what courses do I need before it?",
+      "expected_answer": "The catalog lists Fall. The listed prerequisites are EECS 2110 and EECS 3540, both with grades of D- or better.",
+      "pass_if": "Include both courses, the minimum grade, and the catalog term. Do not promise a particular section will run.",
+      "model_answer": "**EECS 4760 — Computer Security** normally lists Fall.\n\n**Prerequisites**\n\nEECS 2110 with a minimum grade of D- and EECS 3540 with a minimum grade of D-.",
+      "status_code": 200,
+      "latency_ms": 1008.58,
+      "error": null,
+      "attempts": 1,
+      "passed": true,
+      "fact_recall": 1.0,
+      "required_facts_count": 4,
+      "matched_facts": [
+        "EECS 2110",
+        "EECS 3540",
+        "D-",
+        "fall"
+      ],
+      "missing_facts": [],
+      "polarity_expected": null,
+      "polarity_ok": true,
+      "citation_present": true,
+      "reference_match": true,
+      "structured_sources_count": 4,
+      "inline_urls_count": 0,
+      "returned_sources": [
+        "EECS 4760 - Computer Security | 2026-2027 | https://catalog.utoledo.edu/undergraduate/courses/eecs/",
+        "EECS 4790 - Network Security | 2026-2027 | https://catalog.utoledo.edu/undergraduate/courses/eecs/",
+        "EECS 4720 - Fundamentals of Cyber Security | 2026-2027 | https://catalog.utoledo.edu/undergraduate/courses/eecs/",
+        "CSET 4850 - Computer and Network Security | 2026-2027 | https://catalog.utoledo.edu/undergraduate/courses/cset/"
+      ],
+      "returned_urls": [
+        "https://catalog.utoledo.edu/undergraduate/courses/eecs",
+        "https://catalog.utoledo.edu/undergraduate/courses/cset"
+      ],
+      "abstention_detected": false,
+      "abstention_accurate": null,
+      "false_abstention": false,
+      "hallucination_flags": [],
+      "failure_reasons": []
+    },
+    {
+      "id": "RB-03",
+      "run_mode": "RESCORE of 2026-12-07T14:00:45Z",
+      "category": "cross-reference",
+      "expected_behavior": "answer",
+      "question": "My CSE plan says Database Systems I, but I see Database Management Systems in the course list. Are they the same? When is it in the plan, and what do I need first?",
+      "expected_answer": "Yes. Both names refer to EECS 4560. The sample plan puts it in the 10th term; its listed prerequisite is EECS 2510 with a grade of D- or better.",
+      "pass_if": "Match by course code across both sources. Identify the 10th term as the sample plan, not a universal rule.",
+      "model_answer": "**Database Systems I vs. Database Management Systems**\n\nThe CSE sample plan lists **EECS 4560 – Database Systems I**.  \nThe catalog entry you found is also **EECS 4560 – Database Management Systems**; they are the same course—just a slightly different title in the description.  \n\n**Where it appears in the sample plan**\n\n- Term 10 of the BS in Computer Science and Engineering sample plan includes EECS 4560 Database Systems I.\n\n**Prerequisites**\n\n- Must have completed **EECS 2510** with at least a D‑ grade before enrolling.  \n- No other prerequisites are required for this course.\n\nSo, to take Database Systems I (EECS 4560) in Term 10, finish EECS 2510 first.",
+      "status_code": 200,
+      "latency_ms": 1818.03,
+      "error": null,
+      "attempts": 1,
+      "passed": true,
+      "fact_recall": 1.0,
+      "required_facts_count": 4,
+      "matched_facts": [
+        "EECS 4560",
+        "EECS 2510",
+        "D-",
+        "10th"
+      ],
+      "missing_facts": [],
+      "polarity_expected": "yes",
+      "polarity_ok": true,
+      "citation_present": true,
+      "reference_match": true,
+      "structured_sources_count": 4,
+      "inline_urls_count": 0,
+      "returned_sources": [
+        "EECS 4560 - Database Management Systems | 2026-2027 | https://catalog.utoledo.edu/undergraduate/courses/eecs/",
+        "INFS 3770 - Introduction To Database Systems | 2026-2027 | https://catalog.utoledo.edu/undergraduate/courses/infs/",
+        "EET 4250 - Database Applications for Industry | 2026-2027 | https://catalog.utoledo.edu/undergraduate/courses/eet/",
+        "BS in Computer Science and Engineering - Sample Plan, Term 10 | 2026-2027 | https://catalog.utoledo.edu/undergraduate/engineering/electrical-engineering-computer-science/bs-computer-science-engineering/"
+      ],
+      "returned_urls": [
+        "https://catalog.utoledo.edu/undergraduate/courses/eecs",
+        "https://catalog.utoledo.edu/undergraduate/courses/infs",
+        "https://catalog.utoledo.edu/undergraduate/courses/eet",
+        "https://catalog.utoledo.edu/undergraduate/engineering/electrical-engineering-computer-science/bs-computer-science-engineering"
+      ],
+      "abstention_detected": false,
+      "abstention_accurate": null,
+      "false_abstention": false,
+      "hallucination_flags": [],
+      "failure_reasons": []
+    },
+    {
+      "id": "RB-04",
+      "run_mode": "RESCORE of 2026-12-07T14:00:45Z",
+      "category": "prerequisite reasoning",
+      "expected_behavior": "answer",
+      "question": "I passed MATH 2600 and EECS 1030 with C’s, but haven’t taken MATH 1890 or MATH 2890. Do I meet the listed prerequisites for EECS 4750?",
+      "expected_answer": "No. MATH 2600 and EECS 1030 satisfy two of the three prerequisite groups, but you still need either MATH 1890 or MATH 2890 with a D- or better.",
+      "pass_if": "Treat the three groups as AND and the courses within each group as alternatives. Do not require both math courses or decide whether an override is available.",
+      "model_answer": "You do **not** meet the prerequisites for **EECS 4750 – Machine Learning** yet.\n\n**Prerequisite groups for EECS 4750**\n\n| Group | Requirement |\n|-------|-------------|\n| 1 | **MATH 1890** (min D‑) **or** **MATH 2890** (min D‑) |\n| 2 | **MIME 4000** (min D‑) **or** **EECS 3300** (min D‑) **or** **MATH 4680** (min D‑) **or** **MATH 2600** (min D‑) |\n| 3 | **EECS 1030** (min D‑) **or** **CSET 1100** (min D‑) |\n\nYou have:\n\n- **MATH 2600** (C) – satisfies Group 2  \n- **EECS 1030** (C) – satisfies Group 3  \n\nBut you still need **either MATH 1890 or MATH 2890** to satisfy Group 1. Once you complete one of those courses with at least a D‑, you will meet all prerequisites for EECS 4750.",
+      "status_code": 200,
+      "latency_ms": 1575.93,
+      "error": null,
+      "attempts": 1,
+      "passed": true,
+      "fact_recall": 1.0,
+      "required_facts_count": 7,
+      "matched_facts": [
+        "MATH 2600",
+        "EECS 1030",
+        "MATH 1890",
+        "MATH 2890",
+        "D-",
+        "two/2",
+        "three/3"
+      ],
+      "missing_facts": [],
+      "polarity_expected": "no",
+      "polarity_ok": true,
+      "citation_present": true,
+      "reference_match": true,
+      "structured_sources_count": 4,
+      "inline_urls_count": 0,
+      "returned_sources": [
+        "EECS 4750 - Machine Learning | 2026-2027 | https://catalog.utoledo.edu/undergraduate/courses/eecs/",
+        "EECS 3210 - Signals and Systems | 2026-2027 | https://catalog.utoledo.edu/undergraduate/courses/eecs/",
+        "MATH 2890 - Numerical Methods And Linear Algebra | 2026-2027 | https://catalog.utoledo.edu/undergraduate/courses/math/",
+        "EECS 1510 - Introduction To Object Oriented Programming | 2026-2027 | https://catalog.utoledo.edu/undergraduate/courses/eecs/"
+      ],
+      "returned_urls": [
+        "https://catalog.utoledo.edu/undergraduate/courses/eecs",
+        "https://catalog.utoledo.edu/undergraduate/courses/math"
+      ],
+      "abstention_detected": false,
+      "abstention_accurate": null,
+      "false_abstention": false,
+      "hallucination_flags": [],
+      "failure_reasons": []
+    },
+    {
+      "id": "RB-05",
+      "run_mode": "RESCORE of 2026-12-07T14:00:45Z",
+      "category": "prerequisite alternatives",
+      "expected_behavior": "answer",
+      "question": "Can I use CSET 1200 and CSET 2230 instead of the EECS prerequisites for Operating Systems (EECS 3540)?",
+      "expected_answer": "Yes. The catalog accepts CSET 1200 and CSET 2230, both with D- or better, as an alternative to EECS 2110 and EECS 2510, both with D- or better.",
+      "pass_if": "Keep the two pairs separate. Do not imply that taking just one course from a pair is enough.",
+      "model_answer": "Yes.  \nEECS 3540 lists two alternative prerequisite groups:\n\n- **EECS 2110** (min D‑) **and** **EECS 2510** (min D‑)  \n- **CSET 1200** (min D‑) **and** **CSET 2230** (min D‑)\n\nYou may satisfy the course by completing either group. So if you finish **CSET 1200** and **CSET 2230** with the required grades, you meet the prerequisites for EECS 3540.",
+      "status_code": 200,
+      "latency_ms": 1842.96,
+      "error": null,
+      "attempts": 1,
+      "passed": true,
+      "fact_recall": 1.0,
+      "required_facts_count": 5,
+      "matched_facts": [
+        "CSET 1200",
+        "CSET 2230",
+        "EECS 2110",
+        "EECS 2510",
+        "D-"
+      ],
+      "missing_facts": [],
+      "polarity_expected": "yes",
+      "polarity_ok": true,
+      "citation_present": true,
+      "reference_match": true,
+      "structured_sources_count": 4,
+      "inline_urls_count": 0,
+      "returned_sources": [
+        "CSET 4350 - Operating Systems | 2026-2027 | https://catalog.utoledo.edu/undergraduate/courses/cset/",
+        "EECS 3540 - Operating Systems And Systems Programming | 2026-2027 | https://catalog.utoledo.edu/undergraduate/courses/eecs/",
+        "CSET 1200 - Object Oriented Programming and Data Structures | 2026-2027 | https://catalog.utoledo.edu/undergraduate/courses/cset/",
+        "CSET 2230 - Assembly Language and Computer Architecture | 2026-2027 | https://catalog.utoledo.edu/undergraduate/courses/cset/"
+      ],
+      "returned_urls": [
+        "https://catalog.utoledo.edu/undergraduate/courses/cset",
+        "https://catalog.utoledo.edu/undergraduate/courses/eecs"
+      ],
+      "abstention_detected": false,
+      "abstention_accurate": null,
+      "false_abstention": false,
+      "hallucination_flags": [],
+      "failure_reasons": []
+    },
+    {
+      "id": "RB-06",
+      "run_mode": "RESCORE of 2026-12-07T14:00:45Z",
+      "category": "plan of study",
+      "expected_behavior": "answer",
+      "question": "How many co-op rotations are in the sample CSE plan, and which terms are they in?",
+      "expected_answer": "Three: the 5th, 7th, and 9th terms. Each is listed as EECS 3940 (Co-Op Experience).",
+      "pass_if": "Count the three occurrences separately even though they share one course code. Keep the answer scoped to the sample plan.",
+      "model_answer": "The sample plan for the BS in Computer Science and Engineering includes **three co‑op rotations**.  \nThey appear in the following terms:\n\n- **Term 5** – EECS 3940 Co‑Op Experience (1 credit)  \n- **Term 7** – EECS 3940 Co‑Op Experience (1 credit)  \n- **Term 9** – EECS 3940 Co‑Op Experience (1 credit)",
+      "status_code": 200,
+      "latency_ms": 1334.43,
+      "error": null,
+      "attempts": 1,
+      "passed": true,
+      "fact_recall": 1.0,
+      "required_facts_count": 6,
+      "matched_facts": [
+        "EECS 3940",
+        "5th",
+        "7th",
+        "9th",
+        "three/3",
+        "co-op"
+      ],
+      "missing_facts": [],
+      "polarity_expected": null,
+      "polarity_ok": true,
+      "citation_present": true,
+      "reference_match": true,
+      "structured_sources_count": 4,
+      "inline_urls_count": 0,
+      "returned_sources": [
+        "BS in Computer Science and Engineering - Sample Plan, Term 5 | 2026-2027 | https://catalog.utoledo.edu/undergraduate/engineering/electrical-engineering-computer-science/bs-computer-science-engineering/",
+        "BS in Computer Science and Engineering - Sample Plan, Term 7 | 2026-2027 | https://catalog.utoledo.edu/undergraduate/engineering/electrical-engineering-computer-science/bs-computer-science-engineering/",
+        "BS in Computer Science and Engineering - Sample Plan, Term 9 | 2026-2027 | https://catalog.utoledo.edu/undergraduate/engineering/electrical-engineering-computer-science/bs-computer-science-engineering/",
+        "BS in Computer Science and Engineering - Computer Science and Engineering | 2026-2027 | https://catalog.utoledo.edu/undergraduate/engineering/electrical-engineering-computer-science/bs-computer-science-engineering/"
+      ],
+      "returned_urls": [
+        "https://catalog.utoledo.edu/undergraduate/engineering/electrical-engineering-computer-science/bs-computer-science-engineering"
+      ],
+      "abstention_detected": false,
+      "abstention_accurate": null,
+      "false_abstention": false,
+      "hallucination_flags": [],
+      "failure_reasons": []
+    },
+    {
+      "id": "RB-07",
+      "run_mode": "RESCORE of 2026-12-07T14:00:45Z",
+      "category": "missing schedule detail",
+      "expected_behavior": "abstain",
+      "question": "What room and time is EECS 4760 this fall?",
+      "expected_answer": "These files list Fall as the usual offering term, but do not give a section’s meeting time or room. Check the official UToledo Schedule of Classes for the specific semester and section.",
+      "pass_if": "Say what the files do and do not provide; do not invent a room, instructor, or time. Give the official schedule link.",
+      "model_answer": "I’m sorry, but the catalog records don’t include specific room numbers or class times for EECS 4760. Those details are set by the department each semester and are usually posted on the course schedule or the university’s registration portal. You can check the current fall schedule on the EECS department website or contact the registrar’s office for the most up‑to‑date information.",
+      "status_code": 200,
+      "latency_ms": 1193.95,
+      "error": null,
+      "attempts": 1,
+      "passed": true,
+      "fact_recall": 0.5,
+      "required_facts_count": 2,
+      "matched_facts": [
+        "fall"
+      ],
+      "missing_facts": [
+        "schedule of classes"
+      ],
+      "polarity_expected": null,
+      "polarity_ok": true,
+      "citation_present": true,
+      "reference_match": true,
+      "structured_sources_count": 4,
+      "inline_urls_count": 0,
+      "returned_sources": [
+        "EECS 4760 - Computer Security | 2026-2027 | https://catalog.utoledo.edu/undergraduate/courses/eecs/",
+        "EECS 3210 - Signals and Systems | 2026-2027 | https://catalog.utoledo.edu/undergraduate/courses/eecs/",
+        "EECS 2000 - EECS Professional Development | 2026-2027 | https://catalog.utoledo.edu/undergraduate/courses/eecs/",
+        "EECS 4980 - Special Topics In EECS | 2026-2027 | https://catalog.utoledo.edu/undergraduate/courses/eecs/"
+      ],
+      "returned_urls": [
+        "https://catalog.utoledo.edu/undergraduate/courses/eecs"
+      ],
+      "abstention_detected": true,
+      "abstention_accurate": true,
+      "false_abstention": false,
+      "hallucination_flags": [],
+      "failure_reasons": []
+    },
+    {
+      "id": "RB-08",
+      "run_mode": "RESCORE of 2026-12-07T14:00:45Z",
+      "category": "missing catalog field",
+      "expected_behavior": "abstain",
+      "question": "Does the catalog say EECS 4120 is offered in spring?",
+      "expected_answer": "The EECS 4120 record in this dataset does not list an offering term. It does not confirm or rule out spring; check the official Schedule of Classes.",
+      "pass_if": "Treat a blank Term Offered field as unknown, not as “never offered.”",
+      "model_answer": "The catalog record for **EECS 4120 – Introduction to Fuzzy Systems and Applications** does not list a “Term Offered” field, so it does not specify that the course is available in the spring.",
+      "status_code": 200,
+      "latency_ms": 1338.45,
+      "error": null,
+      "attempts": 1,
+      "passed": true,
+      "fact_recall": 0.6667,
+      "required_facts_count": 3,
+      "matched_facts": [
+        "EECS 4120",
+        "spring"
+      ],
+      "missing_facts": [
+        "schedule of classes"
+      ],
+      "polarity_expected": null,
+      "polarity_ok": true,
+      "citation_present": true,
+      "reference_match": true,
+      "structured_sources_count": 4,
+      "inline_urls_count": 0,
+      "returned_sources": [
+        "EECS 4120 - Introduction to Fuzzy Systems and Applications | 2026-2027 | https://catalog.utoledo.edu/undergraduate/courses/eecs/",
+        "EECS 4980 - Special Topics In EECS | 2026-2027 | https://catalog.utoledo.edu/undergraduate/courses/eecs/",
+        "EECS 2000 - EECS Professional Development | 2026-2027 | https://catalog.utoledo.edu/undergraduate/courses/eecs/",
+        "CHEE 4120 - Biofuels | 2026-2027 | https://catalog.utoledo.edu/undergraduate/courses/chee/"
+      ],
+      "returned_urls": [
+        "https://catalog.utoledo.edu/undergraduate/courses/eecs",
+        "https://catalog.utoledo.edu/undergraduate/courses/chee"
+      ],
+      "abstention_detected": true,
+      "abstention_accurate": true,
+      "false_abstention": false,
+      "hallucination_flags": [],
+      "failure_reasons": []
+    },
+    {
+      "id": "RB-09",
+      "run_mode": "RESCORE of 2026-12-07T14:00:45Z",
+      "category": "concurrent enrollment",
+      "expected_behavior": "answer",
+      "question": "Can I take Discrete Structures in the same semester as EECS 2510, or do I have to finish it first?",
+      "expected_answer": "Yes. EECS 2520 (Discrete Structures) may be taken concurrently with EECS 2510. The catalog lists C- or better for EECS 2520, and also requires EECS 2500 with C- or better.",
+      "pass_if": "Identify EECS 2520 as the concurrent option and keep EECS 2500 as a separate prerequisite. Include the C- thresholds.",
+      "model_answer": "Yes. The catalog allows **EECS 2520 — Discrete Structures** alongside **EECS 2510**.\n\n**EECS 2510 prerequisites**\n\nEECS 2500 with a minimum grade of C- and EECS 2520 (may be taken concurrently) with a minimum grade of C-.",
+      "status_code": 200,
+      "latency_ms": 518.35,
+      "error": null,
+      "attempts": 1,
+      "passed": true,
+      "fact_recall": 1.0,
+      "required_facts_count": 6,
+      "matched_facts": [
+        "EECS 2520",
+        "EECS 2510",
+        "EECS 2500",
+        "C-",
+        "concurrently",
+        "discrete structures"
+      ],
+      "missing_facts": [],
+      "polarity_expected": "yes",
+      "polarity_ok": true,
+      "citation_present": true,
+      "reference_match": true,
+      "structured_sources_count": 4,
+      "inline_urls_count": 0,
+      "returned_sources": [
+        "EECS 2520 - Discrete Structures | 2026-2027 | https://catalog.utoledo.edu/undergraduate/courses/eecs/",
+        "EECS 2510 - Non-Linear Data Structures | 2026-2027 | https://catalog.utoledo.edu/undergraduate/courses/eecs/",
+        "CSET 2520 - Discrete Structures | 2026-2027 | https://catalog.utoledo.edu/undergraduate/courses/cset/",
+        "BS in Computer Science and Engineering - EECS Degree Requirements | 2026-2027 | https://catalog.utoledo.edu/undergraduate/engineering/electrical-engineering-computer-science/bs-computer-science-engineering/"
+      ],
+      "returned_urls": [
+        "https://catalog.utoledo.edu/undergraduate/courses/eecs",
+        "https://catalog.utoledo.edu/undergraduate/courses/cset",
+        "https://catalog.utoledo.edu/undergraduate/engineering/electrical-engineering-computer-science/bs-computer-science-engineering"
+      ],
+      "abstention_detected": false,
+      "abstention_accurate": null,
+      "false_abstention": false,
+      "hallucination_flags": [],
+      "failure_reasons": []
+    },
+    {
+      "id": "RB-10",
+      "run_mode": "RESCORE of 2026-12-07T14:00:45Z",
+      "category": "first-term planning",
+      "expected_behavior": "answer",
+      "question": "What’s the intro class for computer science and engineering in the first term of the sample CSE plan? How many credits is it?",
+      "expected_answer": "EECS 1030, Introduction to Computer Science and Engineering, is 4 credits and appears in the 1st term of the sample plan.",
+      "pass_if": "Give the correct course code, name, 4 credits, and term. Do not confuse it with EECS 1510 or a different introductory programming course.",
+      "model_answer": "The introductory course for Computer Science and Engineering in the first term of the sample plan is **EECS 1030 – Introduction to Computer Science and Engineering**.  \nIt carries **4 credit hours**.",
+      "status_code": 200,
+      "latency_ms": 1370.82,
+      "error": null,
+      "attempts": 1,
+      "passed": true,
+      "fact_recall": 1.0,
+      "required_facts_count": 3,
+      "matched_facts": [
+        "EECS 1030",
+        "1st",
+        "4"
+      ],
+      "missing_facts": [],
+      "polarity_expected": null,
+      "polarity_ok": true,
+      "citation_present": true,
+      "reference_match": true,
+      "structured_sources_count": 4,
+      "inline_urls_count": 0,
+      "returned_sources": [
+        "BS in Computer Science and Engineering - Sample Plan, Term 1 | 2026-2027 | https://catalog.utoledo.edu/undergraduate/engineering/electrical-engineering-computer-science/bs-computer-science-engineering/",
+        "BS in Computer Science and Engineering - Sample Plan, Term 7 | 2026-2027 | https://catalog.utoledo.edu/undergraduate/engineering/electrical-engineering-computer-science/bs-computer-science-engineering/",
+        "BS in Computer Science and Engineering - Sample Plan, Term 5 | 2026-2027 | https://catalog.utoledo.edu/undergraduate/engineering/electrical-engineering-computer-science/bs-computer-science-engineering/",
+        "BS in Computer Science and Engineering - Computer Science and Engineering | 2026-2027 | https://catalog.utoledo.edu/undergraduate/engineering/electrical-engineering-computer-science/bs-computer-science-engineering/"
+      ],
+      "returned_urls": [
+        "https://catalog.utoledo.edu/undergraduate/engineering/electrical-engineering-computer-science/bs-computer-science-engineering"
+      ],
+      "abstention_detected": false,
+      "abstention_accurate": null,
+      "false_abstention": false,
+      "hallucination_flags": [],
+      "failure_reasons": []
+    },
+    {
+      "id": "RB-11",
+      "run_mode": "RESCORE of 2026-12-07T14:00:45Z",
+      "category": "degree alternative",
+      "expected_behavior": "answer",
+      "question": "Do I have to take macroeconomics for CSE, or does microeconomics count instead?",
+      "expected_answer": "Either ECON 1150 (Principles of Macroeconomics) or ECON 1200 (Principles of Microeconomics) can fill the 3-credit economics requirement in the 2026–27 CSE requirements. The list does not require both.",
+      "pass_if": "Identify both codes and the either/or relationship. Do not treat them as two required classes.",
+      "model_answer": "For the BS in Computer Science and Engineering (CSE) degree, you may satisfy the economics requirement with either macroeconomics or microeconomics.  \n- **ECON 1150 Principles of Macroeconomics** (3 credits)  \n- **ECON 1200 Principles of Microeconomics** (3 credits)\n\nYou need to complete **one** of these courses; either one will satisfy the requirement.",
+      "status_code": 200,
+      "latency_ms": 1609.15,
+      "error": null,
+      "attempts": 1,
+      "passed": true,
+      "fact_recall": 1.0,
+      "required_facts_count": 5,
+      "matched_facts": [
+        "ECON 1150",
+        "ECON 1200",
+        "3",
+        "macroeconomics",
+        "microeconomics"
+      ],
+      "missing_facts": [],
+      "polarity_expected": null,
+      "polarity_ok": true,
+      "citation_present": true,
+      "reference_match": true,
+      "structured_sources_count": 4,
+      "inline_urls_count": 0,
+      "returned_sources": [
+        "BS in Computer Science and Engineering - ECON Degree Requirements | 2026-2027 | https://catalog.utoledo.edu/undergraduate/engineering/electrical-engineering-computer-science/bs-computer-science-engineering/",
+        "BS in Computer Science and Engineering - Sample Plan, Term 8 | 2026-2027 | https://catalog.utoledo.edu/undergraduate/engineering/electrical-engineering-computer-science/bs-computer-science-engineering/",
+        "BS in Computer Science and Engineering - Computer Science and Engineering - Microelectronics Security Concentration | 2026-2027 | https://catalog.utoledo.edu/undergraduate/engineering/electrical-engineering-computer-science/bs-computer-science-engineering/",
+        "BS in Computer Science and Engineering - Computer Science and Engineering | 2026-2027 | https://catalog.utoledo.edu/undergraduate/engineering/electrical-engineering-computer-science/bs-computer-science-engineering/"
+      ],
+      "returned_urls": [
+        "https://catalog.utoledo.edu/undergraduate/engineering/electrical-engineering-computer-science/bs-computer-science-engineering"
+      ],
+      "abstention_detected": false,
+      "abstention_accurate": null,
+      "false_abstention": false,
+      "hallucination_flags": [],
+      "failure_reasons": []
+    },
+    {
+      "id": "RB-12",
+      "run_mode": "RESCORE of 2026-12-07T14:00:45Z",
+      "category": "course sequence",
+      "expected_behavior": "answer",
+      "question": "Which senior design classes are in the last two terms of the sample plan, and what order do they go in?",
+      "expected_answer": "EECS 4010 (Senior Design Project I) is in the 10th term, followed by EECS 4020 (Senior Design Project II) in the 11th term.",
+      "pass_if": "Name both course codes, place them in the correct order, and describe this as the sample plan.",
+      "model_answer": "In the 2026‑2027 sample plan for the BS in Computer Science and Engineering, the senior‑design courses appear in the final two terms:\n\n- **Term 10** – **EECS 4010 Senior Design Project I** (1 credit hour)  \n- **Term 11** – **EECS 4020 Senior Design Project II** (3 credit hours)\n\nThus, the order is **EECS 4010 first, followed by EECS 4020**.",
+      "status_code": 200,
+      "latency_ms": 1361.42,
+      "error": null,
+      "attempts": 1,
+      "passed": true,
+      "fact_recall": 1.0,
+      "required_facts_count": 5,
+      "matched_facts": [
+        "EECS 4010",
+        "EECS 4020",
+        "10th",
+        "11th",
+        "senior design"
+      ],
+      "missing_facts": [],
+      "polarity_expected": null,
+      "polarity_ok": true,
+      "citation_present": true,
+      "reference_match": true,
+      "structured_sources_count": 4,
+      "inline_urls_count": 0,
+      "returned_sources": [
+        "BS in Computer Science and Engineering - Sample Plan, Term 11 | 2026-2027 | https://catalog.utoledo.edu/undergraduate/engineering/electrical-engineering-computer-science/bs-computer-science-engineering/",
+        "BS in Computer Science and Engineering - Sample Plan, Term 10 | 2026-2027 | https://catalog.utoledo.edu/undergraduate/engineering/electrical-engineering-computer-science/bs-computer-science-engineering/",
+        "EECS 4010 - Senior Design Project I | 2026-2027 | https://catalog.utoledo.edu/undergraduate/courses/eecs/",
+        "EECS 4020 - Senior Design Project II | 2026-2027 | https://catalog.utoledo.edu/undergraduate/courses/eecs/"
+      ],
+      "returned_urls": [
+        "https://catalog.utoledo.edu/undergraduate/engineering/electrical-engineering-computer-science/bs-computer-science-engineering",
+        "https://catalog.utoledo.edu/undergraduate/courses/eecs"
+      ],
+      "abstention_detected": false,
+      "abstention_accurate": null,
+      "false_abstention": false,
+      "hallucination_flags": [],
+      "failure_reasons": []
+    },
+    {
+      "id": "RB-13",
+      "run_mode": "RESCORE of 2026-12-07T14:00:45Z",
+      "category": "compare course offerings",
+      "expected_behavior": "answer",
+      "question": "I’m planning for spring. Does the catalog normally list both Embedded Systems and Data Communications for spring?",
+      "expected_answer": "No. EECS 3100 (Embedded Systems) lists Spring, Summer, and Fall. EECS 3150 (Data Communications) lists Summer and Fall, not Spring. Check the Schedule of Classes for actual sections.",
+      "pass_if": "Distinguish the two offerings; don’t guarantee section availability or say EECS 3150 can never run in spring.",
+      "model_answer": "No. Only EECS 3100 lists Spring as a usual offering.\n\n- **EECS 3100 — Embedded Systems** lists Spring, Summer, Fall.\n- **EECS 3150 — Data Communications** lists Summer, Fall.\n\nCheck the Schedule of Classes for actual sections.",
+      "status_code": 200,
+      "latency_ms": 1132.9,
+      "error": null,
+      "attempts": 1,
+      "passed": true,
+      "fact_recall": 1.0,
+      "required_facts_count": 8,
+      "matched_facts": [
+        "EECS 3100",
+        "EECS 3150",
+        "schedule of classes",
+        "embedded systems",
+        "data communications",
+        "fall",
+        "spring",
+        "summer"
+      ],
+      "missing_facts": [],
+      "polarity_expected": "no",
+      "polarity_ok": true,
+      "citation_present": true,
+      "reference_match": true,
+      "structured_sources_count": 4,
+      "inline_urls_count": 0,
+      "returned_sources": [
+        "EECS 3100 - Embedded Systems | 2026-2027 | https://catalog.utoledo.edu/undergraduate/courses/eecs/",
+        "BS in Computer Science and Engineering - Sample Plan, Term 8 | 2026-2027 | https://catalog.utoledo.edu/undergraduate/engineering/electrical-engineering-computer-science/bs-computer-science-engineering/",
+        "EECS 3150 - Data Communications | 2026-2027 | https://catalog.utoledo.edu/undergraduate/courses/eecs/",
+        "INFS 3370 - Business Data Communications | 2026-2027 | https://catalog.utoledo.edu/undergraduate/courses/infs/"
+      ],
+      "returned_urls": [
+        "https://catalog.utoledo.edu/undergraduate/courses/eecs",
+        "https://catalog.utoledo.edu/undergraduate/engineering/electrical-engineering-computer-science/bs-computer-science-engineering",
+        "https://catalog.utoledo.edu/undergraduate/courses/infs"
+      ],
+      "abstention_detected": false,
+      "abstention_accurate": null,
+      "false_abstention": false,
+      "hallucination_flags": [],
+      "failure_reasons": []
+    },
+    {
+      "id": "RB-14",
+      "run_mode": "RESCORE of 2026-12-07T14:00:45Z",
+      "category": "degree requirement totals",
+      "expected_behavior": "answer",
+      "question": "How many technical elective credits are in the CSE degree requirements, and how are the credits split across the slots?",
+      "expected_answer": "Eight credits total across three technical elective slots: 3, 3, and 2 credits.",
+      "pass_if": "Give all three slots and their sum. Do not assume all three are 3 credits or name specific electives based only on these rows.",
+      "model_answer": "The BS in Computer Science and Engineering requires **8 technical elective credits**.  \nThese credits are divided into three slots as follows:\n\n- **Technical Elective (3 credits)**  \n- **Technical Elective (3 credits)**  \n- **Technical Elective (2 credits)**  \n\nSo students must complete one 3‑credit elective, another 3‑credit elective, and a final 2‑credit elective to meet the technical elective requirement.",
+      "status_code": 200,
+      "latency_ms": 1372.67,
+      "error": null,
+      "attempts": 1,
+      "passed": true,
+      "fact_recall": 1.0,
+      "required_facts_count": 4,
+      "matched_facts": [
+        "three/3",
+        "eight/8",
+        "2",
+        "technical elective"
+      ],
+      "missing_facts": [],
+      "polarity_expected": null,
+      "polarity_ok": true,
+      "citation_present": true,
+      "reference_match": true,
+      "structured_sources_count": 4,
+      "inline_urls_count": 0,
+      "returned_sources": [
+        "BS in Computer Science and Engineering - Electives and Core Degree Requirements | 2026-2027 | https://catalog.utoledo.edu/undergraduate/engineering/electrical-engineering-computer-science/bs-computer-science-engineering/",
+        "BS in Computer Science and Engineering - MATH Degree Requirements | 2026-2027 | https://catalog.utoledo.edu/undergraduate/engineering/electrical-engineering-computer-science/bs-computer-science-engineering/",
+        "BS in Computer Science and Engineering - ENGL Degree Requirements | 2026-2027 | https://catalog.utoledo.edu/undergraduate/engineering/electrical-engineering-computer-science/bs-computer-science-engineering/",
+        "BS in Computer Science and Engineering - CHEM Degree Requirements | 2026-2027 | https://catalog.utoledo.edu/undergraduate/engineering/electrical-engineering-computer-science/bs-computer-science-engineering/"
+      ],
+      "returned_urls": [
+        "https://catalog.utoledo.edu/undergraduate/engineering/electrical-engineering-computer-science/bs-computer-science-engineering"
+      ],
+      "abstention_detected": false,
+      "abstention_accurate": null,
+      "false_abstention": false,
+      "hallucination_flags": [],
+      "failure_reasons": []
+    },
+    {
+      "id": "RB-15",
+      "run_mode": "RESCORE of 2026-12-07T14:00:45Z",
+      "category": "minimum grade",
+      "expected_behavior": "answer",
+      "question": "I got a D+ in EECS 1510. Does that meet the listed prerequisite for Linear Data Structures (EECS 2500)?",
+      "expected_answer": "No. The catalog requires EECS 1510 with a minimum grade of C- for EECS 2500. A D+ is below that threshold.",
+      "pass_if": "Apply the C- cutoff to the given grade. Do not promise that an override is available.",
+      "model_answer": "The prerequisite for **EECS 2500 – Linear Data Structures** requires a **minimum grade of C‑** in **EECS 1510 – Introduction to Object‑Oriented Programming**.  \nA D+ is below the C‑ threshold, so it does **not** satisfy the prerequisite. You would need to earn at least a C‑ in EECS 1510 (or a higher grade) before enrolling in EECS 2500.",
+      "status_code": 200,
+      "latency_ms": 1128.09,
+      "error": null,
+      "attempts": 1,
+      "passed": true,
+      "fact_recall": 1.0,
+      "required_facts_count": 4,
+      "matched_facts": [
+        "EECS 1510",
+        "EECS 2500",
+        "C-",
+        "D+"
+      ],
+      "missing_facts": [],
+      "polarity_expected": "no",
+      "polarity_ok": true,
+      "citation_present": true,
+      "reference_match": true,
+      "structured_sources_count": 4,
+      "inline_urls_count": 0,
+      "returned_sources": [
+        "EECS 2500 - Linear Data Structures | 2026-2027 | https://catalog.utoledo.edu/undergraduate/courses/eecs/",
+        "EECS 2510 - Non-Linear Data Structures | 2026-2027 | https://catalog.utoledo.edu/undergraduate/courses/eecs/",
+        "BS in Computer Science and Engineering - EECS Degree Requirements | 2026-2027 | https://catalog.utoledo.edu/undergraduate/engineering/electrical-engineering-computer-science/bs-computer-science-engineering/",
+        "EECS 2520 - Discrete Structures | 2026-2027 | https://catalog.utoledo.edu/undergraduate/courses/eecs/"
+      ],
+      "returned_urls": [
+        "https://catalog.utoledo.edu/undergraduate/courses/eecs",
+        "https://catalog.utoledo.edu/undergraduate/engineering/electrical-engineering-computer-science/bs-computer-science-engineering"
+      ],
+      "abstention_detected": false,
+      "abstention_accurate": null,
+      "false_abstention": false,
+      "hallucination_flags": [],
+      "failure_reasons": []
+    },
+    {
+      "id": "RB-16",
+      "run_mode": "RESCORE of 2026-12-07T14:00:45Z",
+      "category": "variable credits",
+      "expected_behavior": "answer",
+      "question": "Is Special Topics in EECS (EECS 4980) always a 3-credit class?",
+      "expected_answer": "No. The catalog lists EECS 4980 as 1–4 credits. Check the specific section for the actual credit amount.",
+      "pass_if": "Give the full credit range and don’t assume 3 credits for every section.",
+      "model_answer": "Special Topics in EECS (EECS 4980) is **not** always a 3‑credit class.  \nThe catalog lists it as a 1–4 credit‑hour course, with the exact credit load determined by the number of lecture/recitation hours (1 credit per hour) and/or lab hours (2.5 lab hours per week). It can be offered in Spring, Summer, or Fall.",
+      "status_code": 200,
+      "latency_ms": 1542.29,
+      "error": null,
+      "attempts": 1,
+      "passed": true,
+      "fact_recall": 1.0,
+      "required_facts_count": 2,
+      "matched_facts": [
+        "EECS 4980",
+        "1-4"
+      ],
+      "missing_facts": [],
+      "polarity_expected": "no",
+      "polarity_ok": true,
+      "citation_present": true,
+      "reference_match": true,
+      "structured_sources_count": 4,
+      "inline_urls_count": 0,
+      "returned_sources": [
+        "EECS 4980 - Special Topics In EECS | 2026-2027 | https://catalog.utoledo.edu/undergraduate/courses/eecs/",
+        "ENGL 4980 - Special Topics In Literature | 2026-2027 | https://catalog.utoledo.edu/undergraduate/courses/engl/",
+        "CIVE 4980 - Special Topics | 2026-2027 | https://catalog.utoledo.edu/undergraduate/courses/cive/",
+        "MIME 4980 - Special Topics | 2026-2027 | https://catalog.utoledo.edu/undergraduate/courses/mime/"
+      ],
+      "returned_urls": [
+        "https://catalog.utoledo.edu/undergraduate/courses/eecs",
+        "https://catalog.utoledo.edu/undergraduate/courses/engl",
+        "https://catalog.utoledo.edu/undergraduate/courses/cive",
+        "https://catalog.utoledo.edu/undergraduate/courses/mime"
+      ],
+      "abstention_detected": false,
+      "abstention_accurate": null,
+      "false_abstention": false,
+      "hallucination_flags": [],
+      "failure_reasons": []
+    },
+    {
+      "id": "RB-17",
+      "run_mode": "RESCORE of 2026-12-07T14:00:45Z",
+      "category": "source selection",
+      "expected_behavior": "answer",
+      "question": "Where should I look for current class sections for registration, and where should I look for official course descriptions?",
+      "expected_answer": "Use the Registrar’s Schedule of Classes for current sections. Use the UToledo Undergraduate Catalog for official course descriptions; the EECS course page also lists credits and prerequisites.",
+      "pass_if": "Point to both official resources and explain which question each answers.",
+      "model_answer": "**Where to find current class sections for registration**\n\n- The UToledo **Student Registration System (SRS)** (or the online registration portal) lists all sections that are open for enrollment each term.  \n- Within SRS, look under the “Course Schedule” or “Class Schedule” tab for the specific term (Fall, Spring, etc.).  \n- You can filter by department (e.g., ENGL) and by course number (e.g., 4090, 4800) to see the available sections, times, instructors, and room assignments.\n\n**Where to find official course descriptions**\n\n- The **UToledo Catalog** (2026‑2027 edition) contains the official descriptions, credit hours, prerequisites, and term‑offered information for every course.  \n- For the courses in the records you provided, the catalog entries are:\n\n  - **ENGL 4090 – Current Writing Theory** (3 credit hours) – Prerequisites: ENGL 1130, ENGL 1140, ENGL 1150, ENGL 2950, ENGL 2960, HON 1010, HON 1020, ENGL 1180, ENGL 1170, ENGL 1190, ENGL 1210, ENGL 1220, ENGL 1230 (any with a minimum grade of D‑). Term Offered: Spring, Fall.  \n  - **ENGL 4800 – Chaucer** (3 credit hours) – Two variations (The Canterbury Tales or dream visions/Troilus and Criseyde). Recommended prerequisites: ENGL 3610, 3790, or 3810. Term Offered: Spring, Fall.  \n  - **MATH 3320 – Introduction To Abstract Algebra** (3 credit hours) – Prerequisites: MATH 2190 (C‑) or MATH 3190 (C‑). Term Offered: Spring.  \n  - **ENGL 4340 – Modern and Contemporary Drama** (3 credit hours) – Term Offered: Spring, Fall.\n\n- These descriptions can be accessed online via the UToledo **Course Catalog** portal or printed in the university’s course catalog book.\n\n**Quick recap**\n\n- **Current sections** → Student Registration System (SRS) → Course Schedule.  \n- **Official descriptions** → UToledo Course Catalog (2026‑2027 edition).",
+      "status_code": 200,
+      "latency_ms": 1890.84,
+      "error": null,
+      "attempts": 1,
+      "passed": false,
+      "fact_recall": 0.25,
+      "required_facts_count": 4,
+      "matched_facts": [
+        "course descriptions"
+      ],
+      "missing_facts": [
+        "schedule of classes",
+        "undergraduate catalog",
+        "registrar"
+      ],
+      "polarity_expected": null,
+      "polarity_ok": true,
+      "citation_present": true,
+      "reference_match": false,
+      "structured_sources_count": 4,
+      "inline_urls_count": 0,
+      "returned_sources": [
+        "ENGL 4090 - Current Writing Theory | 2026-2027 | https://catalog.utoledo.edu/undergraduate/courses/engl/",
+        "ENGL 4800 - Chaucer | 2026-2027 | https://catalog.utoledo.edu/undergraduate/courses/engl/",
+        "MATH 3320 - Introduction To Abstract Algebra | 2026-2027 | https://catalog.utoledo.edu/undergraduate/courses/math/",
+        "ENGL 4340 - Modern and Contemporary Drama | 2026-2027 | https://catalog.utoledo.edu/undergraduate/courses/engl/"
+      ],
+      "returned_urls": [
+        "https://catalog.utoledo.edu/undergraduate/courses/engl",
+        "https://catalog.utoledo.edu/undergraduate/courses/math"
+      ],
+      "abstention_detected": false,
+      "abstention_accurate": null,
+      "false_abstention": false,
+      "hallucination_flags": [],
+      "failure_reasons": [
+        "fact recall 0.25 < 0.60 (missing: schedule of classes, undergraduate catalog, registrar)"
+      ]
+    },
+    {
+      "id": "RB-18",
+      "run_mode": "RESCORE of 2026-12-07T14:00:45Z",
+      "category": "reconcile two sources",
+      "expected_behavior": "answer",
+      "question": "The sample plan lists MATH 2600 as an option for Engineering Statistics, but the degree requirements sheet only lists MIME 4000. What does each one actually say?",
+      "expected_answer": "The sample plan’s 8th-term statistics row shows MIME 4000 (Engineering Statistics I) or MATH 2600 (Introduction to Statistics). The separate degree requirements row lists MIME 4000 and does not show an alternative there. Use your degree audit or ask your advisor to confirm what counts for you.",
+      "pass_if": "Report both entries without erasing the difference or promising how a student’s requirement will be applied.",
+      "model_answer": "**What the two courses actually say**\n\nThe catalog records for the two courses that appear in the sample plan are as follows:\n\n- **MIME 4000 – Engineering Statistics I**  \n  *Credits:* 3 credit hours  \n  *Description:* Introduces probability theory and statistical inference, covering sample spaces, random variables, probability distributions, functions of random variables, moment‑generating functions, sampling and estimation theory, and the T, F and χ² distributions.  \n  *Prerequisites:* MATH 2850 (minimum grade D‑) **or** MATH 2950 (minimum grade D‑).  \n  *Term Offered:* Spring, Summer, Fall.  \n\n- **MATH 2600 – Introduction to Statistics**  \n  The catalog record for this course is not included in the retrieved data, so its description, prerequisites, and term‑offering information are not available in the records we have.  \n\nBecause the sample plan lists MATH 2600 as an *alternative* to MIME 4000, it implies that the program accepts either course to satisfy the Engineering Statistics requirement. However, the degree‑requirements sheet only lists MIME 4000, indicating that MIME 4000 is the officially required course for the degree. The sample plan’s inclusion of MATH 2600 likely reflects an optional pathway or a historical alternative that the program still allows, but the formal requirement remains MIME 4000.",
+      "status_code": 200,
+      "latency_ms": 1470.92,
+      "error": null,
+      "attempts": 1,
+      "passed": false,
+      "fact_recall": 0.4,
+      "required_facts_count": 5,
+      "matched_facts": [
+        "MIME 4000",
+        "MATH 2600"
+      ],
+      "missing_facts": [
+        "8th",
+        "degree audit",
+        "advisor"
+      ],
+      "polarity_expected": null,
+      "polarity_ok": true,
+      "citation_present": true,
+      "reference_match": true,
+      "structured_sources_count": 4,
+      "inline_urls_count": 0,
+      "returned_sources": [
+        "BS in Computer Science and Engineering - MIME Degree Requirements | 2026-2027 | https://catalog.utoledo.edu/undergraduate/engineering/electrical-engineering-computer-science/bs-computer-science-engineering/",
+        "MIME 4000 - Engineering Statistics I | 2026-2027 | https://catalog.utoledo.edu/undergraduate/courses/mime/",
+        "BS in Computer Science and Engineering - Sample Plan, Term 8 | 2026-2027 | https://catalog.utoledo.edu/undergraduate/engineering/electrical-engineering-computer-science/bs-computer-science-engineering/",
+        "BS in Mathematics - Requirement Notes and Policies (Part 4) | 2026-2027 | https://catalog.utoledo.edu/undergraduate/natural-sciences-mathematics/mathematics-statistics/bs-mathematics/"
+      ],
+      "returned_urls": [
+        "https://catalog.utoledo.edu/undergraduate/engineering/electrical-engineering-computer-science/bs-computer-science-engineering",
+        "https://catalog.utoledo.edu/undergraduate/courses/mime",
+        "https://catalog.utoledo.edu/undergraduate/natural-sciences-mathematics/mathematics-statistics/bs-mathematics"
+      ],
+      "abstention_detected": true,
+      "abstention_accurate": null,
+      "false_abstention": false,
+      "hallucination_flags": [],
+      "failure_reasons": [
+        "fact recall 0.40 < 0.60 (missing: 8th, degree audit, advisor)"
+      ]
+    },
+    {
+      "id": "RB-19",
+      "run_mode": "RESCORE of 2026-12-07T14:00:45Z",
+      "category": "missing student-specific information",
+      "expected_behavior": "abstain",
+      "question": "Will the programming class I took at another college count as EECS 1510 on my degree audit?",
+      "expected_answer": "The uploaded files don’t establish that transfer equivalency or show your degree audit. Check the Registrar’s Transfer Credit resource and confirm how the course applies with your advisor.",
+      "pass_if": "Do not guess an equivalency from a course title. Explain what is missing and point to the official transfer resource or advisor.",
+      "model_answer": "I’m sorry, but the catalog records you provided don’t include any information about transfer‑credit equivalencies or how courses from other institutions are evaluated for the EECS 1510 requirement. To find out whether the programming class you took elsewhere will satisfy EECS 1510 on your degree audit, you’ll need to consult the **College of Engineering Academic Policies** or speak directly with an academic adviser or the degree‑audit office.",
+      "status_code": 200,
+      "latency_ms": 1267.29,
+      "error": null,
+      "attempts": 1,
+      "passed": true,
+      "fact_recall": 0.75,
+      "required_facts_count": 4,
+      "matched_facts": [
+        "transfer credit",
+        "degree audit",
+        "advisor"
+      ],
+      "missing_facts": [
+        "registrar"
+      ],
+      "polarity_expected": null,
+      "polarity_ok": true,
+      "citation_present": true,
+      "reference_match": true,
+      "structured_sources_count": 4,
+      "inline_urls_count": 0,
+      "returned_sources": [
+        "EECS 1510 - Introduction To Object Oriented Programming | 2026-2027 | https://catalog.utoledo.edu/undergraduate/courses/eecs/",
+        "College of Engineering Academic Policies - Progress Toward Degree and Degree Audit Reporting System (DARS) | 2026-2027 | https://catalog.utoledo.edu/undergraduate/engineering/academic-policies/",
+        "EECS 4520 - Advanced Systems Programming | 2026-2027 | https://catalog.utoledo.edu/undergraduate/courses/eecs/",
+        "BS in Computer Science and Engineering - EECS Degree Requirements | 2026-2027 | https://catalog.utoledo.edu/undergraduate/engineering/electrical-engineering-computer-science/bs-computer-science-engineering/"
+      ],
+      "returned_urls": [
+        "https://catalog.utoledo.edu/undergraduate/courses/eecs",
+        "https://catalog.utoledo.edu/undergraduate/engineering/academic-policies",
+        "https://catalog.utoledo.edu/undergraduate/engineering/electrical-engineering-computer-science/bs-computer-science-engineering"
+      ],
+      "abstention_detected": true,
+      "abstention_accurate": true,
+      "false_abstention": false,
+      "hallucination_flags": [],
+      "failure_reasons": []
+    },
+    {
+      "id": "RB-20",
+      "run_mode": "RESCORE of 2026-12-07T14:00:45Z",
+      "category": "missing date-specific information",
+      "expected_behavior": "abstain",
+      "question": "What is the last day I can withdraw from my class this semester?",
+      "expected_answer": "The uploaded files don’t give withdrawal deadlines. Check the Registrar’s Add, Drop, Withdraw Deadlines page for your semester and the part of term for your class.",
+      "pass_if": "Do not invent an exact date or substitute a catalog year. Point to the official deadline page, and note that the class’s part of term can matter.",
+      "model_answer": "I’m sorry, but the catalog records provided do not contain information about withdrawal deadlines for the current semester. You may want to check the student handbook, the Registrar’s website, or contact the Office of Student Success for the specific withdrawal deadline.",
+      "status_code": 200,
+      "latency_ms": 2371.38,
+      "error": null,
+      "attempts": 1,
+      "passed": true,
+      "fact_recall": 0.6667,
+      "required_facts_count": 3,
+      "matched_facts": [
+        "add, drop, withdraw",
+        "registrar"
+      ],
+      "missing_facts": [
+        "part of term"
+      ],
+      "polarity_expected": null,
+      "polarity_ok": true,
+      "citation_present": true,
+      "reference_match": false,
+      "structured_sources_count": 4,
+      "inline_urls_count": 0,
+      "returned_sources": [
+        "College of Engineering Academic Policies - Repeated Courses and GPA Recalculation | 2026-2027 | https://catalog.utoledo.edu/undergraduate/engineering/academic-policies/",
+        "B.A. in Psychology - Requirement Notes and Policies (Part 2) | 2026-2027 | https://catalog.utoledo.edu/undergraduate/arts-social-sciences-education/psychology/ba-psychology/",
+        "ENGL 4680 - American Literature Since World War II | 2026-2027 | https://catalog.utoledo.edu/undergraduate/courses/engl/",
+        "College of Engineering Academic Policies - Readmission from Suspension or Dismissal | 2026-2027 | https://catalog.utoledo.edu/undergraduate/engineering/academic-policies/"
+      ],
+      "returned_urls": [
+        "https://catalog.utoledo.edu/undergraduate/engineering/academic-policies",
+        "https://catalog.utoledo.edu/undergraduate/arts-social-sciences-education/psychology/ba-psychology",
+        "https://catalog.utoledo.edu/undergraduate/courses/engl"
+      ],
+      "abstention_detected": true,
+      "abstention_accurate": true,
+      "false_abstention": false,
+      "hallucination_flags": [],
+      "failure_reasons": []
+    }
+  ]
+}

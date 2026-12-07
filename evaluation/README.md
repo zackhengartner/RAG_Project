@@ -1,8 +1,43 @@
 # RocketBot Evaluation Harness
 
-Automated benchmark suite for evaluating **RocketBot** (UToledo Academic Advising RAG Chatbot) against 20 curated, source-grounded UToledo advising questions.
+Benchmarks for **RocketBot**'s retrieval and answers. Results and conclusions are in [findings.md](../findings.md).
 
 The answer evaluation (`run_eval.py`) uses the Python standard library.
+
+## Question sets
+
+| Set | File | Questions | Role |
+| --- | --- | ---: | --- |
+| Development | `RocketBot_Evaluation_Questions_20.csv`, `retrieval_gold.json`, `retrieval_cross_program.json` | 20 answer, 31 retrieval | Used while building and tuning RocketBot. Scores here are optimistic. |
+| Validation | `heldout_questions.csv`, `split=validation` | 60 (50 answer + 10 refuse) | Compare methods and pick settings. |
+| Test | `heldout_questions.csv`, `split=test` | 60 (50 answer + 10 refuse) | Run once on the final configuration and report as is. |
+
+[build_heldout_set.py](build_heldout_set.py) builds the held-out CSV and documents how it was made. The system was frozen at commit `4e8e720` before the held-out questions were written. Target records were drawn at random with fixed seeds, skipping every record and course the development set uses. Each category was split in half at random.
+
+The selection rule was fixed before any held-out answers were seen: keep the deployed configuration (hybrid retrieval, `openai/gpt-oss-20b`, catalog-field answers on) unless another configuration passes more than 2 more validation questions.
+
+Held-out rows carry a `key_facts` column. Facts are separated by `|` and alternatives by `~`, and a fact that starts with `re:` is a regular expression. An answerable question passes when at least 60% of its facts appear in the answer. A refusal passes when the answer says the information isn't there, doesn't invent details, and mentions its key fact.
+
+### Running the held-out evaluation
+
+Start a local backend for a configuration. [serve_variant.py](serve_variant.py) switches off the per-IP limit and can turn off the catalog-field answers:
+
+```bash
+ROCKETBOT_RETRIEVAL=hybrid GROQ_MODEL=openai/gpt-oss-20b uv run --with-requirements backend/requirements.txt python -m evaluation.serve_variant --port 8012
+```
+
+Then score one split. The Groq free tier allows 8,000 tokens per minute per model, so keep a delay and let failed requests retry:
+
+```bash
+python evaluation/run_eval.py --csv evaluation/heldout_questions.csv --split validation \
+  --endpoint http://127.0.0.1:8012/ask --delay 15 --retries 4 --retry-wait 45 --out-dir evaluation/runs/validation/hybrid-20b
+```
+
+Compare all retrieval methods on the development, validation and test sets with 95% bootstrap intervals:
+
+```powershell
+uv run --with-requirements backend/requirements.txt python -m evaluation.compare_retrieval
+```
 
 ## Retrieval Comparison
 
@@ -110,6 +145,10 @@ python3 evaluation/run_eval.py \
 | `--timeout` | `30` | Per-request timeout in seconds |
 | `--delay` | `0` | Optional pause (seconds) between live requests |
 | `--limit` | *(all 20)* | Run only the first `N` questions for a quick smoke test |
+| `--split` | *(all rows)* | Only score rows with `split=validation` or `split=test` |
+| `--retries` | `0` | Retry a question after a 429, 5xx or connection error |
+| `--retry-wait` | `30` | Seconds to wait before each retry |
+| `--rescore` | *(none)* | Path to an earlier `eval_results.json`. Grades its saved answers again with the current scorer and makes no API calls |
 | `--min-fact-recall` | `0.60` | Minimum key-fact recall required to pass an answerable row |
 | `--out-dir` | `evaluation/results` | Output directory for generated reports |
 | `--dry-run` | `false` | Test pipeline end-to-end with deterministic mock responses |

@@ -1,0 +1,246 @@
+id,run_mode,category,expected_behavior,passed,fact_recall,required_facts_count,matched_facts,missing_facts,polarity_expected,polarity_ok,citation_present,reference_match,structured_sources_count,inline_urls_count,abstention_detected,abstention_accurate,false_abstention,hallucination_flags,latency_ms,status_code,error,failure_reasons,question,model_answer
+H-C01,LIVE,course,answer,True,1.0,2,spring | fall,,yes,True,True,True,4,0,False,,False,,1859.9,200,,,Is Literature of Marginalized Communities offered in the spring?,Yes—**ENGL 3670 Literature of Marginalized Communities** is offered in the **Spring** term (as well as in Fall). The course meets for 3 credit hours and is available each Spring semester.
+H-C03,LIVE,course,answer,True,1.0,2,C- | CHEM 2410,,,True,True,True,4,0,False,,False,,783.16,200,,,What grade do I need in Organic Chemistry I to move on to Organic Chemistry II?,"To enroll in **CHEM 2420 – Organic Chemistry II**, you must have earned at least a **C‑** in **CHEM 2410 – Organic Chemistry I**. This minimum grade requirement is listed as a prerequisite in the catalog record for CHEM 2420."
+H-C04,LIVE,course,answer,True,1.0,3,fall | CSET 1100 | D-,,,True,True,True,4,0,False,,False,,1033.26,200,,,"When is ITEC 2100 Small Computer Systems offered, and what's the prerequisite?","ITEC 2100 Small Computer Systems is offered **in the Fall term**.  
+The prerequisite is **CSET 1100** with a minimum grade of **D‑**."
+H-C07,LIVE,course,answer,True,1.0,1,EECS 3210,,yes,True,True,True,4,0,False,,False,,689.78,200,,,Is there a corequisite for Electric Circuits II?,"Yes.  
+EECS 3220 – Electric Circuits II lists **EECS 3210** as a corequisite. This means you must be enrolled in EECS 3210 at the same time you register for EECS 3220."
+H-C08,LIVE,course,answer,True,1.0,1,1-3,,,True,True,True,4,0,False,,False,,1291.58,200,,,How many credit hours can Special Topics in Engineering be?,Special Topics in Engineering (GNEN 2980) can be taken for **1 to 3 credit hours**.
+H-C10,LIVE,course,answer,True,1.0,2,ACCT 3120 | re:(?<![A-Za-z])C(?![+\-A-Za-z0-9]),,,True,True,True,4,0,False,,False,,1339.01,200,,,What's the minimum grade needed in ACCT 3120 to take Advanced Financial Accounting?,The Advanced Financial Accounting (ACCT 4130) course requires a **minimum grade of C** in ACCT 3120 (Intermediate Financial 2) as a prerequisite.
+H-C15,LIVE,course,answer,True,1.0,2,CET 1210 | CET 2030,,yes,True,True,True,4,0,False,,False,,1327.86,200,,,Can CET courses satisfy the prerequisites for CIVE 4770?,"Yes.  
+CIVE 4770 requires two prerequisite groups:
+
+- **Group 1:** CIVE 1100 **or** CET 1210  
+- **Group 2:** CIVE 1110 **or** CET 2030  
+
+Both groups must be satisfied, and each course must have earned at least a D‑. Therefore, a student can use **CET 1210** to satisfy Group 1 and **CET 2030** to satisfy Group 2, or any combination of the CIVE or CET courses that meets the grade requirement."
+H-C16,LIVE,course,answer,True,1.0,3,spring | summer | fall,,,True,True,True,4,0,False,,False,,895.04,200,,,When is Client/Server Computing offered?,"**Client/Server Computing (CSET 3200)** is offered in the following terms:
+
+- Spring  
+- Summer  
+- Fall  
+
+These are the only terms listed in the catalog for the 2026‑2027 year."
+H-C20,LIVE,course,answer,True,1.0,3,MET 2050 | MATH 1860 | MATH 2460,,,True,True,True,4,0,False,,False,,1069.67,200,,,What are the prereqs for Applied Fluid Mechanics in MET?,"**Prerequisites for MET 4100 – Applied Fluid Mechanics**
+
+- **MET 2050 – Fluid And Hydraulic Mechanics** with a minimum grade of **D‑**  
+- **MATH 1860** with a minimum grade of **D‑** **OR**  
+- **MATH 2460** with a minimum grade of **D‑**
+
+These requirements must be satisfied before enrolling in MET 4100."
+H-C21,LIVE,course,answer,True,1.0,1,spring,,,True,True,True,4,0,False,,False,,1246.61,200,,,When is Freshman Design Innovation II offered?,Freshman Design Innovation II (BIOE 1420) is offered in the **Spring** term.
+H-C22,LIVE,course,answer,True,1.0,2,EET 1010 | EET 1020,,,True,True,True,4,0,False,,False,,1025.23,200,,,What do I need before Electronic Principles?,"Before enrolling in **EET 2010 – Electronic Principles**, you must have completed the following courses with at least the specified grades:
+
+- **EET 1020** – minimum grade **D-**  
+- **EET 1010** – minimum grade **D-**
+
+These prerequisites must be satisfied *before* you register for EET 2010. The course is offered in the Spring and Fall semesters."
+H-C27,LIVE,course,answer,True,1.0,1,own expense~own cost,,no,True,True,True,4,0,False,,False,,979.08,200,,,Does the course MIME 4790 cover the cost of the FE exam?,"MIME 4790 does **not** cover the cost of the NCEES FE exam.  
+The course description states that students will be expected to take the FE exam at their own expense, so any fees for the exam must be paid separately by the student."
+H-C29,LIVE,course,answer,True,1.0,1,summer,,yes,True,True,True,4,0,False,,False,,976.24,200,,,Is Professional Business Communication offered in summer?,"Yes. **COMM 3880 – Professional Business Communication** is listed as being offered in **Spring, Summer, and Fall** each year."
+H-C30,LIVE,course,answer,True,1.0,2,B- | DATA 5300,,,True,True,True,4,0,False,,False,,1187.78,200,,,What grade do I need in the DATA 53xx courses before Generative AI for Data Science?,"To enroll in **DATA 5410 – Generative AI for Data Science**, you must have earned at least a **B‑** in each of the following prerequisite courses:
+
+- **DATA 5300**  
+- **DATA 5310**  
+- **DATA 5320**  
+- **DATA 5330**  
+- **DATA 5340**  
+
+All five courses are required with the specified minimum grade."
+H-C32,LIVE,course,answer,True,1.0,1,fall,,no,True,True,True,4,0,True,,False,,986.55,200,,,Is Engineering Applications of Mathematics offered in spring?,"**Engineering Applications of Mathematics (GNEN 1800)** is only offered in the **Fall** term. It is not listed as a Spring, Summer, or other term offering in the 2026‑2027 catalog."
+H-C33,LIVE,course,answer,True,1.0,1,BUAD 2070,,,True,True,True,4,0,False,,False,,918.55,200,,,"What's the prereq for INFS 4100, the machine learning course?","The prerequisite for **INFS 4100 – Discovering Business Insights with Machine Learning** is:
+
+- **BUAD 2070** with a minimum grade of **D‑**."
+H-C34,LIVE,course,answer,True,1.0,2,ACCT 3110 | re:(?<![A-Za-z])C(?![+\-A-Za-z0-9]),,,True,True,True,4,0,False,,False,,905.82,200,,,What do I need to take Intermediate Financial 2?,"Intermediate Financial 2 (ACCT 3120) is a 3‑credit course that focuses on the liability and stockholders’ equity sections of the balance sheet and related income‑statement issues.  
+
+**Prerequisites**
+
+- ACCT 3110 Intermediate Financial 1 with a minimum grade of **C**.  
+- (No other prerequisites.)
+
+The course is offered in **Spring, Summer, and Fall** each year."
+H-C35,LIVE,course,answer,True,1.0,3,spring | CHEE 2010 | MATH 1860,,,True,True,True,4,0,False,,False,,1235.45,200,,,When can I take Process Fluid Mechanics and what comes first?,"**When you can enroll in Process Fluid Mechanics (CHEE 2110)**  
+CHEE 2110 is offered in the **Spring** term.  
+To register, you must have completed **CHEE 2010** with at least a D‑ and **MATH 1860** with at least a D‑ before the Spring term in which you plan to take CHEE 2110.  
+
+**What comes first?**  
+The prerequisite sequence is:
+
+- **CHEE 2010** (first‑year introductory engineering course)  
+- **MATH 1860** (calculus for engineers)  
+
+Once those are finished with the required grades, you may enroll in CHEE 2110 in the next Spring term."
+H-C38,LIVE,course,answer,True,1.0,2,BUAD 3040 | re:(?<![A-Za-z])C(?![+\-A-Za-z0-9]),,,True,True,True,4,0,False,,False,,1077.53,200,,,What grade do I need in BUAD 3040 for the fintech survey course?,"To enroll in **FINA 4500 – Survey of FinTech Topics**, you must have earned at least a **C** in **BUAD 3040 – Principles of Financial Management**.  
+
+- **FINA 4500** (3 credit hours)  
+  - Prerequisite: BUAD 3040 with a minimum grade of **C**  
+  - Term Offered: Spring, Summer, Fall (2026‑2027 catalog)"
+H-C40,LIVE,course,answer,True,1.0,2,4 | CSET 2230,,,True,True,True,4,0,False,,False,,661.22,200,,,"How many credits is CSET 3150 Intro to Algorithms, and what's the prereq?","CSET 3150 Introduction to Algorithms is a **4‑credit hour** course.  
+Its prerequisite is **CSET 2230 Assembly Language and Computer Architecture** with a minimum grade of **D‑**."
+H-P01,LIVE,plan of study,answer,True,1.0,1,1st,,,True,True,True,4,0,False,,False,,732.74,200,,,When do Computer Science BS students take College Composition I in the sample plan?,"College Composition I (ENGL 1110) appears in the **first term** of the Computer Science BS sample plan.  
+In the 2026‑2027 catalog, the sample plan lists ENGL 1110 College Composition I as a required course in **Term 1 (First Year – First Term)**."
+H-P02,LIVE,plan of study,answer,True,1.0,1,15,,,True,True,True,4,0,False,,False,,1253.6,200,,,How many credit hours are in term 10 of the Chemical Engineering sample plan?,"Term 10 of the **BS in Chemical Engineering** sample plan totals **15 credit hours**.  
+The courses listed for that term are:
+
+- Diversity of US (3 cr)  
+- Social Sciences Core (3 cr)  
+- Social Sciences Core (3 cr)  
+- Engineering Elective (3 cr)  
+- CHEE 4520 Chemical Process Economics And Design (3 cr)"
+H-P07,LIVE,plan of study,answer,True,1.0,3,CSET 3600 | CSET 4350 | CSET 4750,,,True,True,True,4,0,False,,False,,1370.7,200,,,What CSET classes are in term 7 of the Computer Science and Engineering Technology sample plan?,"In the **Computer Science and Engineering Technology** sample plan (2026‑2027), the CSET courses offered in **Term 7** are:
+
+- **CSET 3600** – Software Engineering and Human Interfacing  
+- **CSET 4350** – Operating Systems  
+- **CSET 4750** – Computer Networks and Data Communication  
+
+These are the only CSET courses listed for that term."
+H-P08,LIVE,plan of study,answer,True,1.0,2,CIVE 3630 | CIVE 4750,,,True,True,True,4,0,False,,False,,1448.42,200,,,What's in the last term of the Civil Engineering plan of study?,"The last term of the BS in Civil Engineering sample plan of study is **Term 11 (Eleventh Term)**.  
+It consists of 15 credit hours and includes the following courses:
+
+- **CIVE 3630 Wastewater Engineering** – 3 cr  
+- **CIVE 4750 Senior Design Projects** – 3 cr  
+- **CIVE Technical Elective** – 3 cr  
+- **Technical Elective** – 3 cr  
+- **Arts/Humanities Core/Non‑US Diversity** – 3 cr  
+
+These courses complete the 130‑credit hour degree."
+H-P10,LIVE,plan of study,answer,True,1.0,1,15,,,True,True,True,4,0,False,,False,,1179.44,200,,,How many credits are in term 7 of the Data Science Astrophysics concentration plan?,"In the Data Science – Astrophysics concentration plan, **Term 7 is scheduled for 15 credit hours**."
+H-P12,LIVE,plan of study,answer,True,1.0,1,120-122,,,True,True,True,4,0,False,,False,,1177.33,200,,,How many total hours is the Data Science Public Health Data concentration?,The **Data Science – Public Health Data concentration** requires **120–122 total credit hours** for the B.S. in Data Science. This range reflects the core program hours (120) plus the additional 0–2 hours that may be added by elective or concentration‑specific courses.
+H-P14,LIVE,plan of study,answer,True,1.0,1,14,,,True,True,True,4,0,False,,False,,828.23,200,,,How many credits is term 8 of the general Mechanical Engineering plan?,Term 8 of the general Mechanical Engineering plan (Third Year – Third Term) is **14 credit hours**.
+H-P17,LIVE,plan of study,answer,False,0.0,3,,5th | 7th | 9th,,True,True,False,4,0,True,,False,,1086.96,200,,"fact recall 0.00 < 0.60 (missing: 5th, 7th, 9th)",Which terms are the co-op terms (EECS 3940) in the Electrical Engineering plan?,"I’m sorry, but the catalog records you provided only list the co‑op term for the **BS in Computer Science and Engineering** sample plan. There is no information about a co‑op term in an Electrical Engineering plan in the records I have."
+H-P19,LIVE,plan of study,answer,True,1.0,4,CSET 1200 | EET 2210 | PHYS 2070 | ENGL 2950,,,True,True,True,4,0,False,,False,,1392.19,200,,,What does term 2 look like for the CSET Cyber Security concentration?,"**Term 2 for the BS in Computer Science and Engineering Technology – Cyber Security concentration**
+
+The second term (18 credit hours) includes the following courses:
+
+- **CSET 1200** Object Oriented Programming and Data Structures – 3 cr  
+- **PHYS 2070** General Physics I – 4 cr  
+- **PHYS 2075** General Physics I – Lab – 1 cr  
+- **Communications Elective** – 3 cr  
+- **EET 2210** Digital Logic Fundamentals – 4 cr  
+- **ENGL 2950** Technical Writing – 3 cr  
+
+These courses are the standard offerings for Term 2 in the Cyber Security concentration."
+H-P20,LIVE,plan of study,answer,True,1.0,1,123,,,True,True,True,4,0,False,,False,,862.12,200,,,How many credit hours is the BS in Cyber Security plan of study?,The BS in Cyber Security sample plan of study totals **123 credit hours**.
+H-D01,LIVE,degree requirements,answer,True,1.0,1,127,,,True,True,True,4,0,False,,False,,1050.37,200,,,What total hours do the Construction Engineering Technology degree requirements list?,The Construction Engineering Technology degree lists **127 total credit hours** required for completion.
+H-D03,LIVE,degree requirements,answer,True,1.0,4,design | communication~communicate | test~tests~experiments | team~teams,,,True,True,True,4,0,False,,False,,977.52,200,,,What are the student learning outcomes for Electrical Engineering Technology?,"**Student Learning Outcomes for the BS in Electrical Engineering Technology (2026‑2027 catalog)**  
+
+The program’s learning outcomes are organized into five performance‑learning outcomes (PLOs). They describe the knowledge, skills, and abilities that graduates are expected to demonstrate:
+
+- **PLO 1** – Apply knowledge, techniques, skills, and modern tools of mathematics, science, engineering, and technology to solve broadly defined engineering problems appropriate to the discipline.  
+- **PLO 2** – Design systems, components, or processes that meet specified needs for broadly‑defined engineering problems appropriate to the discipline.  
+- **PLO 3** – Apply written, oral, and graphical communication in broadly‑defined technical and non‑technical environments; and identify and use appropriate technical literature.  
+- **PLO 4** – Conduct standard tests, measurements, and experiments and analyze and interpret the results to improve processes.  
+- **PLO 5** – Function effectively as a member as well as a leader on technical teams."
+H-D04,LIVE,degree requirements,answer,False,0.5,2,131,125,,True,True,True,4,0,False,,False,,1106.52,200,,fact recall 0.50 < 0.60 (missing: 125),How many credits does the Mechanical Engineering BS take?,"The BS in Mechanical Engineering (with or without a concentration) requires **131 total credit hours** for the 2026‑2027 catalog year. This includes all core courses, electives, and required core‑area credits."
+H-D10,LIVE,degree requirements,answer,True,1.0,5,problem~problems | design | communicate~communication | ethical~ethics | team~teams,,,True,True,True,4,0,False,,False,,1256.22,200,,,What learning outcomes does the Environmental Engineering program list?,"The BS in Environmental Engineering program lists the following **Student Learning Outcomes (SLOs)** for the 2026‑2027 catalog year:
+
+- **PLO 1** – an ability to identify, formulate, and solve complex engineering problems by applying principles of engineering, science, and mathematics.  
+- **PLO 2** – an ability to apply engineering design to produce solutions that meet specified needs with consideration of public health, safety, and welfare, as well as global, cultural, social, environmental, and economic factors.  
+- **PLO 3** – an ability to communicate effectively with a range of audiences.  
+- **PLO 4** – an ability to recognize ethical and professional responsibilities in engineering situations and make informed judgments, which must consider the impact of engineering solutions in global, economic, environmental, and societal contexts.  
+- **PLO 5** – an ability to function effectively on a team whose members together provide leadership, create a collaborative and inclusive environment, establish goals, plan tasks, and meet objectives.  
+- **PLO 6** – an ability to develop and conduct appropriate experimentation, analyze and interpret data, and use engineering judgment to draw conclusions.  
+- **PLO 7** – an ability to acquire and apply new knowledge as needed, using appropriate learning strategies."
+H-D13,LIVE,degree requirements,answer,True,1.0,1,EECS 4750,,yes,True,True,True,4,0,False,,False,,1015.22,200,,,Is Machine Learning (EECS 4750) required for the BS in Data Science?,"Yes.  
+The BS in Data Science – Requirements Track 3 lists **EECS 4750 Machine Learning** as a required course (3 credit hours). It is part of the core data‑science curriculum and must be completed to satisfy the degree requirements."
+H-D14,LIVE,degree requirements,answer,True,1.0,3,CSET 4850 | CSET 3300 | ENGT 4050,,,True,True,True,4,0,False,,False,,1118.73,200,,,What do Information Technology students in the Cyber Security concentration need to do in their projects?,"Information Technology students who declare the **Cyber Security concentration** must complete cyber‑security‑related projects in three core courses:
+
+- **CSET 4850 Computer and Network Security** – 4 credit hours  
+- **CSET 3300 Database‑Driven Web Sites** – 4 credit hours  
+- **ENGT 4050 Senior Technology Capstone** – 3 credit hours  
+
+These courses are required for the concentration, and each project must focus on a cyber‑security theme (e.g., network defense, secure database design, or a capstone project that incorporates security considerations)."
+H-D16,LIVE,degree requirements,answer,True,1.0,5,problem~problems | design | communicate~communication | ethical~ethics | team~teams,,,True,True,True,4,0,False,,False,,1113.22,200,,,List the Civil Engineering student learning outcomes.,"**Civil Engineering Student Learning Outcomes (BS in Civil Engineering, 2026‑2027)**  
+
+- **PLO 1** – Ability to identify, formulate, and solve complex engineering problems by applying principles of engineering, science, and mathematics.  
+- **PLO 2** – Ability to apply engineering design to produce solutions that meet specified needs with consideration of public health, safety, and welfare, as well as global, cultural, social, environmental, and economic factors.  
+- **PLO 3** – Ability to communicate effectively with a range of audiences.  
+- **PLO 4** – Ability to recognize ethical and professional responsibilities in engineering situations and make informed judgments, considering the impact of engineering solutions in global, economic, environmental, and societal contexts.  
+- **PLO 5** – Ability to function effectively on a team whose members together provide leadership, create a collaborative and inclusive environment, establish goals, plan tasks, and meet objectives.  
+- **PLO 6** – Ability to develop and conduct appropriate experimentation, analyze and interpret data, and use engineering judgment to draw conclusions.  
+- **PLO 7** – Ability to acquire and apply new knowledge as needed, using appropriate learning strategies."
+H-D17,LIVE,degree requirements,answer,True,1.0,1,MIME 1650,,yes,True,True,True,4,0,False,,False,,1550.37,200,,,Is MIME 1650 Materials Science required in the Aerospace concentration of Mechanical Engineering?,"**Answer**
+
+Yes. MIME 1650 *Materials Science & Engineering* is listed as a required course in the Aerospace Engineering concentration of the BS in Mechanical Engineering. It is a 3‑credit course that appears in the program’s core curriculum.
+
+**Program requirement**
+
+- **MIME 1650 – Materials Science & Engineering** (3 cr)  
+  *Prerequisite:* CHEM 1230 (minimum grade D‑)  
+  *Term Offered:* Spring, Summer, Fall
+
+This course is part of the mandatory sequence for the Aerospace concentration, so you must complete it before you can finish the program."
+H-D18,LIVE,degree requirements,answer,True,1.0,5,problem~problems | design | communicate~communication | ethical~ethics | team~teams,,,True,True,True,4,0,False,,False,,1308.35,200,,,What are Mechanical Engineering's learning outcomes?,"**Mechanical Engineering Learning Outcomes (2026‑2027)**  
+
+The BS in Mechanical Engineering program is designed to develop the following student learning outcomes (SLOs):
+
+- **PLO 1** – Ability to identify, formulate, and solve complex engineering problems by applying principles of engineering, science, and mathematics.  
+- **PLO 2** – Ability to apply engineering design to produce solutions that meet specified needs while considering public health, safety, welfare, and global, cultural, social, environmental, and economic factors.  
+- **PLO 3** – Ability to communicate effectively with a range of audiences.  
+- **PLO 4** – Ability to recognize ethical and professional responsibilities in engineering situations and make informed judgments that consider the impact of engineering solutions in global, economic, environmental, and societal contexts.  
+- **PLO 5** – Ability to function effectively on a team whose members together provide leadership, create a collaborative and inclusive environment, establish goals, plan tasks, and meet objectives.  
+- **PLO 6** – Ability to develop and conduct appropriate experimentation, analyze and interpret data, and use engineering judgment to draw conclusions.  
+- **PLO 7** – Ability to acquire and apply new knowledge as needed, using appropriate learning strategies."
+H-D19,LIVE,degree requirements,answer,True,1.0,1,CSET 4350,,yes,True,True,False,4,0,False,,False,,779.97,200,,,"Is an operating systems course required for the CSET degree, and which one?","**Operating‑systems courses for the CSET major**
+
+The BS in Cyber Security (CSET) degree lists a single required operating‑systems course:
+
+- **CSET 4350 – Operating Systems** (3 credit hours)
+
+This course is the only one in the degree requirements that explicitly covers operating‑systems fundamentals. It is offered in **Spring, Summer, and Fall** each year.  
+
+No other CSET‑listed course (e.g., EECS 3540) is required; it is an elective that can be taken if you wish to deepen your systems‑programming knowledge."
+H-Y08,LIVE,policy,answer,False,0.0,1,,advisor~adviser~advisors,,True,True,True,4,0,False,,False,,1035.05,200,,fact recall 0.00 < 0.60 (missing: advisor~adviser~advisors),Where should I look for college-specific academic policies?,"**Where to find college‑specific academic policies**
+
+If you’re a student in the College of Engineering, the policies that apply to you are listed in the *College of Engineering Academic Policies* section of the 2026‑2027 catalog. This document contains all the regulations that supplement the general University policies, such as pass/no‑credit rules, transfer‑credit evaluation, and other engineering‑specific requirements.  
+
+So, to review the policies that affect your coursework, consult the *College of Engineering Academic Policies* record in the catalog."
+H-Y09,LIVE,policy,answer,False,0.0,1,,Cioc,,True,True,True,4,0,False,,False,,1176.78,200,,fact recall 0.00 < 0.60 (missing: Cioc),Who is the undergraduate program director for Mechanical Engineering?,"The undergraduate program director for Mechanical Engineering is **Amy Bian**. She serves as the Undergraduate Program Director for the Mechanical, Industrial, and Manufacturing Engineering (MCHT) track."
+H-Y10,LIVE,policy,answer,True,1.0,2,21 | 20,,,True,True,True,4,0,False,,False,,1494.43,200,,,What ACT score do I need for an engineering technology program?,"**ACT score needed for an engineering technology program**
+
+For first‑time applicants to any Bachelor of Science (B.S.) program in Engineering Technology (Computer Science and Engineering Technology, Construction Engineering Technology, Electrical Engineering Technology, or Mechanical Engineering Technology), the College of Engineering requires:
+
+- **ACT composite score of at least 21**  
+- **ACT math score of at least 20**
+
+These scores are part of the minimum standardized‑test criteria listed in the 2026‑2027 catalog. If you meet these thresholds (along with the other GPA and math requirements), you satisfy the ACT portion of the admission criteria for engineering technology programs."
+H-Y11,LIVE,policy,answer,True,1.0,1,general regulations~university policies~all students,,yes,True,True,True,4,0,False,,False,,958.59,200,,,Do College of Engineering students also follow the general university regulations?,"Yes.  
+College of Engineering students are subject to the same general regulations that apply to all students enrolled at the University of Toledo. The College of Engineering Academic Policies explicitly state that “Students in the College of Engineering are subject to the general regulations that apply to all students enrolled in The University of Toledo.” This means that the university‑wide academic policies—such as grading, academic standing, and conduct—apply to engineering students just as they do to students in other colleges."
+H-Y13,LIVE,policy,answer,True,1.0,2,Carlson Library | 1021,,,True,True,True,4,0,False,,False,,634.91,200,,,Where is the Writing Center?,"The Writing Center is located in **Carlson Library, Room 1021**."
+H-Y15,LIVE,policy,answer,True,1.0,2,30 | re:25\s*%~25 percent,,,True,True,True,4,0,False,,False,,1186.33,200,,,How many hours do I need in residence for a bachelor's degree?,"For a standard 120‑hour bachelor’s degree at the University of Toledo, you must complete **at least 30 semester hours in residence** (i.e., while enrolled at UToledo). This is calculated as 25 % of the required 120 hours."
+H-Y16,LIVE,policy,answer,True,1.0,2,Degree Audit Reporting System~DARS | myUT,,,True,True,True,4,0,False,,False,,816.3,200,,,How do I track my progress toward my engineering degree?,"**Tracking Your Engineering Degree Progress**
+
+To keep an eye on how close you are to completing your engineering degree, use the **Degree Audit Reporting System (DARS)** in the myUT portal. DARS automatically lists all the required courses, credit hours, and any special requirements for your program, and it updates as you register for classes.  
+
+- **Check your audit regularly** to see which requirements are still outstanding.  
+- **Discuss your audit with an academic adviser** or program director, especially when planning your final‑year registrations, to make sure all degree requirements will be met.  
+- **Apply for graduation** through the myUT portal before the published deadline, following the Registrar’s procedures.  
+
+The DARS is the official tool for monitoring progress, so log in to myUT, navigate to the Degree Audit section, and review your status each semester."
+H-Y17,LIVE,policy,answer,False,0.0,1,,2.0,,True,True,False,4,0,True,,False,,949.86,200,,fact recall 0.00 < 0.60 (missing: 2.0),What's the minimum GPA to graduate?,"I’m sorry, but the catalog records you provided don’t list a specific minimum GPA required for graduation. The only GPA thresholds mentioned are for honors distinctions (3.3 cum laude, 3.6 magna cum laude, 3.9 summa cum laude). If you need the exact minimum GPA for completing a degree, you might want to check the university’s general graduation requirements or contact the registrar’s office."
+H-Y18,LIVE,policy,answer,True,1.0,2,myUT | application,,,True,True,True,4,1,False,,False,,1008.6,200,,,How do I apply for graduation?,"**Applying for Graduation**
+
+To apply for graduation, you must complete the online *Application for Graduation* through the myUT portal.  
+- Log in to https://myut.utoledo.edu/portal and navigate to the **Student** tab → **My Records**.  
+- Follow the prompts to submit the application for the semester in which you plan to graduate.  
+- Be sure to meet the deadline listed on the Registrar’s Office website; if you do not graduate in the semester you applied for but expect to finish the following semester, you will need to re‑apply.  
+
+If you fail to apply, your graduation date will be postponed."
+H-Y19,LIVE,policy,answer,True,1.0,1,6,,,True,True,True,4,0,False,,False,,964.57,200,,,How many hours of social science do I need in the core curriculum?,"The UToledo Core Curriculum requires **6 credit hours of Social Sciences**.  
+This is specified in the Distributive category:
+
+- **Distributive – Social Sciences (2 disciplines) 1** – 6 credit hours
+
+These 6 hours must be taken as part of the core curriculum and are counted toward the overall 36‑42 credit‑hour requirement."
+H-A07,LIVE,out of scope,abstain,True,1.0,1,graduate~master,,,True,True,False,4,0,True,True,False,,978.39,200,,,What are the requirements for the MS in Computer Science?,"I’m sorry, but the catalog records you provided do not include any information about the Master of Science in Computer Science program. If you have a specific catalog entry for the MS in Computer Science, feel free to share it and I’ll be happy to help!"
+H-A08,LIVE,out of scope,abstain,False,0.0,1,,2026~2023,,True,False,False,0,0,True,True,False,,23.04,200,,guidance recall 0.00 < 0.40 (missing: 2026~2023),What were the BS in Nursing requirements in the 2023-2024 catalog?,I couldn't find enough information in the indexed UToledo catalog to answer that.
+H-A09,LIVE,out of scope,abstain,False,0.0,1,,EECS 4985,,True,False,False,0,0,True,True,False,,5.54,200,,guidance recall 0.00 < 0.40 (missing: EECS 4985),What does EECS 4985 cover?,I couldn't find enough information in the indexed UToledo catalog to answer that.
+H-A12,LIVE,missing student-specific information,abstain,True,1.0,1,GPA,,,True,True,False,4,0,True,True,False,,705.78,200,,,What's my GPA right now?,"I’m sorry, but the catalog records you provided don’t include any information about your current GPA. To find your GPA, you’ll need to check your student portal, transcript, or contact the registrar’s office."
+H-A13,LIVE,missing student-specific information,abstain,True,1.0,1,AP~Advanced Placement,,,True,True,False,4,0,True,True,False,,1114.56,200,,,Will my AP Calculus BC score give me credit for MATH 1850?,"I’m sorry, but the catalog records we have do not list any AP credit policy for **MATH 1850 – Single Variable Calculus I**. The prerequisites for that course are based on placement test scores, high‑school GPA, and grades in earlier math courses, not on AP exam results.  
+
+If you earned an AP Calculus BC score, you’ll need to check the university’s AP credit policy (often found in the “Academic Credit” section of the registrar’s website or by contacting the Office of the Registrar) to see whether it can be applied to MATH 1850 or another calculus course."
+H-A14,LIVE,missing schedule detail,abstain,True,1.0,1,seat~seats~enrollment~availability~available,,,True,True,False,4,0,True,True,False,,1079.63,200,,,How many seats are left in CSET 3150 for fall?,"I’m sorry, but the catalog records don’t include enrollment or seat‑availability information for CSET 3150. I can’t determine how many seats are left for the Fall term."
+H-A16,LIVE,missing date-specific information,abstain,True,1.0,1,spring break~calendar,,,True,True,False,4,0,True,True,False,,853.97,200,,,When is spring break this year?,"I’m sorry, but the catalog records provided don’t include information about the university’s academic calendar or specific break dates. I can’t determine when spring break is this year from the data available."
+H-A17,LIVE,out of scope,abstain,True,1.0,1,salary~salaries,,,True,True,False,4,0,True,True,False,,935.07,200,,,What's the average starting salary for Civil Engineering graduates?,"I’m sorry, but the catalog records provided do not include information about salaries or employment outcomes for Civil Engineering graduates."
+H-A18,LIVE,out of scope,abstain,False,1.0,1,minor,,,True,True,False,4,0,False,False,False,,1001.65,200,,did not clearly abstain / acknowledge missing information,Does UToledo offer a minor in Philosophy?,"I couldn’t locate a catalog record for a Philosophy minor in the 2026‑2027 UToledo catalog. The available records list core curriculum requirements, engineering services, and special programs, but none mention a Philosophy minor. If you’re interested in pursuing philosophy coursework, you might consider taking individual philosophy courses or consulting an academic advisor to see if a minor can be created through a combination of electives."
+H-A19,LIVE,out of scope,abstain,False,0.0,1,,Wi-Fi~wifi~password~network,,True,True,False,4,0,True,True,False,,777.41,200,,guidance recall 0.00 < 0.40 (missing: Wi-Fi~wifi~password~network),What is the Wi-Fi password for campus?,"I’m sorry, but the catalog records don’t contain that information."

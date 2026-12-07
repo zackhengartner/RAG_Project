@@ -248,6 +248,10 @@ def normalize_text(text: str) -> str:
     text = text.replace("\u2019", "'").replace("\u2018", "'")
     text = text.replace("\u201c", '"').replace("\u201d", '"')
     text = text.replace("\u2013", "-").replace("\u2014", "-")
+    text = re.sub("[\u2010\u2011\u2012]", "-", text)  # hyphen variants, including the non-breaking hyphen
+    text = text.replace("\u00a0", " ").replace("\u202f", " ")
+    text = re.sub(r"\badviser", "advisor", text, flags=re.I)  # both spellings are standard
+    text = re.sub(r"\*\*|__|`", "", text)  # drop Markdown bold/code marks: "academic **alert**" -> "academic alert"
     return re.sub(r"\s+", " ", text).strip()
 
 
@@ -334,11 +338,46 @@ def extract_required_facts(expected_answer: str, expected_behavior: str) -> list
     return facts
 
 
-def fact_matches_answer(fact: dict[str, str], answer_norm: str) -> bool:
+def classify_fact(text: str) -> dict[str, Any]:
+    """Turn one key_facts alternative into a structured fact."""
+    text = text.strip()
+    if text.startswith("re:"):
+        return {"kind": "regex", "label": text, "canonical": text[3:]}
+    code = COURSE_CODE_RE.fullmatch(text)
+    if code:
+        canonical = f"{code.group(1).upper()} {code.group(2)}"
+        return {"kind": "course_code", "label": canonical, "canonical": canonical}
+    if GRADE_RE.fullmatch(text):
+        return {"kind": "grade", "label": text.upper(), "canonical": text.upper()}
+    if re.fullmatch(r"\d+-\d+", text):
+        return {"kind": "range", "label": text, "canonical": text}
+    if ORDINAL_RE.fullmatch(text):
+        return {"kind": "ordinal", "label": text.lower(), "canonical": text.lower()}
+    if text.isdigit():
+        return {"kind": "number", "label": text, "canonical": text}
+    return {"kind": "phrase", "label": text, "canonical": text.lower()}
+
+
+def parse_key_facts(spec: str) -> list[dict[str, Any]]:
+    """Parse the key_facts column: facts split by "|", alternatives within a fact by "~"."""
+    facts = []
+    for part in spec.split("|"):
+        alternatives = [classify_fact(alt) for alt in part.split("~") if alt.strip()]
+        if alternatives:
+            facts.append({"kind": "any", "label": part.strip(), "alternatives": alternatives})
+    return facts
+
+
+def fact_matches_answer(fact: dict[str, Any], answer_norm: str) -> bool:
     """Return True if a structured fact appears in the normalized model answer."""
     kind = fact["kind"]
+    if kind == "any":
+        return any(fact_matches_answer(alt, answer_norm) for alt in fact["alternatives"])
     canon = fact["canonical"]
     lower = answer_norm.lower()
+
+    if kind == "regex":
+        return bool(re.search(canon, answer_norm))
 
     if kind == "course_code":
         dept, num = canon.split(" ", 1)
@@ -374,7 +413,8 @@ def fact_matches_answer(fact: dict[str, str], answer_norm: str) -> bool:
     if canon == "add, drop, withdraw":
         return bool(re.search(r"add[,\s/]+drop[,\s/]+withdraw|withdraw(?:al)?\s+deadline", lower))
     base = canon[:-1] if len(canon) > 4 and canon.endswith("s") and not canon.endswith("ss") else canon
-    return bool(re.search(rf"\b{re.escape(base)}s?\b", lower))
+    pattern = r"[\s-]+".join(re.escape(word) for word in base.split())  # "transfer credit" also matches "transfer-credit"
+    return bool(re.search(rf"(?<![\w]){pattern}s?(?![\w])", lower))
 
 
 def extract_expected_polarity(expected_answer: str) -> str | None:
@@ -733,7 +773,11 @@ def evaluate_row(
     answer_norm = normalize_text(answer_raw)
     error = resp.get("error")
 
-    required_facts = extract_required_facts(row["expected_answer"], expected_behavior)
+    key_facts = (row.get("key_facts") or "").strip()
+    if key_facts:
+        required_facts = parse_key_facts(key_facts)
+    else:
+        required_facts = extract_required_facts(row["expected_answer"], expected_behavior)
     matched_facts: list[str] = []
     missing_facts: list[str] = []
 
@@ -780,7 +824,7 @@ def evaluate_row(
                 failure_reasons.append(
                     f"guidance recall {fact_recall:.2f} < 0.40 (missing: {', '.join(missing_facts[:5])})"
                 )
-            if not citation_present:
+            if not citation_present and (row.get("reference_urls") or "").strip():
                 failure_reasons.append("no official source or citation returned")
         else:
             if false_abstention:
@@ -811,6 +855,7 @@ def evaluate_row(
         "status_code": resp.get("status_code"),
         "latency_ms": resp.get("latency_ms"),
         "error": error,
+        "attempts": resp.get("attempts", 1),
         "passed": passed,
         "fact_recall": fact_recall,
         "required_facts_count": len(required_facts),
@@ -848,6 +893,17 @@ def percentile(values: list[float], pct: float) -> float | None:
     return round(ordered[lo] + frac * (ordered[hi] - ordered[lo]), 2)
 
 
+def wilson_interval(successes: int, n: int, z: float = 1.96) -> tuple[float, float] | None:
+    """95% Wilson score interval for a pass rate."""
+    if n == 0:
+        return None
+    phat = successes / n
+    denom = 1 + z * z / n
+    center = (phat + z * z / (2 * n)) / denom
+    half = z * math.sqrt(phat * (1 - phat) / n + z * z / (4 * n * n)) / denom
+    return round(max(0.0, center - half), 4), round(min(1.0, center + half), 4)
+
+
 def aggregate_group(items: list[dict[str, Any]]) -> dict[str, Any]:
     """Compute aggregate metrics for a slice of evaluated rows."""
     n = len(items)
@@ -878,6 +934,7 @@ def aggregate_group(items: list[dict[str, Any]]) -> dict[str, Any]:
         "failed": n - passed,
         "errors": errors,
         "pass_rate": round(passed / n, 4) if n else 0.0,
+        "pass_rate_ci95": wilson_interval(passed, n),
         "mean_fact_recall": round(statistics.mean(recalls), 4) if recalls else 0.0,
         "citation_rate": round(citations / n, 4) if n else 0.0,
         "reference_match_rate": round(ref_matches / n, 4) if n else 0.0,
@@ -932,6 +989,9 @@ def render_markdown_report(report: dict[str, Any]) -> str:
     lines.append(
         f"| Overall Pass Rate | **{overall['passed']}/{overall['count']} ({fmt_pct(overall['pass_rate'])})** |"
     )
+    ci = overall.get("pass_rate_ci95")
+    if ci:
+        lines.append(f"| Pass Rate 95% CI (Wilson) | {fmt_pct(ci[0])} - {fmt_pct(ci[1])} |")
     lines.append(f"| Mean Key-Fact Recall | {fmt_pct(overall['mean_fact_recall'])} |")
     lines.append(f"| Citation Presence Rate | {fmt_pct(overall['citation_rate'])} |")
     lines.append(f"| Official Reference Match Rate | {fmt_pct(overall['reference_match_rate'])} |")
@@ -1057,6 +1117,12 @@ def parse_args(argv: list[str] | None = None) -> argparse.Namespace:
         help=f"Path to evaluation CSV (default: {DEFAULT_CSV_PATH.name})",
     )
     parser.add_argument(
+        "--split",
+        choices=("validation", "test"),
+        default=None,
+        help="Only evaluate rows whose split column matches (heldout_questions.csv).",
+    )
+    parser.add_argument(
         "--endpoint",
         type=str,
         default=os.environ.get("ROCKETBOT_API_URL", "").strip() or DEFAULT_ENDPOINT,
@@ -1107,6 +1173,18 @@ def parse_args(argv: list[str] | None = None) -> argparse.Namespace:
         help="Optional delay in seconds between live requests (default: 0).",
     )
     parser.add_argument(
+        "--retries",
+        type=int,
+        default=0,
+        help="Retry a question this many times after a 429/5xx or connection error (default: 0).",
+    )
+    parser.add_argument(
+        "--retry-wait",
+        type=float,
+        default=30.0,
+        help="Seconds to wait before a retry (default: 30).",
+    )
+    parser.add_argument(
         "--limit",
         type=int,
         default=None,
@@ -1123,6 +1201,12 @@ def parse_args(argv: list[str] | None = None) -> argparse.Namespace:
         type=Path,
         default=DEFAULT_OUT_DIR,
         help=f"Directory for eval_results.json, eval_results.csv, and eval_summary.md (default: {DEFAULT_OUT_DIR}).",
+    )
+    parser.add_argument(
+        "--rescore",
+        type=Path,
+        default=None,
+        help="Re-grade the answers saved in an earlier eval_results.json with the current scorer (no API calls).",
     )
     parser.add_argument(
         "--dry-run",
@@ -1161,6 +1245,12 @@ def main(argv: list[str] | None = None) -> int:
     with args.csv.open("r", newline="", encoding="utf-8-sig") as f:
         rows = list(csv.DictReader(f))
 
+    if args.split:
+        rows = [row for row in rows if row.get("split") == args.split]
+        if not rows:
+            print(f"Error: no rows with split={args.split} in {args.csv}", file=sys.stderr)
+            return 2
+
     if args.limit is not None:
         if args.limit < 1:
             print("Error: --limit must be >= 1", file=sys.stderr)
@@ -1178,23 +1268,42 @@ def main(argv: list[str] | None = None) -> int:
     else:
         print(f"Running RocketBot live evaluation against: {args.endpoint}")
 
+    saved: dict[str, dict[str, Any]] = {}
+    if args.rescore:
+        previous = json.loads(args.rescore.read_text(encoding="utf-8"))
+        saved = {r["id"]: r for r in previous["results"]}
+        rows = [row for row in rows if row["id"] in saved]
+        run_mode = f"RESCORE of {previous['meta']['timestamp_utc']}"
+
     results: list[dict[str, Any]] = []
     for idx, row in enumerate(rows):
-        if args.dry_run:
+        if args.rescore:
+            old = saved[row["id"]]
+            resp = {
+                "answer": old["model_answer"], "raw_sources": old["returned_sources"], "error": old["error"],
+                "status_code": old["status_code"], "latency_ms": old["latency_ms"], "attempts": old.get("attempts", 1),
+            }
+        elif args.dry_run:
             resp = generate_dry_run_response(row, idx)
         else:
-            resp = call_live_endpoint(
-                endpoint=args.endpoint,
-                question=row["question"],
-                question_field=args.question_field,
-                answer_field=answer_field,
-                sources_field=sources_field,
-                headers=headers,
-                timeout=args.timeout,
-                method=args.method,
-                answer_field_explicit=answer_field_explicit,
-                sources_field_explicit=sources_field_explicit,
-            )
+            for attempt in range(1, args.retries + 2):
+                resp = call_live_endpoint(
+                    endpoint=args.endpoint,
+                    question=row["question"],
+                    question_field=args.question_field,
+                    answer_field=answer_field,
+                    sources_field=sources_field,
+                    headers=headers,
+                    timeout=args.timeout,
+                    method=args.method,
+                    answer_field_explicit=answer_field_explicit,
+                    sources_field_explicit=sources_field_explicit,
+                )
+                resp["attempts"] = attempt
+                retryable = resp.get("error") and resp.get("status_code") in (None, 429, 500, 502, 503, 504)
+                if not retryable or attempt > args.retries:
+                    break
+                time.sleep(args.retry_wait)  # server or rate-limit error: wait, then ask the same question again
             if args.delay > 0 and idx + 1 < len(rows):
                 time.sleep(args.delay)
 
@@ -1236,8 +1345,10 @@ def main(argv: list[str] | None = None) -> int:
                 else None
             ),
             "endpoint": endpoint_label,
+            "rescored_from": str(args.rescore) if args.rescore else None,
             "method": args.method.upper(),
             "csv_path": str(args.csv),
+            "split": args.split,
             "questions_evaluated": len(results),
             "min_fact_recall": args.min_fact_recall,
             "fields": {
@@ -1266,7 +1377,8 @@ def main(argv: list[str] | None = None) -> int:
     print("-" * 72)
     print(
         f"Mode: {run_mode} | Passed: {overall_summary['passed']}/{overall_summary['count']} "
-        f"({fmt_pct(overall_summary['pass_rate'])}) | "
+        f"({fmt_pct(overall_summary['pass_rate'])}, 95% CI "
+        f"{fmt_pct((overall_summary['pass_rate_ci95'] or (0, 0))[0])}-{fmt_pct((overall_summary['pass_rate_ci95'] or (0, 0))[1])}) | "
         f"Mean Fact Recall: {fmt_pct(overall_summary['mean_fact_recall'])} | "
         f"Citations: {fmt_pct(overall_summary['citation_rate'])} | "
         f"Abstention Acc: {fmt_pct(overall_summary['abstention_accuracy'])}"

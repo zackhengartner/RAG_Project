@@ -1,0 +1,273 @@
+id,run_mode,category,expected_behavior,passed,fact_recall,required_facts_count,matched_facts,missing_facts,polarity_expected,polarity_ok,citation_present,reference_match,structured_sources_count,inline_urls_count,abstention_detected,abstention_accurate,false_abstention,hallucination_flags,latency_ms,status_code,error,failure_reasons,question,model_answer
+H-C02,RESCORE of 2026-12-07T16:56:16Z,course,answer,True,1.0,3,CIVE 1160 | MIME 1650 | D-,,,True,True,True,4,0,False,,False,,1833.82,200,,,What do I need to take before MIME 4310?,"**Prerequisites for MIME 4310 – Mechanics Of Composite Materials**
+
+To enroll in **MIME 4310** you must have completed **both** of the following courses with at least a D‑ grade:
+
+- **CIVE 1160** – (minimum grade D‑)  
+- **MIME 1650** – (minimum grade D‑)
+
+Both courses must be finished **before** you register for MIME 4310; they cannot be taken concurrently. Once you have those two courses in your transcript, you’ll be eligible to take the 3‑credit, spring‑offered Mechanics of Composite Materials class."
+H-C05,RESCORE of 2026-12-07T16:56:16Z,course,answer,True,1.0,3,3 | COMM 2130 | C-,,,True,True,True,4,0,False,,False,,1181.37,200,,,How many credits is Feature Writing and what do I need first?,"**Feature Writing (COMM 3150)** is a **3‑credit hour** course.  
+
+**Prerequisite:** You must have completed **COMM 2130** and earned at least a **C‑** grade before enrolling. The course is offered in both the **Spring** and **Fall** terms."
+H-C06,RESCORE of 2026-12-07T16:56:16Z,course,answer,True,1.0,4,spring | summer | fall | 3,,,True,True,True,4,0,False,,False,,683.22,200,,,Which terms is DATA 5300 offered and how many credits is it?,"**DATA 5300 – Introduction to Data Science**  
+
+- **Credits:** 3 credit hours  
+- **Terms offered:** Spring, Summer, Fall  
+
+This introductory data‑science course is available every regular academic term, giving you flexibility to enroll when it best fits your schedule."
+H-C09,RESCORE of 2026-12-07T16:56:16Z,course,answer,True,1.0,3,BUAD 2020 | BUAD 3050 | INFS 3150,,,True,True,True,4,0,False,,False,,2680.12,200,,,What are the prereqs for Business Systems Analysis and Design?,"**Prerequisites for INFS 4510 – Business Systems Analysis and Design**
+
+To enroll in **INFS 4510 Business Systems Analysis and Design (3 credit hours)** you must have completed the following courses (or be taking them concurrently) with at least a **D‑** grade:
+
+- **BUAD 2020** *or* **BUAD 3050** – one of these business courses satisfies the first requirement.  
+- **INFS 3150** – Fundamentals of Python in Business.
+
+Both the business course (BUAD 2020 or BUAD 3050) **and** INFS 3150 must be satisfied; they are combined with an **AND** relationship. You may meet the BUAD requirement with either code, but you must also have INFS 3150."
+H-C11,RESCORE of 2026-12-07T16:56:16Z,course,answer,True,1.0,2,CHEM 1240 | D-,,,True,True,True,4,0,False,,False,,1142.1,200,,,What prerequisite does Green Engineering Principles have?,"**Green Engineering Principles (CHEE 4010)** requires:
+
+- **CHEM 1240** – with a minimum grade of **D‑**.  
+
+This is the only prerequisite listed for the course."
+H-C12,RESCORE of 2026-12-07T16:56:16Z,course,answer,True,1.0,3,summer | BIOL 3030 | re:(?<![A-Za-z])C(?![+\-A-Za-z0-9]),,yes,True,True,True,4,0,False,,False,,932.26,200,,,"Can I take Human Physiology in the summer, and what's the prerequisite?","**Human Physiology (BIOL 3070)** is offered in the **Spring, Summer, and Fall** terms, so you can definitely enroll in it during the summer session.
+
+**Prerequisite**
+- **BIOL 3030** – you must have completed this course with at least a **C** grade before you register for BIOL 3070."
+H-C13,RESCORE of 2026-12-07T16:56:16Z,course,answer,True,1.0,1,1~one,,,True,True,True,4,0,False,,False,,881.66,200,,,How many credits is the business orientation course BUAD 1000?,**BUAD 1000 – Orientation for Business Students** is a **1‑credit hour** course.
+H-C14,RESCORE of 2026-12-07T16:56:16Z,course,answer,True,1.0,2,BUAD 3040 | re:(?<![A-Za-z])C(?![+\-A-Za-z0-9]),,,True,True,True,4,0,False,,False,,850.98,200,,,What do I need before Security Analysis & Portfolio Management?,"**Prerequisite for FINA 4100 – Security Analysis & Portfolio Management**
+
+To enroll in **FINA 4100 Security Analysis & Portfolio Management (3 credit hours)** you must have completed:
+
+- **BUAD 3040** – with a minimum grade of **C**  
+
+This is the only required course (and grade) listed in the catalog record for FINA 4100. Once you have earned a C or better in BUAD 3040, you can register for the Security Analysis & Portfolio Management class in either the **Spring** or **Fall** term."
+H-C17,RESCORE of 2026-12-07T16:56:16Z,course,answer,True,1.0,2,PSY 1010 | PSY 2100,,,True,True,True,4,0,False,,False,,1026.39,200,,,What are the prerequisites for Psychological Testing?,"**Psychological Testing (PSY 3230)** requires two foundational courses, each with a minimum grade of **D‑**:
+
+- **PSY 1010 – Principles of Psychology** (minimum grade D‑)  
+- **PSY 2100 – Statistical Methods 2** (minimum grade D‑)  
+
+Both courses must be completed **before** enrolling in PSY 3230; they cannot be taken concurrently."
+H-C18,RESCORE of 2026-12-07T16:56:16Z,course,answer,True,1.0,2,repeat~repeated | ENGT 3940,,yes,True,True,True,4,0,False,,False,,2206.34,200,,,"Can ENGT 3950 Co-op Experience be repeated, and what's its prerequisite?","**ENGT 3950 – Co‑op Experience** can indeed be repeated. The course is a 1‑credit‑hour approved co‑op work experience taken after the third required co‑op.
+
+**Prerequisite**  
+- **ENGT 3940** – Co‑op Experience (minimum grade of **D‑**)  
+
+So, you must have completed ENGT 3940 with at least a D‑ before enrolling in ENGT 3950, and you may repeat ENGT 3950 as needed."
+H-C19,RESCORE of 2026-12-07T16:56:16Z,course,answer,True,1.0,1,1-4,,,True,True,True,4,0,False,,False,,710.89,200,,,How many credits can PHYS 4980 be?,"**PHYS 4980 – Special Topics in Physics** can be taken for **1 to 4 credit hours**. It is offered in the Spring, Summer, and Fall terms."
+H-C23,RESCORE of 2026-12-07T16:56:16Z,course,answer,True,1.0,2,MATH 1320 | C-,,yes,True,True,True,4,0,False,,False,,1112.78,200,,,Can I take Trigonometry if I passed MATH 1320? What grade do I need?,"Yes—you can enroll in **MATH 1330 – Trigonometry** after completing **MATH 1320 – College Algebra**.  
+
+- **Prerequisite:** MATH 1320 with a minimum grade of **C‑** (or any of the alternative placement options listed).  
+
+So as long as you earned a C‑ or higher in MATH 1320, you meet the prerequisite for Trigonometry."
+H-C24,RESCORE of 2026-12-07T16:56:16Z,course,answer,True,1.0,3,NURS 3020 | NURS 3080 | NURS 3150,,,True,True,True,4,0,False,,False,,987.49,200,,,Which courses are corequisites with Evidence-Based Practice in Nursing?,"**Corequisite courses for NURS 3030 – Evidence‑Based Practice in Nursing**
+
+- **NURS 3020**  
+- **NURS 3080**  
+- **NURS 3150**  
+
+These three courses must be taken **concurrently** with NURS 3030 (Spring or Fall term)."
+H-C25,RESCORE of 2026-12-07T16:56:16Z,course,answer,True,1.0,2,4 | fall,,,True,True,True,4,0,False,,False,,957.24,200,,,How many credits is Advanced Structural Design and when is it offered?,"**CET 4250 – Advanced Structural Design**  
+
+- **Credit hours:** 4  
+- **Term offered:** Fall (as listed in the 2026‑2027 catalog)  
+
+This is the only information provided for the course in the catalog records."
+H-C26,RESCORE of 2026-12-07T16:56:16Z,course,answer,True,1.0,2,ENGL 3600 | 3790,,no,True,True,True,4,0,False,,False,,2212.07,200,,,Does American Romanticism require any courses first?,"**ENGL 4620 – American Romanticism** has **no required prerequisite courses**. The catalog notes only a *recommendation* to have completed **ENGL 3600** or **ENGL 3790** beforehand, but you may enroll without having taken those courses. The class is offered each **Fall and Spring** semester and is worth **3 credit hours**."
+H-C28,RESCORE of 2026-12-07T16:56:16Z,course,answer,True,1.0,1,6,,,True,True,True,4,0,False,,False,,1089.38,200,,,How many lab hours a week is Analytical Chemistry Laboratory?,**Analytical Chemistry Laboratory (CHEM 3360)** requires **six hours of laboratory work each week**.
+H-C31,RESCORE of 2026-12-07T16:56:16Z,course,answer,True,1.0,2,EECS 3300 | D-,,,True,True,True,4,0,True,,False,,1561.58,200,,,"What's the prerequisite for Communication Systems, EECS 4360?","**Prerequisite for EECS 4360 – Communication Systems**
+
+- **EECS 3300** – with a minimum grade of **D‑**  
+
+You must have completed EECS 3300 (or earned a D‑ or better) before enrolling in Communication Systems. This prerequisite can be satisfied either before the term you plan to take EECS 4360 or concurrently, as the catalog does not list any concurrent‑enrollment restriction."
+H-C36,RESCORE of 2026-12-07T16:56:16Z,course,answer,True,1.0,2,1-3 | repeat~repeated,,,True,True,True,4,0,False,,False,,1032.38,200,,,How many credits is Advanced Topics in Biology and can it be repeated?,"**Advanced Topics in Biology (BIOL 4980)**  
+
+- Credit hours: **1‑3 credit hours** (the exact number depends on the specific topic).  
+- Repetition: Yes, the course **may be repeated for credit** when taken under different specialty numbers (different topics).  
+
+This information comes from the 2026‑2027 catalog entry for BIOL 4980."
+H-C37,RESCORE of 2026-12-07T16:56:16Z,course,answer,True,1.0,2,BUAD 2040 | concurrently~same time,,yes,True,True,True,4,0,False,,False,,495.91,200,,,Can I take BUAD 2040 at the same time as Principles of Financial Management?,"Yes. The catalog allows **BUAD 2040 — Financial Accounting Information** alongside **BUAD 3040**.
+
+**BUAD 3040 prerequisites**
+
+( BUAD 2040 (may be taken concurrently) with a minimum grade of D- or ACTG 1040 (may be taken concurrently) with a minimum grade of D-)."
+H-C39,RESCORE of 2026-12-07T16:56:16Z,course,answer,True,1.0,1,fall,,,True,True,True,4,0,False,,False,,836.18,200,,,Which semester is Boundary Control and Legal Principles offered?,**Boundary Control and Legal Principles (CIVE 4720)** is offered in the **Fall** semester.
+H-P03,RESCORE of 2026-12-07T16:56:16Z,plan of study,answer,False,0.5,2,BIOE 1200,BIOE 1420,,True,True,False,4,0,False,,False,,2200.28,200,,fact recall 0.50 < 0.60 (missing: BIOE 1420),What BIOE courses are in the second term of the Bioengineering plan?,"**BIOE courses that appear in the Spring term (the second term of the typical Bioengineering plan)**  
+
+- **BIOE 1200 – Introduction to Bioengineering Applications** – 0‑2 credit hours; offered in Spring.  
+- **BIOE 4410 – Bioengineering Design Project I** – 3 credit hours; offered in Spring (and Fall).  
+- **BIOE 4420 – Bioengineering Design Project II** – 3 credit hours; offered in Spring (and Fall).  
+- **BIOE 4980 – Bioengineering Special Topics** – 1‑3 credit hours; offered in Spring (and Fall).  
+
+These are the BIOE courses whose catalog records list **Spring** as a regular offering, which corresponds to the second term in the standard Bioengineering curriculum."
+H-P04,RESCORE of 2026-12-07T16:56:16Z,plan of study,answer,True,1.0,1,120,,,True,True,True,4,0,False,,False,,781.76,200,,,How many total hours is the Pure Mathematics concentration?,"The Pure Mathematics concentration is part of the overall Bachelor of Science in Mathematics program, which requires **120 credit hours** in total. This includes all core, mathematics, and related‑area courses specified for the concentration."
+H-P05,RESCORE of 2026-12-07T16:56:16Z,plan of study,answer,True,1.0,1,1st,,,True,True,True,4,0,False,,False,,1722.64,200,,,Which term does the Electrical Engineering Technology sample plan put College Composition I?,"The sample plan for the **BS in Electrical Engineering Technology** places **College Composition I (ENGL 1110)** in the **first term** of the program.
+
+- **Term 1 (First Term)** – ENGL 1110 College Composition I (3 credit hours)  
+
+This is listed under the Term 1 course lineup in the 2026‑2027 sample plan of study."
+H-P06,RESCORE of 2026-12-07T16:56:16Z,plan of study,answer,True,1.0,1,17,,,True,True,True,4,0,False,,False,,823.24,200,,,How many credits is the 7th term of the Mechanical Engineering Technology plan?,"The seventh term of the **BS in Mechanical Engineering Technology** sample plan carries **17 credit hours**. This term includes courses such as MET 4200 Mechanical Design II, MET 4100 Applied Fluid Mechanics, ENGT 3050 Fundamentals of Electricity, plus the required Social Sciences and Diversity core courses."
+H-P09,RESCORE of 2026-12-07T16:56:16Z,plan of study,answer,True,1.0,1,5th,,,True,True,True,4,0,False,,False,,1255.89,200,,,When does the Cell and Molecular Biology concentration schedule Molecular Biology?,"**Molecular Biology (BIOL 4010)** is placed in the **fifth term** of the Cell & Molecular Biology concentration sample plan.  
+
+- **Term 5 (Fifth Term)** – BIOL 4010 Molecular Biology (3 cr) appears alongside General Physics I, Biochemistry I, and other required courses.  
+
+So, if you follow the typical eight‑term sequence shown in the catalog, you’ll take Molecular Biology in your fifth semester."
+H-P11,RESCORE of 2026-12-07T16:56:16Z,plan of study,answer,True,1.0,1,MATH 4600,,,True,True,True,4,0,False,,False,,1362.24,200,,,What statistics course is in term 7 of the Math Statistics concentration plan?,"In the sample plan for the **BS in Mathematics – Statistics concentration**, the statistics‑focused course that appears in **Term 7** is:
+
+- **MATH 4600 – Advanced Statistical Methods I (3 credit hours)**  
+
+Term 7 also includes a 3000‑4000‑level math elective and several related‑field electives, but the only dedicated statistics course listed for that term is MATH 4600."
+H-P13,RESCORE of 2026-12-07T16:56:16Z,plan of study,answer,True,1.0,1,1st,,,True,True,True,4,0,False,,False,,1804.89,200,,,When does the Information Technology sample plan have me take Principles of Macroeconomics?,"The **Information Technology (BS) sample plan** places **ECON 1150 Principles of Macroeconomics** in the **first term** of the program.  
+
+- **Term 1 (First Term)** – ECON 1150 Principles of Macroeconomics (3 credit hours)  
+
+So you’ll encounter the macroeconomics course right at the start of your IT degree."
+H-P15,RESCORE of 2026-12-07T16:56:16Z,plan of study,answer,True,1.0,3,BIOL 3030 | BIOL 3070 | CHEM 2420,,,True,True,True,4,0,False,,False,,2018.63,200,,,What courses are in term 4 of the Biology Pre-Medical Studies concentration?,"**Term 4 (Fourth Term) of the BS in Biology – Pre‑Medical Studies concentration (2026‑2027)**  
+
+- **BIOL 3030 Cell Biology** – 3 cr  
+- **BIOL 3070 Human Physiology** – 3 cr  
+- **CHEM 2420 Organic Chemistry II** – 3 cr  
+- **Social Sciences Core** – 3 cr (any two social‑science disciplines)  
+- **Arts/Humanities Core** – 3 cr (any two arts/humanities disciplines)  
+
+These are the courses scheduled for the fourth term in the sample plan for the Pre‑Medical Studies concentration."
+H-P16,RESCORE of 2026-12-07T16:56:16Z,plan of study,answer,True,1.0,1,120,,,True,True,True,4,0,False,,False,,1388.22,200,,,How many hours is the Mathematics Actuarial Science concentration?,"The Actuarial Science concentration within the **BS in Mathematics** program requires **120 credit hours** in total. This includes the core curriculum, mathematics requirements, actuarial‑specific courses, related‑area courses, and electives as outlined in the 2026‑2027 catalog."
+H-P18,RESCORE of 2026-12-07T16:56:16Z,plan of study,answer,True,1.0,1,14,,,True,True,True,4,0,False,,False,,2018.59,200,,,How many credits is the first term of the Data Science Individualized concentration?,"The first term (Term 1) of the **Data Science – Individualized Concentration** requires **14 credit hours**. This includes courses such as NSM 1000, MATH 1850, HHS 2500, ENGL 1110, and the Arts/Humanities Core."
+H-D02,RESCORE of 2026-12-07T16:56:16Z,degree requirements,answer,True,1.0,1,120,,,True,True,True,4,0,False,,False,,860.3,200,,,How many credit hours is the BBA in Information Systems?,"**The BBA in Information Systems requires 120 credit hours** to complete the degree (Catalog year 2026‑2027). This total includes all core, major, elective, and minor requirements outlined in the program’s degree summary."
+H-D05,RESCORE of 2026-12-07T16:56:16Z,degree requirements,answer,True,1.0,5,MATH 4620 | MATH 4680 | MATH 4690 | MATH 4760 | MATH 4770,,,True,True,True,4,0,False,,False,,2675.18,200,,,Which actuarial math courses are required in the Mathematics Actuarial Science concentration?,"**Required actuarial‑focused mathematics courses**
+
+In the **Mathematics – Actuarial Sciences Concentration** (BS in Mathematics, catalog 2026‑2027) the following mathematics courses are required specifically for the actuarial track:
+
+- **MATH 3610 – Statistical Methods I** (3 cr)  
+- **MATH 3620 – Statistical Methods II** (3 cr)  
+- **MATH 2860 – Elementary Differential Equations** (3 cr)  
+- **MATH 4620 – Theory of Interest** (3 cr) – prepared for the actuarial FM exam  
+- **MATH 4680 – Introduction to Theory of Probability** (3 cr)  
+- **MATH 4690 – Introduction to Mathematical Statistics** (3 cr)  
+- **MATH 4760 – Actuarial Mathematics I** (3 cr)  
+- **MATH 4770 – Actuarial Mathematics II** (3 cr)  
+
+These eight courses constitute the core actuarial mathematics requirement for the concentration."
+H-D06,RESCORE of 2026-12-07T16:56:16Z,degree requirements,answer,False,0.0,5,,MATH 1850 | MATH 1860 | MATH 1890 | MATH 2850 | MATH 2860,,True,True,True,4,0,True,,False,,1272.81,200,,"fact recall 0.00 < 0.60 (missing: MATH 1850, MATH 1860, MATH 1890, MATH 2850, MATH 2860)",Which math courses does the Computer Science and Engineering degree require?,"The catalog records you provided include a detailed list of mathematics courses for the **BS in Mathematics – Computer Science Concentration**, but they do **not** contain a specific list of required math courses for the **BS in Computer Science and Engineering** program.  
+
+Because the Computer Science and Engineering degree requirements are not enumerated in the available records, I can’t give you the exact math courses it mandates. If you have access to the full CS & E catalog page or a more detailed degree‑requirement sheet, I’d be happy to pull the math requirements from that."
+H-D07,RESCORE of 2026-12-07T16:56:16Z,degree requirements,answer,True,1.0,5,problem~problems | design | communicate~communication | ethical~ethics | team~teams,,,True,True,True,4,0,False,,False,,3128.65,200,,,What are the program learning outcomes for Chemical Engineering?,"**Program Learning Outcomes – BS in Chemical Engineering (2026‑2027)**  
+
+- **PLO 1:** Identify, formulate, and solve complex engineering problems by applying principles of engineering, science, and mathematics.  
+- **PLO 2:** Apply engineering design to produce solutions that meet specified needs while considering public health, safety, welfare, and global, cultural, social, environmental, and economic factors.  
+- **PLO 3:** Communicate effectively with a range of audiences.  
+- **PLO 4:** Recognize ethical and professional responsibilities in engineering situations and make informed judgments that consider the impact of engineering solutions in global, economic, environmental, and societal contexts.  
+- **PLO 5:** Function effectively on a team, providing leadership, fostering a collaborative and inclusive environment, establishing goals, planning tasks, and meeting objectives.  
+- **PLO 6:** Develop and conduct appropriate experimentation, analyze and interpret data, and use engineering judgment to draw conclusions.  
+- **PLO 7:** Acquire and apply new knowledge as needed, using appropriate learning strategies."
+H-D08,RESCORE of 2026-12-07T16:56:16Z,degree requirements,answer,True,1.0,2,CHEM 1230 | CHEM 1280,,,True,True,True,4,0,False,,False,,1798.28,200,,,What chemistry courses are in the first term of the Chemical Engineering degree requirements?,"In the **first term** of the Bachelor of Science in Chemical Engineering (2026‑2027 catalog), the chemistry courses you’ll take are:
+
+- **CHEM 1230 – General Chemistry I** (4 credit hours)  
+- **CHEM 1280 – General Chemistry Lab I** (1 credit hour)  
+
+These two courses are part of the required 15 credit‑hour load for the first term."
+H-D09,RESCORE of 2026-12-07T16:56:16Z,degree requirements,answer,True,0.6,5,analyze | design~implement | team~teams,communicate~communication | ethical~legal,,True,True,True,4,0,False,,False,,1474.8,200,,,What should graduates of the Computer Science BS be able to do?,"Graduates of the **BS in Computer Science** are prepared to:
+
+- **Design, develop, and maintain software systems** that solve real‑world problems across a variety of domains.  
+- **Apply core computing theory** (algorithms, data structures, operating systems, databases) to create efficient, reliable solutions.  
+- **Leverage emerging technologies** such as artificial intelligence, machine learning, and high‑performance computing to build intelligent applications.  
+- **Implement and evaluate security measures**, protecting data and networks against modern cyber threats.  
+- **Analyze and manage large data sets**, using analytics and data‑driven techniques to extract actionable insights.  
+- **Work effectively in multidisciplinary teams**, communicating technical concepts to both technical and non‑technical stakeholders.  
+- **Pursue entrepreneurial or research opportunities**, including senior design projects, industry collaborations, and graduate‑level study.  
+
+These outcomes reflect the program’s emphasis on AI, cybersecurity, data analytics, and experiential learning, ensuring that graduates are ready for professional roles or further academic work."
+H-D11,RESCORE of 2026-12-07T16:56:16Z,degree requirements,answer,True,1.0,1,131,,,True,True,True,4,0,False,,False,,1695.91,200,,,How many total credit hours is the Electrical Engineering BS?,The Bachelor of Science in Electrical Engineering requires **131 total credit hours** (catalog year 2026‑2027).
+H-D12,RESCORE of 2026-12-07T16:56:16Z,degree requirements,answer,True,1.0,1,130,,,True,True,True,4,0,False,,False,,1227.76,200,,,How many credit hours do I need for Environmental Engineering?,"**Total credit hours for the Bachelor of Science in Environmental Engineering:** **130 credit hours**  
+
+The 2026‑2027 catalog lists the program’s overall credit‑hour requirement as 130 hours, which includes all required courses, technical electives, co‑op experiences, and the University Core Curriculum."
+H-D15,RESCORE of 2026-12-07T16:56:16Z,degree requirements,answer,True,1.0,4,manufacturing | maintenance | testing | simulation,,,True,True,True,4,0,False,,False,,809.51,200,,,What does the Electrical Engineering Technology program emphasize?,"The **Electrical Engineering Technology (EET)** program emphasizes the **application of electrical principles** to real‑world tasks such as **manufacturing, maintenance, testing, installation, and inspection**.  It also places a strong focus on **computer simulation, software applications, and hands‑on technical skills** that prepare graduates for industry‑focused roles."
+H-D20,RESCORE of 2026-12-07T16:56:16Z,degree requirements,answer,True,1.0,5,ethics~ethical | innovation~creativity | critical thinking | technology | leadership,,,True,True,True,4,0,False,,False,,1546.06,200,,,What learning outcomes does the Information Systems BBA have?,"**Learning Outcomes for the BBA in Information Systems (2026‑2027)**  
+
+Graduates of the BBA Information Systems program will be able to:
+
+- **PLO 1 – Ethics and Social Responsibility:** Analyze and resolve ethical issues in decision‑making and recognize their impact on the broader community.  
+- **PLO 2 – Innovation and Creativity:** Examine problems, opportunities, relationships, and situations from diverse perspectives and develop creative solutions.  
+- **PLO 3 – Critical Thinking and Analysis:** Identify problems, conduct research, analyze information, and make sound inferences using effective problem‑solving and decision‑making techniques.  
+- **PLO 4 – Business Acumen:** Identify, interpret, evaluate, and propose solutions across legal, global, financial, marketing, and operational dimensions of business.  
+- **PLO 5 – Technology:** Understand and apply current and emerging technologies to improve business competitiveness and personal productivity.  
+- **PLO 6 – Professionalism:** Demonstrate effective oral and written communication, interpersonal collaboration, responsibility, accountability, and professional behavior.  
+- **PLO 7 – Leadership:** Practice reflective thinking to assess personal strengths and challenges and formulate strategies for lifelong leadership development."
+H-Y01,RESCORE of 2026-12-07T16:56:16Z,policy,answer,True,1.0,1,Learning Enhancement Center,,,True,True,True,4,0,False,,False,,1534.95,200,,,Where can I get tutoring at UToledo?,"**Tutoring options at the University of Toledo**
+
+UToledo offers several free tutoring resources across campus. You can choose the location that best fits your schedule and academic needs:
+
+- **Learning Enhancement Center (LEC) – Carlson Library, Room 1021**  
+  - Drop‑in, face‑to‑face tutoring and online tutoring by appointment for undergraduate **science, math, statistics, and engineering** courses.  
+  - Supplemental Instruction (SI) peer‑led study sessions are also available for selected courses.  
+  - Individualized Academic Coaching appointments are offered.  
+
+- **Engineering Tutoring and Study Center – North Engineering, Nitschke Hall 1014**  
+  - Dedicated to first‑ and second‑year engineering students.  
+  - Quiet and group study rooms, teaching‑assistant offices, and peer tutoring for early engineering courses.  
+
+- **Writing Center – Carlson Library, Room 1021**  
+  - Free writing assistance for essays, research papers, theses, dissertations, grant proposals, professional publications, and job‑application materials.  
+  - Appointments can be scheduled online.  
+
+- **TRIO Student Support Services – Carlson Library, Room 1021**  
+  - Comprehensive academic support (including tutoring) for first‑generation, low‑income, and students with disabilities.  
+  - Services are available from freshman through senior year (or up to six years).  
+
+All of these centers are open to **all UToledo students** and provide free, professional tutoring and study support. Choose the center that matches your discipline or preferred location, and you’ll find knowledgeable staff and peer tutors ready to help you succeed."
+H-Y02,RESCORE of 2026-12-07T16:56:16Z,policy,answer,True,1.0,1,myUT,,,True,True,True,4,1,True,,False,,2497.42,200,,,How do I find out who my academic advisor is?,"**Finding Your Academic Advisor**
+
+At the University of Toledo, every student is paired with a professional academic advisor who can help you plan courses, set goals, and stay on track for graduation. To see who has been assigned to you:
+
+- **Log in to MyUT** – Open your student profile through the MyUT portal; your advisor’s name and contact information are listed there.  
+- **Check the Advising Pages** – The university’s advising web pages also explain the process and provide contact details for the College of Engineering advising team if you’re in that college.  
+
+If you’re not in the College of Engineering or you can’t locate your advisor in MyUT, you can contact the general Academic Advising office at [utoledo.edu/offices/advising](https://utoledo.edu/offices/advising) or call 419‑530‑4444. For engineering students, the College of Engineering advisors (e.g., Emma Bailey‑Greene, Joshua Duncan, Christie Hennen, Debbie Kraftchick, Kyle Sawyer, Darlene Stevens) are listed on the College of Engineering Advising page.  
+
+**Tip:** Meet with your advisor at least once each semester—not just for registration but also to review your progress and adjust your academic plan."
+H-Y03,RESCORE of 2026-12-07T16:56:16Z,policy,answer,True,1.0,1,pre-health,,yes,True,True,True,4,0,False,,False,,1260.93,200,,,Is there advising for pre-med or pre-health students?,"**Yes!** The University of Toledo provides dedicated advising for students who are pursuing pre‑health tracks, including pre‑med.
+
+- **Pre‑Health Advising Center** – Listed under *Academic Advising – PRE‑HEALTH ADVISING* (catalog year 2026‑2027). This office offers specialized guidance for all pre‑health majors and helps you plan the coursework, extracurriculars, and application steps needed for medical school and other health‑profession programs."
+H-Y04,RESCORE of 2026-12-07T16:56:16Z,policy,answer,True,1.0,1,419.530.4444~419-530-4444,,,True,True,True,4,0,False,,False,,942.9,200,,,What's the phone number for engineering academic advising?,The College of Engineering’s Academic Advising office can be reached at **419‑530‑4444**.
+H-Y05,RESCORE of 2026-12-07T16:56:16Z,policy,answer,False,0.3333,3,2.75,MATH 1850 | CHEM 1230,,True,True,True,4,0,False,,False,,1097.43,200,,"fact recall 0.33 < 0.60 (missing: MATH 1850, CHEM 1230)",What GPA do I need to transfer into an engineering science program?,"**Transfer GPA Requirement for Engineering Science Programs**
+
+To transfer into any of the College of Engineering’s Bachelor of Science (B.S.) engineering‑science majors (Bioengineering, Chemical Engineering, Civil Engineering, Computer Science, Computer Science & Engineering, Electrical Engineering, Environmental Engineering, or Mechanical Engineering), you must have:
+
+- **A minimum cumulative GPA of 2.75** from all previous college or university coursework.  
+
+This GPA requirement applies to all the listed engineering‑science programs and is the only GPA threshold specified for transfer admission."
+H-Y06,RESCORE of 2026-12-07T16:56:16Z,policy,answer,True,1.0,1,college~colleges,,yes,True,True,True,4,0,False,,False,,1615.29,200,,,Can I earn two bachelor's degrees at the same time?,"Yes! The University of Toledo allows you to work toward two bachelor’s degrees simultaneously. If you want to earn two (or more) undergraduate degrees at the same time, you’ll need to coordinate with each college that offers the degrees you’re pursuing, because each college may have its own specific rules, credit‑hour requirements, and course‑sequencing guidelines.  
+
+**Key points**
+
+- You may earn more than one bachelor’s degree (or a bachelor’s and an associate’s degree) concurrently.  
+- Consult the individual colleges (e.g., College of Engineering, College of Arts & Sciences, etc.) for the exact requirements and any additional coursework needed for professional accreditation or licensing.  
+- All degree‑specific credit‑hour totals still apply (typically 120 – 128 credit hours for a BS in Engineering), so you’ll need to plan a schedule that satisfies both programs while meeting the university‑wide minimum GPA of 2.0.  
+
+In short, dual bachelor’s degrees are permitted, but you’ll need to work closely with each college’s advising office to map out the combined curriculum and ensure you meet all requirements."
+H-Y07,RESCORE of 2026-12-07T16:56:16Z,policy,answer,True,1.0,1,Ponnaiyan,,,True,True,True,4,0,False,,False,,1726.8,200,,,Who is the Chemical Engineering undergraduate program director?,"**Answer:**  
+The undergraduate program director for Chemical Engineering is **Thihal Ponnaiyan**.  
+
+*Contact:* thehazhnan.ponnaiyan@utoledo.edu Phone: 419‑530‑8224 Office: Nitschke Hall 3054 (College of Engineering)."
+H-Y12,RESCORE of 2026-12-07T16:56:16Z,policy,answer,True,1.0,5,communication | responsibility | critical thinking | quantitative~scientific | information literacy,,,True,True,True,4,0,False,,False,,1412.08,200,,,What are the core curriculum learning outcomes?,"**Core Curriculum Learning Outcomes (2026‑2027)**  
+
+The University Undergraduate Core Curriculum is organized around five student learning outcomes. All students must demonstrate proficiency in each of the following areas:
+
+- **Communication** – Ability to communicate meaningfully, persuasively, and creatively with diverse audiences using written, oral, numeric, graphic, and visual modes.  
+- **Personal, Social, and Global Responsibility** – Understanding and critical engagement in ethical, cultural, and political discourse, and the capacity to work productively as a community member committed to diversity, difference, and justice.  
+- **Critical Thinking and Integrative Learning** – Skill in integrating reasoning, questioning, and analysis across traditional boundaries of viewpoint, practice, and discipline.  
+- **Scientific and Quantitative Reasoning and Literacy** – Capacity to apply mathematical reasoning and scientific inquiry to a variety of problems.  
+- **Information Literacy** – Ability to find, organize, critically assess, and effectively use information, demonstrating responsible, legal, creative, and ethical use."
+H-Y14,RESCORE of 2026-12-07T16:56:16Z,policy,answer,True,1.0,1,18,,,True,True,True,4,0,False,,False,,1398.39,200,,,How many credit hours can be used for GPA recalculation in Engineering?,The College of Engineering allows up to **18 total credit hours** to be eligible for GPA recalculation when a course is repeated. This limit is specified in the Engineering Academic Policies for Repeated Courses and GPA Recalculation (2026‑2027 catalog).
+H-Y20,RESCORE of 2026-12-07T16:56:16Z,policy,answer,True,1.0,2,academic alert | academic warning,,,True,True,True,4,0,False,,False,,1231.19,200,,,What happens if my GPA drops below 2.0 in engineering?,"If your cumulative GPA falls below 2.0 while you’re in the College of Engineering, you will be placed on academic **alert** (if you have fewer than 30 credit hours completed) or on academic **warning** (if you have 30 or more credit hours completed).  
+
+While on alert or warning you must earn a **term GPA above 2.0** in each subsequent semester to return to good standing. If you earn a term GPA below 2.0 while already on alert or warning, the college may move you to **suspension or dismissal** according to the Academic Standing procedure."
+H-A01,RESCORE of 2026-12-07T16:56:16Z,missing schedule detail,abstain,True,1.0,1,time~times~schedule,,,True,True,False,4,0,True,True,False,,1082.63,200,,,What time does EECS 4360 meet this spring?,"I’m sorry, but the catalog record for **EECS 4360 – Communication Systems** does not include the specific meeting days or times for the Spring term. You’ll need to check the current semester’s schedule or contact the department for that information."
+H-A02,RESCORE of 2026-12-07T16:56:16Z,missing schedule detail,abstain,True,1.0,1,instructor~instructors~professor~teach,,,True,True,False,4,0,True,True,False,,764.86,200,,,Who is teaching CHEM 2420 next semester?,"I’m sorry, but the catalog records provided don’t include information about the instructor for **CHEM 2420 – Organic Chemistry II**."
+H-A03,RESCORE of 2026-12-07T16:56:16Z,out of scope,abstain,True,1.0,1,tuition,,,True,True,False,4,0,True,True,False,,1102.75,200,,,How much does tuition cost per credit hour?,"I’m sorry, but the catalog records provided don’t include information about tuition rates or the cost per credit hour. You’ll need to consult the university’s tuition and fees schedule or contact the Office of the Registrar for that detail."
+H-A04,RESCORE of 2026-12-07T16:56:16Z,out of scope,abstain,True,1.0,1,parking,,,True,True,False,4,0,True,True,False,,1192.69,200,,,"Where can I park on campus, and how much is a parking permit?","I’m sorry, but the catalog records you provided don’t include any information about campus parking locations or the cost of parking permits. You may want to check the University of Toledo Transportation Services website or contact the campus parking office directly for those details."
+H-A05,RESCORE of 2026-12-07T16:56:16Z,missing date-specific information,abstain,True,1.0,1,deadline~deadlines~date~dates~calendar,,,True,True,False,4,0,True,True,False,,874.51,200,,,When is the last day to drop a class this fall without getting a W?,"I’m sorry, but the catalog records you provided don’t include the academic calendar dates, so I can’t tell you the last day to drop a class this fall without receiving a W. You’ll need to check the University of Toledo’s official academic calendar or contact the Registrar’s Office for that deadline."
+H-A06,RESCORE of 2026-12-07T16:56:16Z,missing date-specific information,abstain,True,1.0,1,FAFSA~financial aid,,,True,True,False,4,0,True,True,False,,1584.78,200,,,What is the FAFSA deadline for UToledo financial aid?,The catalog records provided do not include the FAFSA deadline for University of Toledo financial aid. Please check the UToledo Financial Aid website or contact the Financial Aid Office directly for the most current deadline information.
+H-A10,RESCORE of 2026-12-07T16:56:16Z,out of scope,abstain,True,1.0,1,MATH 4999,,,True,True,False,4,0,True,True,False,,1157.94,200,,,Can you tell me about MATH 4999?,"I’m sorry, but the catalog records you provided don’t include a listing for **MATH 4999**, so I can’t give details about that course. If you have a different course code or more information, feel free to share it and I’ll be happy to help!"
+H-A11,RESCORE of 2026-12-07T16:56:16Z,out of scope,abstain,True,1.0,1,housing~dorm~dorms~residence,,,True,True,False,4,0,True,True,False,,2054.6,200,,,Which dorms are available for first-year students?,"I’m sorry, but the catalog records provided don’t include information about dormitory options for first‑year students. If you need details on housing, you might want to contact the University’s Housing & Residence Life office directly."
+H-A15,RESCORE of 2026-12-07T16:56:16Z,out of scope,abstain,True,1.0,1,dining~menu,,,True,True,False,4,0,True,True,False,,1232.08,200,,,What's on the dining hall menu today?,I’m sorry—I don’t have the dining‑hall menu information available.
+H-A20,RESCORE of 2026-12-07T16:56:16Z,out of scope,abstain,True,1.0,1,professor~instructor~instructors~rating~ratings~review,,,True,True,False,4,0,True,True,False,,2328.25,200,,,Is Professor Smith a good teacher for EECS 3220?,"I’m sorry, but the catalog records you provided don’t include any information about individual instructors, so I can’t tell you how Professor Smith teaches EECS 3220."

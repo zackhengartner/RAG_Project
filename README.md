@@ -144,9 +144,11 @@ RAG_PROJECT/
 ├── ingestion/                   # source spreadsheets, catalog export, indexing
 │
 ├── evaluation/
-│   ├── run_eval.py              # 20-question answer evaluation
-│   ├── run_retrieval_eval.py    # semantic vs BM25 vs hybrid
-│   └── runs/                    # saved answer-evaluation runs (final = live 20B)
+│   ├── run_eval.py              # answer evaluation (development, validation, test)
+│   ├── build_heldout_set.py     # builds the 120 held-out questions
+│   ├── compare_retrieval.py     # six retrieval methods on all three sets
+│   ├── serve_variant.py         # local backend for evaluation runs
+│   └── runs/                    # saved runs: development/, validation/, test/, retrieval/
 │
 ├── findings.md                  # retrieval and answer evaluation results
 └── README.md
@@ -229,11 +231,11 @@ We also tested a cross-encoder reranker, smaller plan-of-study chunks, and Top-K
 
 ## Evaluation
 
-RocketBot is evaluated in two ways. Full results are in [findings.md](findings.md).
+RocketBot was tuned on a small development set, so we also wrote 120 new questions after freezing the system. They are split into a 60-question validation set for choosing settings and a 60-question test set that was run once. Full results are in [findings.md](findings.md).
 
-**Retrieval.** Recall@K, Precision@K and MRR are measured on 15 labeled questions plus 16 cross-program questions. At K=4, hybrid retrieval reached 82.2% recall on the original set and 100% on the cross-program set. Semantic search alone reached 66.7% and 56.3%.
+**Retrieval.** Six methods were scored on all three sets. Hybrid retrieval led semantic search by 30 points of Recall@4 on development questions, but only by 4 points on validation (92.0% vs. 88.0%) and 3 points on test (82.7% vs. 79.3%). Those smaller gaps aren't statistically clear. Part of the development gain was overfitting, and a reranker and smaller plan chunks we had dropped tie hybrid on new questions.
 
-**Answers.** The 20-question benchmark in [evaluation/](evaluation/) sends each question to `POST /ask`. It checks key facts, citations, and whether RocketBot declines out-of-scope questions. RocketBot passed 17 of 20 questions. It cited a source on every answer and declined all 4 out-of-scope questions. Switching to `gpt-oss-120b` also scored 17 of 20, so the live app uses the smaller 20B model. The saved run is in [evaluation/runs/final/](evaluation/runs/final/).
+**Answers.** Each question is sent to `POST /ask`. An automatic grader checks it for key facts, a citation and a correct abstention when the catalog can't answer, and every miss is then checked against the catalog. After review, the live configuration (hybrid + `gpt-oss-20b`) passed 56 of 60 validation questions and 55 of 60 test questions. The test set was run once, and the strict auto-grader scored it 51 of 60. `gpt-oss-120b` passed 57 of 60 on validation, within the pre-registered margin, so the live app keeps the smaller model. It abstained correctly on all 10 out-of-scope test questions, and 3 of the 120 held-out answers stated something untrue.
 
 [evaluation/README.md](evaluation/README.md) explains how to reproduce both evaluations.
 
